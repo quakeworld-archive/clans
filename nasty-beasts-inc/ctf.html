@@ -1,0 +1,592 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN">
+<HTML>
+<head>
+<meta charset="utf-8">
+<title>Nasty Beasts Inc. (NBI) - CAPTURE THE FLAG</title>
+
+   <META NAME="GENERATOR" CONTENT="Mozilla/3.0Gold (X11; I; Linux 2.0.18 i586) [Netscape]">
+<style>
+#panel1 { position: absolute; box-sizing: border-box; overflow: hidden auto; scrollbar-width: none; padding: 8px; background: #000000; left: 0px; top: 0; bottom: 0; position: fixed; width: 150px }
+#panel1, #panel1 table { color: #FFFFFF }
+#panel1 a { color: #FFFFFF }
+body { position: relative; margin: 0px 0px 0 150px; padding: 8px }
+</style>
+<style>html { cursor: default; }</style>
+</head>
+<BODY TEXT="#FFFFFF" BGCOLOR="#000000" LINK="#FFD700" VLINK="#00FF00" ALINK="#FF0000">
+<div id="panel1">
+
+
+
+
+<CENTER><IMG src="nbi-logo.gif" HEIGHT=126 WIDTH=100><BR>
+<BR>
+<BR>
+</CENTER>
+
+
+
+
+
+
+
+
+<a href="./">
+<img name="intro_" src="intro.jpg" border=0></a><br>
+
+<a href="news.html">
+<img name="news_" src="news.jpg" border=0></a><br>
+
+<a href="bio.html">
+<img name="bio_" src="bio.jpg" border=0></a><br>
+
+<a href="contest.html">
+<img name="contest_" src="contest.jpg" border=0></a><br>
+
+
+
+
+
+<a href="config.html">
+<img name="configs_" src="configs.jpg" border=0></a><br>
+
+<a href="members.html">
+<img name="roster_" src="roster.jpg" border=0></a><br>
+
+<a href="guestbook.html">
+<img name="comments_" src="comments.jpg" border=0></a><br>
+
+
+
+<a href="ranking.html">
+<img name="ranking_" src="ranking.jpg" border=0></a><br>
+
+<a href="clanwars.html">
+<img name="clanwars_" src="clanwars.jpg" border=0></a><br>
+
+<a href="servers.html">
+<img name="servers_" src="servers.jpg" border=0></a><br>
+
+<a href="ctf.html">
+<img name="ctf_" src="ctf.jpg" border=0></a><br>
+
+<a href="stats.html">
+<img name="stats_" src="stats.jpg" border=0></a><br>
+
+<a href="gallery.html">
+<img name="gallery_" src="gallery.jpg" border=0></a><br>
+
+<a href="files.html">
+<img name="files_" src="files.jpg" border=0></a><br>
+
+<a href="links.html">
+<img name="links_" src="links.jpg" border=0></a><br>
+
+<a href="liga.html">
+<img name="liga_" src="liga.jpg" border=0></a><br>
+
+<a href="dk.html">
+<img name="national_" src="national.jpg" border=0></a><br>
+
+<CENTER>
+<HR ALIGN=CENTER SIZE=4></CENTER>
+<br>
+<ADDRESS>NBI-Garfield </ADDRESS>
+
+
+
+</div>
+
+
+<CENTER><P><A NAME="top"></A><IMG src="ctf.gif" HEIGHT=57 WIDTH=605></P></CENTER>
+
+<P>This is one of the greatest patches for quake ever made. It is done
+by <A href="http://mindlink.net/zoid">Dave 'Zoid' Kirsh</A>.</P>
+
+<P><FONT SIZE=+2>Play it on the NBI-Main server (cluster.fys.ku.dk, 130.225.102.172)
+or on NBI-US (138.202.188.38)</FONT></P>
+
+<P><FONT SIZE=+2>You need custom maps. Get them <A href="3wctfc30.zip">here</A>.</FONT></P>
+
+<P>
+<HR WIDTH="100%"></P>
+
+<P>I explain a little about CTF here. I have read all this at <A href="http://www.planetquake.com/quakex/threewave/">Threewave</A>.
+Only changed the specific things concerning the NBI-Main server.</P>
+
+<CENTER><TABLE CELLSPACING=3 CELLPADDING=2 BGCOLOR="#0000FF" >
+<TR>
+<TD><A HREF="#rules">Rules</A></TD>
+
+<TD><A HREF="#scoring">Scoring</A></TD>
+
+<TD><A HREF="#impulses">Server Impulse Commands</A></TD>
+
+<TD><A HREF="#hook">The Grappling Hook</A></TD>
+
+<TD><A HREF="#runes">Runes</A></TD>
+</TR>
+</TABLE></CENTER>
+
+<P>David Brewer is putting together a strategy page for Capture The Flag
+games. Check out <A href="http://www.linfield.edu/~dbrewer/xenocide/flagindx.html">Ender's
+CTF strategy page</A>.</P>
+
+<P>The following serversettings apply to NBI-Main :</P>
+
+<UL>
+<LI>Drop Items enabled. (impulse 20 and 21)</LI>
+
+<LI>Players are allowed to change teams.</LI>
+
+<LI>Only two teamcolors allowed (red and blue)</LI>
+
+<LI>Shooting a teammate only hurts his armor.</LI>
+
+<LI>It's not possible to kill yourself.</LI>
+
+<LI>Remote admin possible. Sysop privilege is given to a few trusted players.</LI>
+</UL>
+
+<P>
+<HR WIDTH="100%"></P>
+
+<CENTER><P><A NAME="rules"></A><FONT SIZE=+4>RULES</FONT></P></CENTER>
+
+<UL>
+<LI>Two areas of the map are designated as <I>base encampments</I>.</LI>
+
+<LI>When you join the game (or enter the level) you are assigned to a team.
+You may change teams; if you change, you will lose your frag count when
+changing. You are spawned at your team's base. If you die, you are <I>not</I>
+spawned at the base, but at one of the deathmatch start spots. This way,
+you don't kill a guy defending his the flag at the enemy base and he comes
+back to life immediately there. </LI>
+
+<LI>The flags are based on the medieval key models. If you pick up the
+enemy flag, you must return to base and <B>touch your flag in order to
+score</B>. Note that if you get back to the base, your flag might not be
+there if the other team has it! Get the rest of your team to go frag the
+enemy player and get your flag back! </LI>
+
+<LI>When a player carrying the enemy flag touches his flag he will complete
+a successful capture. He gets a bonus of <B>15 points</B>. Everyone else
+on his team gets <B>10 points</B>. </LI>
+
+<LI>When you get a flag, you have that nice glow around you (such as when
+you get the quad damage). You can identify who has a flag by this glow.
+</LI>
+
+<LI>If you kill an opposing team player who has your flag he drops it.
+You also get <B>2 points</B>. If you touch your flag, it will teleport
+back to your base. You also get <B>1 point</B> as a recovery bonus. This
+gives base defenders a reward for guarding their flag.</LI>
+
+<LI>Since everyone starts at their base after level change, or joining
+the game, the team will have to work out who is going to go offensive and
+try to get the enemy flag, and who will play defense by staying at base
+and guarding the flag. Yes, this is camping, but its camping with a cause!</LI>
+
+<LI>You can communicate <B>only</B> with teammates by using messagemode2.
+Put this in your <TT>id1\autoexec.cfg</TT> file:<BR>
+<TT>bind r &quot;messagemode2&quot;<BR>
+</TT>When you hit <B><TT>r</TT></B>, you will get the usually talk prompt,
+except your message will only go to your teammates.</LI>
+</UL>
+
+<UL>
+<LI><FONT COLOR="#FFFFFF">Players now start with 50 green armor when spawned.
+This will let you survive at least one direct rocket hit. This is to make
+spawners have a chance at life and make defense more important.</FONT></LI>
+
+<LI><FONT COLOR="#FFFFFF">Weapons are *not* carried between levels. Now
+I know a lot of people are going to hate this, but it has to be done to
+make the team start on each level fair. Right now, if one team is kicking
+the other teams but, chances are on level change the leading team will
+be all stocked with ammo and weapons but the losing team will not be. This
+evens it out so every level, people start the same.</FONT></LI>
+</UL>
+
+<UL>
+<P><FONT COLOR="#FFFFFF">Expert CTF mods</FONT></P>
+
+<LI>CTF will now award as assist on a capture. To get an assist frag the
+guy carrying your flag and return it. If your team captures in a short
+period of time, you will get an assist.</LI>
+
+<LI>Flag defense is now radius based (but not a large radius). It is better
+to kill a guy _before_ he gets your flag. There is no bonus if he gets
+it and then you immediately frag him.</LI>
+
+<LI>You also get a bonus for defending your flag carrier. If you blow away
+a guy who has harmed your carrier, you get an extra frag for it. Defend
+your flag carrier! </LI>
+</UL>
+<A HREF="#top"></A>
+<P><A HREF="#top">To the Top</A> </P>
+
+<P>
+<HR WIDTH="100%"></P>
+
+<CENTER><P><A NAME="scoring"></A><FONT SIZE=+4>SCORING</FONT></P></CENTER>
+
+<CENTER><TABLE BORDER=3 CELLSPACING=0 CELLPADDING=2 >
+<TR>
+<TD><B>Capture</B> 
+<P><IMG src="flag1.gif" HEIGHT=41 WIDTH=47></P>
+</TD>
+
+<TD>T<B>eam Capture Bonus</B></TD>
+
+<TD><B>Frag Enemy Carrier</B></TD>
+
+<TD><B>Recovery</B></TD>
+
+<TD><B>Flag pickup</B></TD>
+
+<TD><B>Fragging other players</B></TD>
+</TR>
+
+<TR>
+<TD>
+<CENTER><P>15</P></CENTER>
+</TD>
+
+<TD>
+<CENTER><P>10</P></CENTER>
+</TD>
+
+<TD>
+<CENTER><P>2</P></CENTER>
+</TD>
+
+<TD>
+<CENTER><P>1</P></CENTER>
+</TD>
+
+<TD>
+<CENTER><P>0</P></CENTER>
+</TD>
+
+<TD>
+<CENTER><P>1</P></CENTER>
+</TD>
+</TR>
+</TABLE></CENTER>
+
+<P><A HREF="#top">To the Top</A> </P>
+
+<P>
+<HR WIDTH="100%"></P>
+
+<CENTER><P><A NAME="impulses"></A><FONT SIZE=+4>SERVER IMPULSE&nbsp;COMMANDS</FONT></P></CENTER>
+
+<P>This is a list of impulse commands special to the NBI-Main server :</P>
+
+<CENTER><TABLE BORDER=3 CELLSPACING=0 CELLPADDING=2 >
+<TR>
+<TD><B>Impulse</B></TD>
+
+<TD><B>Action</B></TD>
+</TR>
+
+<TR>
+<TD>
+<CENTER><P>20</P></CENTER>
+</TD>
+
+<TD>Drop a back pack containing ammo for your current weapon. Very handy
+for helping out your teammates on guard duty.<BR>
+NOTE: This is available on the ThreeWave Servers but not all CTF servers
+may have enabled this! Check Impulse 25 to see if it is available. </TD>
+</TR>
+
+<TR>
+<TD>
+<CENTER><P>21</P></CENTER>
+</TD>
+
+<TD>Drop your current weapon. Very handy for helping out your teammates
+on guard duty.<BR>
+NOTE: This is available on the ThreeWave Servers but not all CTF servers
+may have enabled this! Check Impulse 25 to see if it is available.</TD>
+</TR>
+
+<TR>
+<TD>
+<CENTER><P>22</P></CENTER>
+</TD>
+
+<TD>Switch to the <A HREF="#hook">Grappling Hook</A>. This does not toggle
+with the axe.</TD>
+</TR>
+
+<TR>
+<TD>
+<CENTER><P>23</P></CENTER>
+</TD>
+
+<TD>Display current status of the flags. This will tell you where each
+of the flags are: at base, lying about, or who is carrying them</TD>
+</TR>
+
+<TR>
+<TD>
+<CENTER><P>25</P></CENTER>
+</TD>
+
+<TD>Display current team settings for the server. This shows what modes
+are enabled from the following: 
+<DL>
+<DT>Health-Protect </DT>
+
+<DD>Players receive no health damage from teammates' attacks. </DD>
+
+<DT>Armor-Protect </DT>
+
+<DD>Players receive no armor damage from teammates' attacks. </DD>
+
+<DT>Mirror-Damage </DT>
+
+<DD>A player who attacks his teammate will receive the same damage the
+teammate would have received, had he not been protected. </DD>
+
+<DT>Frag-Penalty </DT>
+
+<DD>Any player who kills his teammate will be penalized frags. The number
+of frags to penalize is adjustable by a simple edit in the teamplay.qc
+file. </DD>
+
+<DT>Death-Penalty </DT>
+
+<DD>Any player who kills his teammate will burst apart in a bloody mess.
+</DD>
+
+<DT>Lock-Colors </DT>
+
+<DD>Players will only be allowed to be certain colors. Team colors can
+be specified for up to four teams in the teamplay.qc file. Players who
+have illegal colors when they enter will be put into the team with the
+fewest members. Any player who changes team (pants color) will be fragged
+and their frag count is reset to zero. </DD>
+
+<DT>Static-Team </DT>
+
+<DD>Players will not be allowed to change teams. </DD>
+
+<DT>Drop-Items (Backpack Impulse 20, Weapon Impulse 21) </DT>
+
+<DD>Players will be allowed to drop ammo and weapons. IMPULSE 20 will drop
+a backpack and IMPULSE 21 will drop the current weapon. You can't drop
+the axe or single-shotgun. </DD>
+
+<DT>Capture-The-Flag </DT>
+
+<P>Capture the Flag is active.</P>
+</DL>
+</TD>
+</TR>
+
+<TR>
+<TD>
+<CENTER><P>99</P></CENTER>
+</TD>
+
+<TD>Print out your current location in (x, y, z) format. This isn't useful
+in normal play but very handy in wandering around a map looking for spots
+for the flags.</TD>
+</TR>
+</TABLE></CENTER>
+
+<P><A HREF="#top">To the Top</A> </P>
+
+<P>
+<HR WIDTH="100%"></P>
+
+<CENTER><P><A NAME="hook"></A><FONT SIZE=+4>The Grappling Hook</FONT></P></CENTER>
+
+<CENTER><P><IMG src="grapple.gif" HEIGHT=95 WIDTH=281></P></CENTER>
+
+<H3>The Basics</H3>
+
+<P>First of all you'll want to bind a key to impulse 22, which makes the
+Grappling Hook your current weapon. You should pick a key that is easy
+to hit in the middle of a fire fight . You'll also want to be good at using
+the Mouse Look key, or better yet, have Mouse Look turned on all the time
+with &quot;+mlook&quot;. For example, you could put this in your config.cfg
+or autoexec.cfg file (the second line is optional): </P>
+
+<PRE>bind h &quot;impulse 22&quot;
++mlook
+
+</PRE>
+
+<P>To fire the Hook, press the key to switch to it, then press and <B>hold
+down</B> the fire button (or key). The Hook will shoot out, grapple on
+to whatever it touches first, and then begin to fling you through the air
+towards it. When you let go of fire with the Grappling Hook still selected,
+the Hook will be dislodged. </P>
+
+<P>Here's another option for controlling the Hook, thanks to Stuart MacDougall.
+When you put the following lines in your config file, you should be able
+to switch to the Hook by holding down the &quot;/&quot; key, and automatically
+switch back to your regular weapon by letting go of the &quot;/&quot; key.
+</P>
+
+<PRE>alias gimp1 &quot;impulse 1; alias gweap &quot;impulse 1&quot;&quot;
+alias gimp2 &quot;impulse 2; alias gweap &quot;impulse 2&quot;&quot;
+alias gimp3 &quot;impulse 3; alias gweap &quot;impulse 3&quot;&quot;
+alias gimp4 &quot;impulse 4; alias gweap &quot;impulse 4&quot;&quot;
+alias gimp5 &quot;impulse 5; alias gweap &quot;impulse 5&quot;&quot;
+alias gimp6 &quot;impulse 6; alias gweap &quot;impulse 6&quot;&quot;
+alias gimp7 &quot;impulse 7; alias gweap &quot;impulse 7&quot;&quot;
+alias gimp8 &quot;impulse 8; alias gweap &quot;impulse 8&quot;&quot;
+bind 1 gimp1
+bind 2 gimp2
+bind 3 gimp3
+bind 4 gimp4
+bind 5 gimp5
+bind 6 gimp6
+bind 7 gimp7
+bind 8 gimp8
+alias gweap &quot;impulse 2&quot;
+alias +grap &quot;impulse 22&quot;
+alias -grap &quot;gweap&quot;
+bind / &quot;+grap&quot;
+</PRE>
+
+<H3>Getting Fancy</H3>
+
+<P>The one special tactic that comes in handy more often than anything
+else is being able to fire a weapon while simultaniously grappling onto
+something. You can accomplish this feat simply by firing your Hook, waiting
+for it to hit something, and then with the fire button still held down,
+pressing a key to change to another weapon (either a number key or the
+Next Weapon key). You can then let go of fire, switch to other weapons,
+etc., without the Grappling Hook releasing. You can also switch back to
+the Hook while <B>remaining</B> grappled by holding down fire while switching
+back. The grapple will only be released when you let go of fire with the
+Hook selected. </P>
+
+<H3>Moving Quickly</H3>
+
+<P>The Grappling Hook is great for getting where you want to go quickly,
+and for getting to areas of the map that you would normally not be able
+to get to directly. If you aren't one of the lucky few with a lag-free
+T1 connection to the Internet, you should try to let go of the fire button
+a little bit before you arrive at the end of the grappling hook (to compensate
+for lag) so that you aren't helplessly stuck to a wall, floor, or ceiling
+for longer than is necessary. Also, don't forget to keep on running forwards
+while the hook is in flight (for maximum <I>getting there</I> speed), once
+it is released it'll keep flying on it's original path no matter how you
+move or turn. </P>
+
+<H3>Killing People</H3>
+
+<P>The Grappling Hook can also be used against humans. :) It can be difficult
+to hit a person with the Grappling Hook, especially when there is some
+lag or the target is moving rather quickly, but it can be done (practice
+helps). Once you grapple onto somebody you will be flung towards them (as
+you might expect), and as long as you keep fire held down your Hook will
+be slowly ripping chunks of armor and flesh out of them. For the most part
+you are at the target's whim as far as moving around is concerned, but
+you <B>can</B> still strafe left and right to some degree, which will make
+you a harder target for them to shoot off. The most effective way to kill
+someone with a Hook is to grapple them, and then while in flight (or while
+already hooked onto them) switch to a non-explosive weapon and begin shooting
+them at the same time. This has the advantage of doing more damage than
+a normal weapon by itself would do, and aiming is rather easy at point
+blank. The disadvantage, of course, is that it is also easy for the target
+to hit you, and if they have a weapon like a Double Barreled Shotgun that
+is especially potent at close range, watch out! (Also be careful of suicidal
+maniacs who will jump in Lava (with you along for the ride!) as soon as
+you grapple them!)</P>
+
+<P><BR clear=all>
+</P>
+
+<H3>Sniping &amp; Camping</H3>
+
+<P>Yes, let's face it, the Grappling Hook is an amazingly effective <B>snipe-aid</B>.
+To snipe with the Hook, simply grapple up into a high, dark corner, switch
+weapons as stated above (so that you remain hanging from the grapple),
+and pick off the little people down below at your leisure. Don't forget
+that in addition to grappling to walls and ceilings, you can also grapple
+onto the sky, which is really just a ceiling with a special type of texture
+applied to it. Likewise, the Grappling Hook can also be a rather effective
+<B>anti-sniping</B> weapon. Since snipers and campers usually don't do
+a lot of moving, they are relatively easy targets for the Hook. People
+who are sniping while hanging from a grapple are especially easy to grab
+onto, since they don't do any moving at all.</P>
+
+<P><A HREF="#top">To the Top</A> </P>
+
+<P>
+<HR WIDTH="100%"></P>
+
+<CENTER><P><A NAME="runes"></A><FONT SIZE=+4>RUNES</FONT></P></CENTER>
+
+<CENTER><TABLE BORDER=1 CELLSPACING=0 CELLPADDING=2 >
+<TR>
+<TD><IMG src="rune1.gif" HEIGHT=90 WIDTH=90></TD>
+
+<TD><B><FONT SIZE=+2>Earth Magic</FONT></B> 
+<P><BR>
+The rune of Earth Magic grants the power of RESISTANCE to its holder. He
+becomes less susceptible from attacks. All damage he receives does half
+its power. You can identify someone with this run in that they will make
+the invincible sound (from the Pentagram of Protection) but do not have
+the &quot;glow&quot; that surrounds someone with the Pentagram.</P>
+</TD>
+</TR>
+
+<TR>
+<TD><IMG src="rune2.gif" HEIGHT=90 WIDTH=90></TD>
+
+<TD><B><FONT SIZE=+2>Black Magic</FONT></B> 
+<P><BR>
+The rune of Black Magic grants the power of STRENGTH to its holder. His
+weapons and attacks do more damage. All damage he dishes out is doubled.
+You can identify someone with this rune in that he will make the Quad sound
+when attacking, but will not have the &quot;glow&quot; that surrounds someone
+empowered with the Quad Damage. If you have the rune of Black Magic and
+the Quad Damage, you do EIGHT times the damage.<BR clear=left>
+</P>
+</TD>
+</TR>
+
+<TR>
+<TD><IMG src="rune3.gif" HEIGHT=90 WIDTH=90></TD>
+
+<TD><B><FONT SIZE=+2>Hell Magic</FONT></B> 
+<P><BR>
+The rune of Hell Magic grants the power of HASTE to its holder. The shotgun,
+super shotgun, grendade and rocket launchers all fire at double the rate.
+The nail guns are unaffected. You can identify someone with this rune because
+you will hear a &quot;roar&quot; as the person fires. <BR clear=left>
+</P>
+</TD>
+</TR>
+
+<TR>
+<TD><IMG src="rune4.gif" HEIGHT=90 WIDTH=90></TD>
+
+<TD><FONT SIZE=+2><B>Elder Magic</B> </FONT>
+<P>The rune of Elder Magic grants the power of REGENERATION to its holder.
+The holder's health will regenerate and increase of the rate of four units
+per second. The holder may also pick up mega-health increasing packets
+(as known as the 100% health) and not have it drain. This allows the holder
+of the Elder Magic rune to have up to 250% health. You can identify someone
+with this rune in that he will make the healing item sound (when you pick
+up the 15% health pack) when regenerating. </P>
+</TD>
+</TR>
+</TABLE></CENTER>
+
+<P><A HREF="#top">To the Top</A> </P>
+
+<CENTER><P>
+<HR WIDTH="100%"></P></CENTER>
+
+</BODY>
+</HTML>

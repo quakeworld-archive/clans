@@ -1,0 +1,185 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN">
+<HTML>
+<head>
+<meta charset="utf-8">
+<title>Nasty Beasts Inc. (NBI) - QWRing Mod Instructions</title>
+
+   <META NAME="GENERATOR" CONTENT="Mozilla/3.01Gold (Win95; I) [Netscape]">
+<style>
+#panel1 { position: absolute; box-sizing: border-box; overflow: hidden auto; scrollbar-width: none; padding: 8px; background: #000000; left: 0px; top: 0; bottom: 0; position: fixed; width: 150px }
+#panel1, #panel1 table { color: #FFFFFF }
+#panel1 a { color: #FFFFFF }
+body { position: relative; margin: 0px 0px 0 150px; padding: 8px }
+</style>
+<style>html { cursor: default; }</style>
+</head>
+<BODY BGCOLOR="Black" TEXT="Silver" LINK="Green" VLINK="Green" ALINK="Yellow">
+<div id="panel1">
+
+
+
+
+<CENTER><IMG src="nbi-logo.gif" HEIGHT=126 WIDTH=100><BR>
+<BR>
+<BR>
+</CENTER>
+
+
+
+
+
+
+
+
+<a href="./">
+<img name="intro_" src="intro.jpg" border=0></a><br>
+
+<a href="news.html">
+<img name="news_" src="news.jpg" border=0></a><br>
+
+<a href="bio.html">
+<img name="bio_" src="bio.jpg" border=0></a><br>
+
+<a href="contest.html">
+<img name="contest_" src="contest.jpg" border=0></a><br>
+
+
+
+
+
+<a href="config.html">
+<img name="configs_" src="configs.jpg" border=0></a><br>
+
+<a href="members.html">
+<img name="roster_" src="roster.jpg" border=0></a><br>
+
+<a href="guestbook.html">
+<img name="comments_" src="comments.jpg" border=0></a><br>
+
+
+
+<a href="ranking.html">
+<img name="ranking_" src="ranking.jpg" border=0></a><br>
+
+<a href="clanwars.html">
+<img name="clanwars_" src="clanwars.jpg" border=0></a><br>
+
+<a href="servers.html">
+<img name="servers_" src="servers.jpg" border=0></a><br>
+
+<a href="ctf.html">
+<img name="ctf_" src="ctf.jpg" border=0></a><br>
+
+<a href="stats.html">
+<img name="stats_" src="stats.jpg" border=0></a><br>
+
+<a href="gallery.html">
+<img name="gallery_" src="gallery.jpg" border=0></a><br>
+
+<a href="files.html">
+<img name="files_" src="files.jpg" border=0></a><br>
+
+<a href="links.html">
+<img name="links_" src="links.jpg" border=0></a><br>
+
+<a href="liga.html">
+<img name="liga_" src="liga.jpg" border=0></a><br>
+
+<a href="dk.html">
+<img name="national_" src="national.jpg" border=0></a><br>
+
+<CENTER>
+<HR ALIGN=CENTER SIZE=4></CENTER>
+<br>
+<ADDRESS>NBI-Garfield </ADDRESS>
+
+
+
+</div>
+
+<A NAME="index"></a>
+<CENTER><P></CENTER>
+</P>
+<p><CENTER><FONT COLOR="Gold" SIZE="-1">This page last updated: Thursday April 24, 1997 by Sage</FONT></CENTER></p>
+
+<h3>Index</h3>
+<ul>
+<li><a href="#gameplay">Gameplay Differences</a></li>
+<li><a href="#install">Installing the Mod</a></li>
+<li><a href="#custom">Customizing the Mod</a></li>
+<li><a href="#compswitch">Switching to Competition Mode</a></li>
+<li><a href="#skirmswitch">Switching to Skirmish Mode</a></li>
+<li><a href="#admin">Becoming an Admin</a></li>
+<li><a href="#settings">Changing Server Settings for a Match</a></li>
+<li><a href="#maps">Changing Maps</a></li>
+<li><a href="#matchstart">Starting Matches</a></li>
+<li><a href="#timerstart">Starting the Timer Manually</a></li>
+</ul>
+
+<A NAME="gameplay"></a>
+<h2>Gameplay Differences</h2>
+<a href="#index">Back to Index</a><br>
+<p>This isn't an instruction, but i'm going to be changing the format of this doc soon anyway.  The CR mod made no significant changes to Quake gameplay.  This mod does.  I felt that there were significant improvements that could be made that would be acceptable to just about everyone.  There are a great many suggestions that have been made on gameplay changes, however, I've tried to be fairly conservative.  Anyway, here they are:<br><br>
+Respawn System.  The respawn order has been made random and telefrags have been virtually eliminated from spawns.(telefrags on teleporters have remained unchanged).  The mod will attempt to find a spawn spot at random that is not occupied.  It will never spawn you at the same spot as your previous spot.  If it cannot locate a spot, it will spawn the player at a health box.  This allows for about 10 additional "temporary" spawn locations in addition to the 6 real spawns.  If those locations are taken(such as at the start of a very large match), it will force at 0 to 3 second delay and then reattempt the spawn.<br><br>
+Weapon Switching.  QW has 2 new weapon switch features, b_switch and w_switch, therefore, I have removed 'noswitch' due to its redundance.  However, I did make one change to the "automounting".  The id progs will autoswitch you to a weapon you run over even if you already had the weapon and ammo for it.  This is rather silly IMO.  If you had the weapon and ammo and you wanted to use the weapon, you'd already be using it.  Therefore, in this mod, if you run over a weapon that you have and have ammo for, it will not switch you.</p>
+
+<A NAME="install"></a>
+<h2>Installing the Mod</h2>
+<a href="#index">Back to Index</a><br>
+<p>Get a copy of the qwprogs.dat.  Create a directory under your quake directory called qwring.  Copy your qwprogs.dat to this directory.  Start the server with qwsv.exe +gamedir qwring.</p>
+
+<A NAME="custom"></a>
+<h2>Customizing the Mod</h2>
+<a href="#index">Back to Index</a><br>
+<p>Get a copy of the settings.qc file from here or from the Resource page. 
+ Make any changes you like.  Minimum things to change are the admin code and the server greeting. Take this modified settings.qc and send it to .  Attach the settings.qc to the email.  In the topic of the email, put in QWRing Custom Server Request.  In the contents of the email, put in your clan name or server name or something unique to identify this server in our records.  We keep these settings.qc's on file to make distribution of later versions easier and we need to have a way to identify each server.  You must attach a settings.qc file, with the number of requests I expect to get, I can't have people sending me an email saying "please change the admin code to this and the greeting to this and i want these levels in the pls, blah blah blah".  <BR><BR>Ohh, if you don't receive the progs.dat in 48 hours, send me an email. It will never actually take this long, I expect to have a 6 or 12 hour turn-around time max on these, however, on the off-chance that i'm out of town I don't want a flood in my mailbox.</p>
+
+<A NAME="compswitch"></a>
+<h2>Switching to Competition Mode</h2>
+<a href="#index">Back to Index</a><br>
+<p>There are two ways to switch to clan mode, with an admin or without.  If you have an admin, that admin just has to type 'modeset'.  This will automatically restart the level in clan mode.  If you don't have an admin, have someone type 'modeset' in the console.  It will then send a message to every player that a change to clan mode has been requested.  If you agree with the switch, type 'yes' in the console.  If 70% of the players on the server type in 'yes', the server will automatically restart the level in clan mode.</p>
+
+<A NAME="skirmswitch"></a>
+<h2>Switching to Skirmish Mode</h2>
+<a href="#index">Back to Index</a><br>
+<p>There are two ways to switch to skirmish mode, with an admin or without.  If you have an admin, that admin just has to type 'modeset'.  This will automatically restart the level in skirmish.  If you don't have an admin, it is necessary to wait till the server switches back automatically.  The server will do so 10 minutes after the last match has occured.  No modeset vote is allowed due to the problems associated with players using this command while others were trying to start a match.</p>
+
+<A NAME="admin"></a>
+<h2>Becoming an Admin</h2>
+<a href="#index">Back to Index</a><br>
+<p>There are two ways to become an admin(anyone detecting a trend in these docs?).  Either with an admin code or without.  An admin code is a tool that server administrators or QWRing officials use to the control the server.  If you have this code, you can type 'admin' and then each 4 digits of the code into the console.  These must be on seperate lines:<br><br>
+admin <br> 1 <br> 2 <br> 3 <br> 4 <br><br> The server will prompt you for each number after you type in 'admin'.  The second method is to use the election feature.  This is intended for clans to use to set gameplay settings for their matches.  This only works in clan mode.  Make a decision as to who will become the admin.  That player should type 'elect' in the console.  It will then prompt all the other players if they agree.  If you agree, type 'yes' in the console.  Once 70% of players have agreed, the server will give that player admin access.  You must have at least 2 players on the server for an election.</p>
+
+<A NAME="settings"></a>
+<h2>Changing Server Settings for a Match</h2>
+<a href="#index">Back to Index</a><br>
+<p>Server settings include:
+<ul>
+<li>number of players allowed per team
+<li>number of teams allowed
+<li>deathmatch mode
+<li>teamplay mode
+<li>match length
+<li>etc...
+</ul>
+There are, you guessed it! two ways to change server settings.  Both of them involve having an admin.  You can either have an admin by vote or by admin code.  See <A HREF="#admin">Becoming an Admin</A>.  Once you have an admin, that admin can use commands such as tmset, dmset, matchup, matchdown, lockout, lockmax, lockteam, skick, etc.</p>
+
+<A NAME="maps"></a>
+<h2>Changing Maps</h2>
+<a href="#index">Back to Index</a><br>
+<p>All map changes are done by the Warp command.  Type in 'warp' and you will be prompted for the episode number and the level number.  Episode 5 is the deathmatch levels, Episode 6 is the start level and Episode 7 is the custom levels if that server is running any.  If you are an admin, the server will immediately switch to that level.  If you are not an admin, a vote will be initiated.  You need 70% of the vote for the level switch to be approved.</p>
+
+<A NAME="matchstart"></a>
+<h2>Starting Matches</h2>
+<a href="#index">Back to Index</a><br>
+<p>You must first switch the mod into A HREF="#compswitch">clan mode</A> and change the server <A HREF="#settings">settings</A> to your liking.  Now, decide who will be on each team(this should be obvious).  Make sure that everyone who is going to be on your team has the same 'team' field.  You can check this by bringing up the score screen(TAB).  Make sure you limit your 'team' field to 4 characters.  To change your 'team' field, just type "team teamname" at the console.  Once you've done this, have everyone on your team type "ready" at the console.  Now make sure everyone has the same skin or the same colors, either is good as long as you can tell the teams apart.  The mod has no built in way to ensure that the teams are distinguishable, this is completely up to you.  To see the skins that everyone on your clan is using type "clanlist" at the console.  To see the skins that everyone on the server is using type "playerlist".  Once you've done that, bug the other teams till they type "ready" and get their skins sorted out.  Once everyone has "readied up", the match timer will start automatically.  30 seconds later, the match will start.  Typing "notready" will remove you from you team and stop the timer if it is running.</p>
+
+<A NAME="timerstart"></a>
+<h2>Starting the Timer Manually</h2>
+<a href="#index">Back to Index</a><br>
+<p>If there are people who haven't typed in "ready" or people who aren't playing in the match, the timer won't be able to start automatically.  You'll have to do it by hand.  This is done by the "timerstart" command.  If you have an admin, they can type "timerstart" and the timer will start immediately.  If you don't have an admin, you can use the "timerstart" command by vote.  Have a player type in "timerstart" and it will prompt the remaining people on the server if they agree.  If you agree, type in "yes" at the console.  Once 70% of the people on the server have agreed, the match will start. </p>
+
+<br>
+<p><CENTER><FONT COLOR="Gold" SIZE="-1">This page is maintained by Marmot<br>The QWRing and QWRing Ladder are managed by Marmot and Entropy<br>All html and ideas contained within these pages are property of QWRing.<br>All product designations and graphics in this and the following pages are trademarks of their respective companies.</FONT></CENTER></p>
+</body>
+</html>

@@ -1,0 +1,43 @@
+I #vicious_vikings kan man generelt snakke om hva man vil, 
+så lenge man viser hensyn til alle andre i kanalen
+noe som innebærer:
+
+1. Ingen flooding
+2. Ingen unødig repetisjon eller reklamering av noe slag.
+   (Unntak for reklame som gjelder VV-relatert saker, 
+   som kamper, treninger o.l )
+3. Ingen utskjelling av hverandre. (Dersom man bare tuller,
+   får man legge til en ";)" på slutten av setningen...) 
+4. Ingen op'ing av ikke-vv-personer uten spesiell grunn.
+   (Ingen op'ing bare fordi DU kjenner vedkommende, de
+   andre op'ene tilstede må også være enige)
+5. Alle VV-medlemmer, skal ha @ dersom de ikke har brutt
+   retningslinjene
+6. Dersom noen av OP'ene bryter retningslinjene, vil de først bli
+   suspendet (dvs de ikke får op) i EN dag. Ved gjentatte
+   brudd vil de bli suspendet for en lengre periode.
+   Ved misbruk av OP, mister man rettigheten til å få OP.
+7. For ikke-VV-medlemmer, vil brudd på retningslinjene
+   føre til først en irettesettelse fra en av op'ene. 
+   Dersom vedkommende ikke skjerper seg, blir vedkommende kick'et 
+   fra kanalen, for deretter å bli BANN'et dersom vedkommende,
+   ikke respekterer op'enes avgjørelse.
+8. Dessuten skal man ikke avgjøre personlige uoverenstemmelser
+   i #vv, dette vil isåfall føre til UMIDDELBAR suspension
+   av op'ene som er innvolert, og kicking av de non-VV-personene
+   som er innblandet. 
+
+Når det gjelder makt-strukturen blant op'ene er det MEGET
+enkelt:
+
+Kanaleier: BM (alle rettigheter)
+High council: Nin, Icey, Flare og Dustman (kan suspende alle utenom BM)
+VV-medlemmer: alle VV-soldater (kan bare suspende de under seg)
+VV-friends: gode venner av VV (kan ikke suspende)
+
+Alle OP'ene har selvfølgelig plikt og mulighet til å benytte
+seg av kick, ban og suspend i de situasjoner som krever
+det, men vi ønsker selvfølgelig å unngå at situasjoner
+blir så tilspisset at dette er nødvendig :)
+
+	- BM

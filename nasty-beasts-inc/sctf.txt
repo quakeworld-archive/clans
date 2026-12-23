@@ -1,0 +1,290 @@
+Type sctfhelp at the console to get some help...also see http://
+home3.inet.tele.dk/viper/sctf.htm.
+
+Sorry that this file is short, but I just don't like writing readme.txt
+files :)
+
+***********************************
+If the pak0.pak sctf is not out yet:
+***********************************
+
+Just put this progs.dat in a dir along with the ctf pak0.pak
+and *.ent files and *.bsp in the maps directory of this patch's
+dir.  You can even replace the progs.dat from your ctf dir with
+this progs.dat.
+
+=================================
+If you already have ctf installed
+=================================
+For people who are clients, just put the pak1.pak file
+into your ctf directory, it shouldn't replace anything.
+For people running servers, replace the progs.dat with
+ctf's progs.dat and also do the step of installing the
+pak1.pak file above.
+
+======================
+Installing Client Side
+======================
+Just put the pak1.pak file in a directory in quake, then get the
+pak0.pak (client side of ctf) at http://quake.threewave.com,
+and follow the directions there of installing their .pak.
+
+======================
+Installing Server Side
+======================
+Read the above, after that step, make a maps dir in the dir
+you put the pak0.pak file in and move all the *.ent files into
+that dir.  Then use this pakie.exe file and extract all the
+*.bsp files from id1\pak0.pak and from id1\pak1.pak.  Then
+move all the *.bsp files to where sctf's pak0.pak dir is and
+into the maps dir.  After that, move dobsp.bat and qbsp.exe
+into that maps dir.  Then type dobsp, after that, you're done!
+Then, move the sctf progs.dat file into that directory.
+
+==================
+Setting a Password (Admins ONLY!)
+==================
+Use the temp1 variable to set it (if you don't want admin
+access set temp1 to 0).  You MUST HAVE 9 digits in
+the temp1 variable...the format is (type at the console:)
+temp1 <number>.  The format of this is shown below in the
+example...
+
+ 123 222 003
+ --- --- ---
+  |   |   |
+  |   |   |
+  |   | Third impulse that must be entered
+  |   |
+  | Second impulse that must be entered
+  |
+First impulse that must be entered
+
+]temp1 123222003
+
+123 - Indicates the first impulse you must use
+222 - Indicates the second impulse you must use
+003 - Indicates the third impulse you must use
+
+So you would bind a key like this (bind any key if you want to!
+[ie, replace j with something else if you want]):
+
+bind j "impulse 123;wait;impulse 222;wait;impulse 3"
+
+That should give you admin access!
+
+PLEASE NOTE THAT EACH OF THE THREE DIGITS MUST BE LOWER THAN 227
+
+IMPORTANT NOTE: To execute this you must type oper at the
+console, so the order of the example is as follows:
+
+]oper
+
+Now the admin lifts the console up and presses the key he/she
+binds.
+
+====================================
+Setting the Percentage of Ctf levels
+====================================
+
+Use the registered variable, set it to 101 if you don't want
+the sctf code to pick ctf levels.  It's sort of like this.
+
+]registered 60
+
+That will make the sctf code pick CTF levels 60 % of the time
+during a level change.
+
+==============
+Admin Commands
+==============
+
+k -- Kick people
+b -- Ban people
+level -- Pick a level
+reload -- Reload server
+team -- set teamplay
+death -- set deathmatch
+changeteams -- change someone's current team
+op -- give someone ops
+deop -- remove someone's ops
+observ -- change someone into an observer
+reg -- set registered (other wise known as the percentage of levels in SCTF)
+gib -- force someone to be gibbed
+
+====================
+Commands for Anybody
+====================
+
+who -- shows whose on the server (* - Admin, @ - Op)
+tweapon -- throws current weapon
+steam -- shows current teamplay
+sdeath -- shows current deathmatch
+throwflag -- throws current flag
+getflag -- allows you to get your own flag
+returnflag (rflag) -- if you have your own flag, it will be returned
+throwpack -- throws your backpack
+throwarmor -- throws your armor
+srune -- toggles second power rune
+
+===============
+Teamplay Values (I know about)
+===============
+
+Teamplay 0 -- SDM (Super Deathmatch), all for themselves!
+
+Teamplay 1 -- SDM (Super Deathmatch), it has teamplay on so you can't
+              hurt people or yourself
+
+Teamplay 3 -- SDM (Super Deathmatch), you can't hurt teammates but you
+              can hurt yourself
+
+Teamplay 1507 -- SCTF that will allow anyone that doesn't have the CTF
+                 or SCTF client side to join the server (no custom
+                 models are used and the observer is used!)
+
+Teamplay 2019 -- CTF (Capture The Flag) v3.5 with the included weapons
+                 and observers
+
+Teamplay 4067 -- Store weapons to SCTF which will store your weapons,
+                 so if you touched a nailgun twice, you have two nail-
+                 guns and can throw two of them
+
+Teamplay 5091 -- Random spawn without observer
+
+Teamplay 6115 -- Don't count weapons but random spawn...
+
+Teamplay 8163 -- Let items spawn randomly (ie, where a rocket launcher
+                 was could have a grenade launcher spawned there, good
+                 for anti-camping!)
+
+Teamplay 10211 -- Custom sctf with new levels
+
+Teamplay 12259 -- Store weapons to SCTF and new levels (custom sctf)
+
+My email if you have any comments, questions:
+    
+
+[TGM] [Inferno]
+
+DISCLAIMER:  [TGM] [Inferno] ()
+is not responsible for any harm or psychological affects, loss
+of sleep, fatigue or general irresponsibility from playing this patch.
+
+
+Here's what Zoid wrote:
+
+Title    : Threewave Capture
+Filename : 3wctf301.zip
+Version  : 3.01
+Date     : 96-11-22
+Author   : Dave 'Zoid' Kirsch
+Email    : 
+
+Intro
+-----
+
+You must install this package to play on servers using the custom ThreeWave
+flag models and levels.
+
+[3.01 fixes a problem with the map 'Vertigo.'  Players do not need to
+download this version.  Your maps will work fine.  Server operators do
+need to download this version, since it will stop the crashes occuring
+on the server when this level is loaded].
+
+Installation Instructions
+-------------------------
+
+READ THESE THOROUGHLY BEFORE INSTALLING
+
+1. Make a directory/folder called "ctf" in your Quake directory.  For example:
+
+	C:\>cd quake
+	C:\QUAKE>mkdir ctf
+
+2. Copy the pak0.pak file from this archive into this new directory called
+   ctf.  DO NOT OVERWRITE YOUR EXISTING PAK0.PAK FILE!  For example:
+
+   	C:\>copy download\pak0.pak c:\quake\ctf
+
+3. When running Quake for Internet play on the Custom ThreeWave Servers, you
+   must add a -game option.  For example:
+
+   q95 -game ctf
+
+   Make sure you do not have an existing -game option in your q95.bat file.
+   Windows 95 users should double check their shortcuts if you use them.
+
+4. Connect to a server running ThreeWave CTF in Custom mode
+   You can find a list at http://quake.threewave.com/capture.shtml
+
+If you get an error about a model or map not being found, you installed the 
+pak incorrectly.
+
+The Maps
+--------
+
+File  Name                   Author
+ctf1  McKinley Base          Dave 'Zoid' Kirsch <>
+ctf2  The Kiln               Brian Wight <>
+ctf3  DySpHoRiA              Chris 'b0rt' Thibodeaux <>
+ctf4  The Forgotten Mines    Brian Wight <>
+ctf5  Da Ancient War Grounds Matthew 'DaBug' Hooper <>
+ctf6  Vertigo                Dale 'Midiguy' B. <>
+ctf7  Tale of Two Cities     Jamie Mactaggart <>
+ctf8  The StrongBox          Brent '[Drizzt]' Mcleod <>
+
+Special thanks to all the map authors for their contributions.
+
+Other contributors
+------------------
+
+John Spickes aka Guru <> for JTEAM
+Aegis - moral support and general overexcited Quake guy
+Beowulf - my cat who keeps getting me fragged when he jumps on my keyboard 
+  or starts chasing my mouse
+"Mike" <> for Morning Star (Hook)
+Tom "Bjorn" Klok <> for original ideas such as the runes 
+  and capture games, various suggestions and bug fixes.  Check his server at 
+  quake.mindlink.net, 204.174.17.22
+Kevin "Trojan[CampQ]" Hodgson <> for modifing e4m5.
+Byron "Wonko" Long <> for adding Flag Status reports 
+  via impulse 23.
+Michael "McBain" Peckman for the PreviousWeaponCommand (impulse 69)
+
+The custom Skin man:  Ryan 'Grey_Ghost' Lacouture <>
+
+                 +---------- The ThreeWave Web Dudes ----------+
+                 |  Blake 'Coder' Winton <>  |
+                 |  Synthesizer Punk <>   |
+                 +---------------------------------------------+
+
+                           - And Special Thanks To -
+                           Brian 'Whaleboy' Cozzens
+                                    - of -
+                                    QuakeX
+                            The Quake Expansion Group
+                        http://www.planetquake.com/quakex/
+                       For his work on the Team Logo textures
+                               And the Flag models
+
+Copyright and Distribution Permissions
+--------------------------------------
+
+THE BETA RELEASE CAN NOT BE USED IN ANY FORM BUT FOR PLAYING ON
+quake2.threewave.com.  THIS IS NOT A FULL RELEASE.  YOU MAY NOT EXTRACT
+THE LEVELS FROM THIS RELEASE AND USE THEM ON YOUR SERVERS.  Please wait
+for the full release as this is a test--bugs are being ironed out with
+these levels.
+
+DISCLAIMER:  Dave 'Zoid' Kirsch is not responsible for any harm or
+psychological affects, loss of sleep, fatigue or general
+irresponsibility from playing this patch.
+
+Availability
+------------
+
+This modification is available from the following places:
+
+WWW   : http://quake.threewave.com/
+

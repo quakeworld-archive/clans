@@ -1,0 +1,216 @@
+OrangeWorld 1.1                                            31 may, 1997
+................                                        
+
+This is a patch for a quake world server ( not Quake ).  It contains
+the following modifications:
+
+still in development: admin, ctf, female, protection
+   
+  admin           - administration:
+
+                    allows runtime configuration of the modules.
+                    at the moment random weapons, and runes are
+                    configurable.
+
+  airfist         - airfist:
+
+	            a big gun sort of thing which blows anything
+		    out of the way.
+
+  burn            - burning:
+  
+                    fire!  when hit by the weld gun you can get
+		    set on fire.
+
+  chain           - chain lightning gun:
+
+		    adapted from the one found in the pain keep 
+		    patch, this one unfortunately doesn't have the
+		    orange beams.  but can be found on 8 twice.
+
+  ctf             - capture the flag:
+  
+                    allows maps with flags to operate in ctf mode.
+
+  female          - female player:
+
+                    a female .mdl file, with sounds
+
+  freeze          - freeze gun:
+  
+                    sort of blue grenade launcher, on 6 twice.
+		    (sorted)
+
+  gatling         - gatling gun:
+
+                    very big gun.  bound to the 9 key
+
+  help            - user help:
+  
+                    aliases the help-server command to bring up help.
+		    provides impulse commands and aliases for all other
+		    featured modules.
+
+  holo            - holoquake ( aka holoduke ):
+  
+                    remember the holoduke, here's one for quake.  stands
+		    firing, uses 10 energy cells, only one allowed.
+		    
+		    holo - create holoquake
+                    unholo - destroy holo
+
+  hook            - grapple hook:
+                    
+		    much better version than that silly mace on ctf.
+		    the impulses for this are 'stuffed' to players so
+		    all they have to do is bind a key to +hook.
+
+  levelselect     - level select:
+  
+                    very handy module which can define how the levels are
+		    played.  some examples are included, includes random
+		    levels.
+
+  motd            - message of the day:
+  
+                    the login screen of the server, now features changing
+		    messages.  unfortunately almost never read.
+
+  protect         - player protection:
+  
+                    new spawning players are given 666 protection for
+		    6 seconds.
+
+  proximity       - proximity mine:
+  
+                    select the grenade twice, fire and a little parcel is
+		    dropped.  it hits the floor jumps up, and spins around
+		    then the unlucky player who walks into it goes boom!
+
+  random          - random objects:
+  
+                    randomizes placings of objects, there are object groups
+		    and each object in that group is randomly placed.  its
+		    there to stop campers, and to help people who don't know
+		    the level too well.
+
+  runes           - runes:
+  
+                    those ctf runes in full, haste, strength, protection,
+		    and regeneration.
+
+  serverconsole   - server console:
+  
+                    a less verbose version of console output to the servers
+		    console.  plus here logging commands have been added, this
+		    can be changed to taste.
+
+  shotgun         - shotgun shells:
+	
+	            ejected shotgun shell casings for the shotgun and
+		    super shotgun.
+
+  status          - Status Bar:
+  
+                    informs the player to which rune they are carrying, and
+                    the gl weapon (grenade/proximity/freeze)
+
+  telefrag        - telefrag protect:
+                    
+		    when player respawn every spawn point will be checked
+		    and the player will be teleported to that point.
+		    
+  weldgun         - weldgun:
+  
+                    changes the nailgun to fire molten blobs of iron.
+		    
+...............................................................................
+
+notes:
+
+. copy the skins directory into your qw/skins directory, its the frozen
+  skins - if that module is used
+
+. read the file docs/compiling.txt for information regarding recompilation
+  of the progs.dat file
+
+. any weapon upgrades please suggest, i would like .mdls to go with them
+  check out docs/help.txt for details
+  
+..............................................................................
+
+changes:
+
+        . fixed two backpack drop with chain lightning gun
+1.0     <released>
+        . added chain lightning gun
+        . added unholo command to destroy a holoquake
+        . added teleport effect to freeze gun
+        . fixed weapons status bar that doesn't show without rune
+0.9c    <released>
+        . added short names to the status bar
+        . added weapons to status bar
+0.9     <released>
+        . added female module
+        . ctf friendly grapple hook (impulse 22)
+        . changed default level selection to random
+        . added protection module
+        . added attack_finished = freeze (time) 
+        . removed bug when frozen player falls, server crashes
+        . added ctf module
+        . changed burning death to use burning sequence
+        . anti-telefrag module fixed
+        . gatling gun shell cases removed
+0.6c    <released>
+        . popsicles replaced with frozen gibs
+0.6b    <withheld>
+        . freeze gun skin properly fixed (hoho)
+	. when frozen player killed, they shatter into popsicles
+0.6a    <released>
+        . fixed the frozen skin, accidently removed a bit
+	. full module help included for the console (help-server)
+0.6     <withheld>
+0.5b    <released>
+        . frozen skins for male and female
+0.5a    <released>
+        . actually compiles in win32 using provided programs
+0.5     <released>
+        . new shotgun shell cases - ones which don't glow in the dark
+	. freeze gun now works
+	. messages relevant to home server removed for release version
+	. status bar fixed for 320x240, 360x480
+0.4e    <released>
+        . tonnes of stuff
+	
+...............................................................................
+
+credits:
+
+  Jet @ Club.Louise, member of Clan Scion - me,                
+
+  Johannes Plass - author of the original ServerModules,
+                                              
+
+  Bort - author of holoquake
+
+  James Lazarus - Gatling Gun model
+  
+  Simon Francis - Freeze Gun model
+
+  Muff  - getting freeze gun to work in qw,                  
+
+  authors of qranking / qwrap / qnick - check out Urdsgjallar
+
+  those pain keep people - Chain Lightning gun
+  
+...............................................................................
+
+and finally:
+
+  more documentation can be found in docs directory.
+
+  homepage:  http://info.mcc.ac.uk/~mcacsmc
+  
+  server: 130.88.128.166
+  
+...............................................................................
