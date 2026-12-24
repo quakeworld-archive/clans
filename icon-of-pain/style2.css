@@ -1,0 +1,8 @@
+body { max-width: 764px }
+#panel1 { position: absolute; box-sizing: border-box; overflow: hidden auto; scrollbar-width: none; padding: 8px; background: #100029 url('menback5.jpg') no-repeat; left: 0px; top: 0; bottom: 0; position: fixed; width: 244px }
+#panel1, #panel1 table { color: #CAB496 }
+#panel1 a { color: #800080 }
+#panel2 { position: absolute; box-sizing: border-box; overflow: hidden auto; scrollbar-width: none; padding: 8px; background: #100029; left: 0px; top: -110px; right: 0; height: 110px }
+#panel2, #panel2 table { color: #CAB496 }
+#panel2 a { color: #800080 }
+body { position: relative; margin: 110px 0px 0 244px; padding: 8px }

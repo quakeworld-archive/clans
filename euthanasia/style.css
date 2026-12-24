@@ -1,0 +1,12 @@
+#panel1 { position: absolute; box-sizing: border-box; overflow: hidden auto; scrollbar-width: none; padding: 0px; background: #132421 url('leftbak.jpg') no-repeat; left: -178px; top: -40px; bottom: 0; width: 178px }
+#panel1, #panel1 table { color: #FFFFFF }
+#panel1 a { color: #808080 }
+#panel2 { position: absolute; box-sizing: border-box; overflow: hidden auto; scrollbar-width: none; padding: 0px; background: #132421 url('rightbak.jpg') no-repeat; right: -178px; top: -40px; bottom: 0; width: 178px }
+#panel2, #panel2 table { color: #FFFFFF }
+#panel2 a { color: #C0C0C0 }
+#panel3 { position: absolute; box-sizing: border-box; overflow: hidden auto; scrollbar-width: none; padding: 0px; background: #132421 url('topbak.jpg') no-repeat; left: 0px; top: -40px; right: 0; height: 40px }
+#panel3, #panel3 table { color: #FFFFFF }
+#panel3 a { color: #C0C0C0 }
+body { position: relative; margin: 40px 178px 0 178px; padding: 8px }
+body { box-sizing: border-box; width: 668px; min-height: calc(100vh - 40px); margin-left: calc(max(0px, (100% - 1024px) / 2) + 178px) }
+html { cursor: default; }
