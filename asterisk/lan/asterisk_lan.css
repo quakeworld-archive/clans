@@ -1,0 +1,82 @@
+/*--- SWEDISH QUAKE CLAN * ---*/
+
+A:link {color: #ffffff; text-decoration: underline;}
+A:visited {color: #ffffff; text-decoration: underline;}
+A:active {color: #cccccc; text-decoration: none;}
+A:hover {color: #cccccc; text-decoration: none;}
+
+A.m:link {color: #ffffff; text-decoration: none;}
+A.m:visited {color: #ffffff; text-decoration: none;}
+A.m:active {color: #cccccc; text-decoration: none;}
+A.m:hover {color: #cccccc; text-decoration: none;}
+
+
+
+
+TD.bg
+{
+font-size: 12px; 
+font-family: Arial, Verdana, Serif; 
+font-weight: bold; 
+color: #000000; 
+background-color: #808080; 
+text-align: left; 
+vertical-align: middle; 
+letter-spacing: 2px;
+}
+
+TD.menu 
+{
+color: #eeeeee; 
+background-color: #808080; 
+font-size: 12px; font-family: Impact, Arial, Verdana, Serif; 
+text-align: center; 
+letter-spacing: 2px; 
+line-height: 19px;
+}
+
+TD.main 
+{
+color: #eeeeee; 
+background-color: #808080; 
+font-size: 12px; 
+font-family: Arial, Verdana, Serif;
+}
+
+HR 
+{
+color: #eeeeee;
+background-color: #808080; 
+text-align: left; 
+width: 95%; 
+height: 1px;
+}
+
+TD.cm
+{
+text-align: center;
+vertical-align: middle; 
+}
+
+DIV.c
+{
+text-align: center;
+}
+
+input.1
+{ 
+background-color: #777777; 
+color: #ffffff;
+text-align: left;
+font-family: "Andale Mono", Verdana, Serif;
+font-size: 11px;
+}
+
+input.2
+{ 
+background-color: #808080; 
+color: #ffffff;
+text-align: left;
+font-family: "Andale Mono", Verdana, Serif;
+font-size: 11px;
+}

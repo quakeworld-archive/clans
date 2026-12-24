@@ -1,0 +1,10 @@
+body { background: #000000; color: #ffffff; margin: 8px 16px; max-width: 760px; }
+a { color: #ffffff; }
+.menu { margin: 0 0 24px; }
+.menu a { color: #0066ff; font-weight: bold; margin-right: 24px; text-decoration: none; }
+.menu a:hover { color: #ffffff; }
+h1 { font-size: 26px; margin: 16px 0; }
+h2 { background: #000066; color: #0066ff; font-size: 16px; margin: 32px 0 8px; padding: 4px; }
+.wars { border-collapse: collapse; }
+.wars td { padding: 3px 18px 3px 0; }
+.wars .points { color: #999999; }

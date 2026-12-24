@@ -1,0 +1,65 @@
+/*--- SWEDISH QUAKE CLAN * ---*/
+
+A:link {color: #551414; text-decoration: none;}
+A:visited {color: #888888; text-decoration: none;}
+A:active {color: #ffffff; text-decoration: none;}
+A:hover {color: #ffffff; text-decoration: none;}
+
+A.m:link {color: #551414; text-decoration: none;}
+A.m:visited {color: #551414; text-decoration: none;}
+A.m:active {color: #ffffff; text-decoration: none;}
+A.m:hover {color: #ffffff; text-decoration: none;}
+
+TD.bg 
+{
+font-size: 12px; 
+color: #ffffff; 
+background-color: #555550;  
+font-family: Impact, Terminal, Arial, Verdana, Serif; 
+vertical-align: middle; 
+letter-spacing: 2px;
+}
+TD.menu 
+{
+color: #ffffff; 
+background-color: #555550; 
+font-size: 12px; font-family: Impact, Arial, Verdana, Serif; 
+text-align: center; 
+letter-spacing: 2px; 
+line-height: 19px;
+}
+TD.main 
+{
+color: #ffffff; 
+background-color: #555550; 
+font-size: 12px; 
+font-family: Arial, Verdana, Serif;
+}
+TD.tdintd
+{
+color: #ffffff; 
+font-size: 12px; 
+font-family: Arial, Verdana, Serif;
+}
+TD.nick
+{
+color: #551414;
+font-size: 12px; 
+font-family: Arial, Verdana, Serif;
+font-weight: bold
+}
+
+
+HR 
+{
+color: #551414;
+background-color: #555550; 
+text-align: left; 
+width: 95%; 
+height: 1px;
+}
+
+DIV.c
+{
+text-align: center;
+}

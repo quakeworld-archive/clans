@@ -1,0 +1,14 @@
+body { background: #000; color: #C0C0C0; font: bold 12px Verdana, Arial, sans-serif; max-width: 640px; margin: 20px auto; padding: 0 16px; }
+a { color: #C0C0C0; }
+a:hover { color: #FFF; }
+.menu { text-align: center; font-size: 14px; color: #0BDD00; margin-bottom: 30px; }
+.menu a { color: #0BDD00; text-decoration: none; margin: 0 14px; }
+.text { text-align: center; }
+table { margin: 0 auto; }
+td { font: bold 12px Verdana, Arial, sans-serif; }
+td, th { padding: 4px 10px; vertical-align: top; }
+.wars td, .wars th, .crew td, .crew th { text-align: center; font-size: 11px; }
+.crew th { background: #343649; color: #0BDD00; width: 140px; }
+.won { background: darkgreen; }
+.lost { background: darkred; }
+.won a, .lost a { color: #FFF; }

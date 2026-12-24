@@ -1,0 +1,70 @@
+/* TYPOGRAPHY CSS */
+
+BODY, TD, P {
+font-family: 		Tahoma, sans-serif;
+font-size: 			10pt;
+color:				#F6F8FF;
+}
+
+blockquote {
+font-style:			italic;
+}
+
+B {
+font-weight:		bold;
+}
+
+
+.large {
+font-family:		Tahoma, sans-serif;
+font-size:			12pt;
+color:				#F6F8FF;
+font-weight:		bold;
+}
+
+.medium {
+font-family:		Tahoma, sans-serif;
+font-size:			9pt;
+color:				#F6F8FF;
+}
+
+.small {
+font-family:		Tahoma, sans-serif;
+font-size:			8pt;
+color:				#F6F8FF;
+}
+
+.justify {
+text-align:			justify;
+}
+
+A, 
+
+A:active {
+color: 				#F6F8FF;
+text-decoration:	none;
+}
+
+A:hover {
+font-family: 		Tahoma, sans-serif; 
+color: 				#F6F8FF;
+text-decoration:	underline;
+}
+
+A:visited {
+font-family: 		Tahoma, sans-serif; 
+color: 				#F6F8FF;
+}
+
+BODY { background: #000000; margin: 0; }
+A { color: #F6F8FF; text-decoration: none; }
+A:hover { text-decoration: underline; }
+IMG { border: 0; display: block; }
+H1 { font-size: 14pt; text-align: center; margin: 0 0 16px; }
+.site { width: 785px; margin: 10px auto; display: flex; gap: 20px; align-items: flex-start; }
+.menu { width: 163px; margin-top: 20px; flex: none; background: url(images/left_middle.gif) repeat-y; }
+.menu P { margin: 6px 10px; font-size: 13pt; }
+.main { width: 602px; }
+.top { margin-top: 14px; }
+.content { box-sizing: border-box; width: 602px; padding: 10px 115px 20px; border: solid #C0C0C0; border-width: 0 1px; min-height: 260px; }
+.bottom { display: flex; justify-content: space-between; background: url(images/main_bottom.gif) repeat-x; }

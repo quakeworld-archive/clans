@@ -1,0 +1,12 @@
+body { color: #DADBF8; background: #5A5752; font: 10px Arial, sans-serif; margin: 60px 0 20px; }
+a { color: #FFFFFF; text-decoration: none; }
+a:hover { text-decoration: underline; }
+#box { position: relative; width: 628px; height: 375px; margin: 0 auto; }
+#box > img { position: absolute; top: 0; left: 0; }
+#head { font: bold 11px Arial, sans-serif; color: #000; position: absolute; top: 14px; left: 480px; }
+#text { position: absolute; top: 41px; left: 238px; width: 379px; height: 309px; overflow-y: auto; scrollbar-width: thin; scrollbar-color: #DADBF8 transparent; padding-right: 4px; }
+#menu { text-align: center; margin-top: 12px; }
+#menu a { margin: 0 3px; }
+table { font-size: 10px; }
+img { border: 0; }
+.paksu { font-family: "Arial Black", Arial, sans-serif; font-weight: bold; }

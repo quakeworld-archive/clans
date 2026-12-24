@@ -1,0 +1,35 @@
+body { background: #56698b; color: #141414; font: 12px Verdana, Arial, sans-serif; margin: 16px; }
+a { color: #1e69aa; text-decoration: none; }
+a:hover { color: #324b64; text-decoration: underline; }
+img { border: 0; }
+.page { max-width: 760px; margin: 0 auto; background: #c8d1ef; border: 1px solid #000; }
+.banner { display: block; width: 100%; height: auto; }
+.menu { background: #3e9090; border-bottom: 1px solid #30635d; padding: 6px 12px; font: italic bold 14px "Trebuchet MS", Tahoma, sans-serif; }
+.menu a { color: #fff; margin-right: 18px; }
+.menu a:hover, .menu a.active { color: #26264a; text-decoration: none; }
+.content { padding: 4px 20px 12px; }
+h1 { font: italic bold 20px "Trebuchet MS", Tahoma, sans-serif; color: #4b4b71; }
+h2 { font-size: 13px; color: #4b4b71; border-bottom: 1px solid #56698b; padding-bottom: 3px; margin: 22px 0 8px; }
+.years a { margin-right: 10px; }
+.list { width: 100%; border-collapse: collapse; font-size: 11px; }
+.list th { background: #56698b; color: #fff; padding: 4px; }
+.list td { border-bottom: 1px solid #a9b5d8; padding: 3px 4px; text-align: center; }
+.list .left { text-align: left; }
+.win, .win a { color: #23732d; }
+.loss, .loss a { color: #b23333; }
+.draw, .draw a { color: #7d6c08; }
+.topic { font-size: 15px; font-weight: bold; text-align: center; color: #000; margin-bottom: 4px; }
+.result { font-size: 20px; font-weight: bold; text-align: center; margin: 4px; }
+.league { text-align: center; }
+.round { overflow: hidden; }
+.shot { float: right; margin: 0 0 8px 14px; max-width: 380px; }
+.shot img { max-width: 100%; }
+.demo { font-size: 11px; margin: 4px 0; }
+.writer, .question { font-weight: bold; color: #4b4b71; margin-bottom: 2px; }
+.comment { border: 1px solid #56698b; margin: 8px 0; padding: 0 10px; }
+.by { font-weight: bold; color: #4b4b71; }
+.by span { float: right; font-weight: normal; color: #56698b; }
+.news { margin-bottom: 22px; }
+.news h2 span { float: right; font-weight: normal; color: #56698b; }
+.facts th { text-align: left; color: #4b4b71; padding: 2px 16px 2px 0; }
+.copyright { text-align: center; font-size: 10px; color: #56698b; }

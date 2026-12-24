@@ -1,0 +1,67 @@
+
+//Grˆn
+         
+bind "m" "say_team $\Ü RQ: SAFE -ç ê%lë (%b)"
+
+//Rˆd
+
+bind "q" "say_team $\á ENEMY ê%që á"
+
+bind "4" "say_team $\á RQ: ê%lë LOST %O-%E"
+
+bind "i" "say_team $\á RQ: HELP ç ê%lë (%E)"
+
+//Gul
+
+bind "CTRL" "say_team $\à RQ: NO I CANT!"
+
+bind "MWHEELUP" "say_team $\à RQ: QUAD in 15 sec"
+bind "F4" "say_team $\à QUAD in 15 sec"
+
+bind "MWHEELDOWN" "say_team $\à RQ: QUAD in 30 sec"
+bind "F5" "say_team $\à QUAD in 30 sec"
+
+bind "tab" "say_team $\à GET QUAD!"
+bind "5" "say_team $\à GET QUAD!"
+
+bind "6" "say_team $\à GET PENT!"
+
+bind "7" "say_team $\à GET RING!"
+
+bind "j" "say_team $\à RQ: Coming from ç ê%lë"
+
+bind "3" "say_team $\Ü RQ: YOU TAKE!"
+
+bind "8" "say_team $\à RQ: SWITCH ç ê%lë"
+
+//BlÂ
+
+bind "a" "say_team $\â RQ: Took %i"
+
+bind "w" "say_team $\â RQ: I HAVE ê%pë"
+
+//GrÂ
+
+bind "u" "say_team $\ä RQ:%p %Aa:%a h:%h %b ç ê%lë"
+
+bind "k" "say_team $\ä RQ: NEED %u ç ê%lë"
+
+//Rosa
+
+//"say_team $\å RQ: ITEM at: ê%lë"
+bind "n" "say_team $\å RQ: %x ç %y"
+
+bind "2" "say_team $\å RQ: Awaiting ITEM ç ê%lë"
+
+
+//Grˆn    : Ü ($x86)
+//Rˆd     : á ($x87)
+//Gul     : à ($x88)
+//BlÂ     : â ($x89)
+//GrÂ     : ä ($x8a)
+//Rosa    : å ($x8c)
+//Fint [  : ê ($[)
+//Fint ]  : ë ($])
+//   >    : ç
+
+

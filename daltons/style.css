@@ -1,6 +1,6 @@
-#panel1 { position: absolute; box-sizing: border-box; overflow: hidden auto; scrollbar-width: none; padding: 8px; background: black; left: -150px; top: 0px; bottom: 0; width: 150px }
-#panel1, #panel1 table { color: #da0c0c }
-#panel1 a { color: #da0c0c }
-body { position: relative; margin: 0px 0px 0 150px; padding: 8px }
-body { box-sizing: border-box; width: 750px; min-height: calc(100vh - 0px); margin-left: calc(max(0px, (100% - 900px) / 2) + 150px) }
+#panel1 { position: absolute; box-sizing: border-box; overflow: hidden auto; scrollbar-width: none; padding: 8px; background: black; left: -170px; top: 0px; bottom: 0; width: 170px }
+#panel1, #panel1 table { color: #000080 }
+#panel1 a { color: #0000EE }
+body { position: relative; margin: 0px 0px 0 170px; padding: 8px }
+body { box-sizing: border-box; width: 630px; min-height: calc(100vh - 0px); margin-left: calc(max(0px, (100% - 800px) / 2) + 170px) }
 html { cursor: default; }

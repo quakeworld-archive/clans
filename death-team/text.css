@@ -1,0 +1,31 @@
+body 		{ color: #D3D3EF; background-color: black; font-family: Garamond, Verdana, Arial, Helvetica, sans-serif; font-size: 14px; margin-top: 20px; line-height: 200%; letter-spacing: 0.05em}
+a 		{ color: white; text-decoration: none; font-weight: normal}
+a:active	{ color: white; text-decoration: none; font-weight: normal }
+a:hover 	{ color: white; text-decoration: none; font-weight: normal }
+a:link 		{ color: white; text-decoration: none; font-weight: normal }
+a:visited 	{ color: white; text-decoration: none; font-weight: normal }
+.text 		{ color: #D3D3EF; font-family: Garamond, Times New Roman, Arial, Helvetica, sans-serif; font-size: 14px; line-height: 130%;  font-style: normal; font-weight: normal}
+.rubrik 	{ color: #557A66; font-family: Garamond, Times New Roman, Arial, Helvetica, sans-serif; font-size: 14px; font-style: normal; font-weight: bold}
+.standard 	{ filter: alpha(opacity=10); }
+td 		{ color: #D3D3EF; font-family: Garamond, Times New Roman, Arial, Helvetica, sans-serif; font-size: 14px; line-height: 130%;  font-style: normal; font-weight: normal}
+br 		{ color: #D3D3EF; background-color: black; font-family: Garamond, Verdana, Arial, Helvetica, sans-serif; font-size: 14px; margin-top: 20px; line-height: 200%; letter-spacing: 0.05em}
+
+#divMAIN	{ position: left; top: 0  ; left: 0  ; width: 598; height: 520 }
+#divLEFT	{ position: absolute; top: 0  ; left: 0  ; width: 94 ; height: 520 }
+#divRIGHT	{ position: absolute; top: 0  ; left: 510 }
+#divTOP		{ position: absolute; top: 0  ; left: 94 ; width: 416; height: 107 }
+#divCENTRAL	{ position: absolute; top: 107; left: 94 ; width: 416; height: 413 }
+#divCONT	{ position: absolute; top: 19 ; left: 15 ; width: 360; height: 365; overflow: hidden; clip: rect(0,425,419,0); visibility: hidden }
+#divTEXT	{ position: absolute; top: 44 ; left: 15 }
+#divPIC		{ position: absolute; top: 35 ; left: 18 }
+#topimage	{ position: absolute; top: 10 ; left: 27 }
+#lowimage	{ position: absolute; top: 448; left: 27 ; visibility: hidden }
+#mtop 		{ position: absolute; top: 0  ; left: 0 ; width: 88; height: 49 }
+#minfo		{ position: absolute; top: 49 ; left: 0 ; width: 88; height: 49 }
+#mnews		{ position: absolute; top: 98 ; left: 0 ; width: 88; height: 49 }
+#mcrew		{ position: absolute; top: 147; left: 0 ; width: 88; height: 49 }
+#mwars		{ position: absolute; top: 196; left: 0 ; width: 88; height: 49 }
+#mbook		{ position: absolute; top: 245; left: 0 ; width: 88; height: 49 }
+#bg-dn		{ position: absolute; top: 294; left: 0 ; width: 88; height: 226}
+#mtop 		{ position: absolute; top: 0  ; left: 0 ; width: 88; height: 49 }
+#banner		{ position: absolute; top: 320; left: 150 }

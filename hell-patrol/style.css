@@ -1,0 +1,20 @@
+body { background: #000000; color: #ff5d5d; font: 12px Verdana, Helvetica, sans-serif; margin: 0; }
+a { color: #ff2020; text-decoration: none; }
+a:hover { color: #ffffff; }
+.page { margin: 0 auto; max-width: 780px; }
+.page > img { display: block; height: auto; max-width: 100%; }
+.menu { margin: 4px 0 16px 82px; }
+.menu a { margin-right: 13px; }
+.content { background: url(gfx/01_01.jpg) no-repeat 0 0, url(gfx/01_03.png) no-repeat 100% 0, url(gfx/01_02.jpg) repeat-x 0 0, url(gfx/02_01.jpg) no-repeat 0 43px, url(gfx/02_03.png) no-repeat 100% 43px, url(gfx/02_02.png) repeat-x 0 43px, url(gfx/04_01.jpg) no-repeat 0 100%, url(gfx/04_03.jpg) no-repeat 100% 100%, url(gfx/04_02.png) repeat-x 0 100%, url(gfx/03_01.gif) repeat-y 0 0, url(gfx/03_03.png) repeat-y 100% 0, #461e1e; margin-bottom: 32px; padding: 60px 102px 78px; }
+.news { background: url(gfx/nhead.gif) no-repeat, linear-gradient(#7a0000, #7a0000) no-repeat 0 10px / 100% 1px; display: flex; justify-content: space-between; margin-top: 28px; padding: 20px 8px 0 24px; }
+.news:first-child { margin-top: 0; }
+h2 { color: #dd0000; font-size: 14px; margin: 24px 0 12px; text-align: center; }
+.wars { border: 1px solid #cc0000; font-size: 12px; border-spacing: 1px; margin: 0 auto; width: 560px; }
+.wars td { padding: 4px 8px; }
+.wars tr:nth-child(odd) { background: #461e1e; }
+.wars tr:nth-child(even) { background: #572828; }
+.wars .head { background: #720000; font-weight: bold; }
+.wars td span + a { text-decoration: underline; }
+.won { color: #00ff00; }
+.lost { color: #ff0000; }
+.team { margin: 0 auto; text-align: center; width: 300px; }

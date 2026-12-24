@@ -1,0 +1,268 @@
+
+exec default.cfg
+unbindall
+
+
+color "4"
+name "ê*ëÖLurq"
+//team "*"
+
+
+bind "`" "toggleconsole"
+
+bind "F1" ""
+bind "F2" "say_team :ââ I HAVE PENT!"
+bind "F3" "say_team :ââ I HAVE RING!"
+bind "F4" "say_team :àà QUAD in 15 sec"
+bind "F5" "say_team :àà QUAD in 30 sec"
+bind "F6" "say_team :RA (á)"
+bind "F7" "say_team :YA (à)"
+bind "F8" "say_team :GA (Ü)"
+bind "F9" ""
+bind "F10" ""
+bind "F11" ""
+bind "F12" ""
+
+bind "0" ""
+bind "1" "axe"
+bind "2" "say_team :åå awaiting ITEM"
+bind "3" "say_team :àà YOU TAKE!"
+bind "4" "say_team :áá area LOST!"
+bind "5" "say_team :à GET QUAD!"
+bind "6" "say_team :àà GET PENT SOON!"
+bind "7" "say_team :àà GET RING SOON!"
+bind "8" "say_team :ââ SWITCH area"
+bind "9" "dm6j"
+bind "0" ""
+
+bind "a" "say_team :ââ Took ITEM"
+bind "b" "rl"
+bind "c" "+movedown"
+bind "d" "+moveleft"
+bind "e" "sg"
+bind "f" "+back"
+bind "g" "+moveright"
+bind "h" "sng"
+bind "i" "say_team :áá HELP!"
+bind "j" "say_team :àà Coming from -ç"
+bind "k" "say_team :ää NEED ARMOR"
+bind "l" "screenshot"
+bind "m" "say_team :ÜÜ area SAFE"
+bind "n" "say_team :ââ ITEM avalible at:"
+bind "o" ""
+bind "p" ""
+bind "q" "say_team :áá ENEMY PowerUp!"
+bind "r" "rj2"
+bind "s" "+moveup"
+bind "t" "ssg"
+bind "u" "say_team :ää I take?!"
+bind "v" "gl"
+bind "w" "say_team :ââ I HAVE QUAD!"
+bind "x" "+showscores"
+bind "y" "i42"
+bind "z" "+zoom"
+bind "[" "exec menu.rq" //Â
+bind "'" "exec qw.rq" //‰
+bind ";" "exec team.rq" //ˆ
+
+bind "=" "score" //¥`
+bind "]" "" //®^~
+bind "\" "" //'*
+bind "," "messagemode"
+bind "." "echo team:; messagemode2"
+
+bind "ESCAPE" "togglemenu"
+bind "PAUSE" "pause"
+bind "BACKSPACE" ""
+bind "TAB" "say_team :à GET QUAD!"
+bind "ENTER" "windows"
+bind "ALT" "+gl"
+bind "CTRL" "say_team :à NO I CANT!"
+bind "SHIFT" "say_team Yes/Ok"
+bind "SPACE" "+jump"
+
+bind "INS" ""
+bind "DEL" ""
+bind "HOME" ""
+bind "END" ""
+bind "PGUP" ""
+bind "PGDN" ""
+
+bind "UPARROW" ""
+bind "DOWNARROW" ""
+bind "LEFTARROW" ""
+bind "RIGHTARROW" ""
+
+bind "/" "break"
+bind "*" "ready"
+bind "-" "sizedown"
+bind "+" "sizeup"
+
+bind "MOUSE1" "+attack"
+bind "MOUSE2" "+forward"
+bind "MOUSE3" "+rl"
+//bind "MWHEELUP" "say_team :àà QUAD in 30 sec"
+//bind "MWHEELDOWN" "say_team :àà QUAD in 15 sec"
+
+
+//inst‰llningar, va gˆr allt?
+
++mlook
++speed
+sensitivity "8"
+fov "115"
+crosshair "1"
+gamma "0.55"
+viewsize "90"
+
+bgmbuffer "0"
+bgmvolume "0.0"
+joystick "0"
+loadas8bit "1"
+lookspring "0"
+lookstrafe "0"
+precache "1"
+registered "1"
+showram "1"
+showturtle "1"
+volume "0.3"
+
+
+ambient_fade "16383"
+ambient_level "0"
+
+block_switch "0"
+
+cl_bob 	"0"
+cl_bobup "0"
+cl_bobcycle "0"
+cl_rollangle "4.8"
+cl_rollspeed "150"
+cl_movespeedkey	"2"
+cl_yawspeed "17000"
+cl_backspeed "900"
+cl_forwardspeed "900"
+cl_sidespeed "900"
+cl_pitchspeed "20000"
+
+con_notifytime "5"
+
+d_mipscale "9"
+d_mipcap "9"
+d_subdiv16 "1"
+
+host_speeds "0"
+
+m_filter "1"
+m_yaw "0.022"
+m_pitch "0.022"
+
+r_aliastransadj	"1000000"
+r_aliastransbase "1000000"
+r_ambient "0"
+r_drawviewmodel "0"
+r_clearcolor "79"
+r_maxedges "0"
+r_maxsurfs "0"
+r_waterwarp "0"
+
+scr_centertime "5"
+scr_conspeed "32768"
+
+v_idlescale "0"
+v_kicktime "0"
+v_kickpitch "0"
+v_kickroll "0"
+
+vid_mode 11
+vid_nopageflip "1"
+vid_wait "0"
+//_vid_default_mode_win "3.000000"
+//_vid_default_mode "3.000000"
+//_windowed_mouse "1"
+
+snd_noextraupdate "0"
+_snd_mixahead "0.1"
+
+
+//qw
+
+cl_chasecam "1"
+cl_crossx "-1"
+cl_crossy "-1"
+cl_hudswap "0"
+cl_hightrack "0"
+cl_nodelta "0"
+cl_maxfps "72"
+cl_nopred "0"
+cl_predict_players "1"
+cl_predict_players2 "1"
+cl_sbar	"1"
+cl_solid_players "1"
+cl_timeout "60"
+cl_warncmd "1"
+
+r_zgraph "0"
+show_fps "1"
+v_contentblend "0"
+
+crosshaircolor "15"
+entlatency "0"
+msg "1"
+noaim "1"
+noskins "2"
+pushlatency "-50"
+rate "10000"
+setinfo b_switch "2"
+setinfo w_switch "2"
+
+
+//alias
+
+alias axe "bind MOUSE1 +axe; echo YXAN!"
+alias sg "bind MOUSE1 +sg; echo BOOMSTICK"
+alias ssg "bind MOUSE1 +ssg; echo SHOTGUNS"
+alias ng "bind MOUSE1 +ng; echo NAILGUN"
+alias sng "bind MOUSE1 +sng; echo PERFORATOR"
+alias gl "bind MOUSE1 +gl; echo GL"
+alias rl "bind MOUSE1 +rl; echo RL"
+alias lg "bind MOUSE1 +lg; echo SHAFT"
+alias i42 "bind MOUSE1 +i42; echo i42"
+
+alias +axe "impulse 1; +attack"
+alias -axe "-attack; impulse 2"
+alias +sg "impulse 2; +attack"
+alias -sg "-attack"
+alias +ssg "impulse 3; +attack"
+alias -ssg "-attack; impulse 2"
+alias +ng "impulse 4; +attack"
+alias -ng "-attack; impulse 2"
+alias +sng "impulse 4; wait; impulse 5; +attack"
+alias -sng "-attack; impulse 2"
+alias +gl "impulse 6; +attack"
+alias -gl "-attack; impulse 2"
+alias +rl "impulse 7; +attack"
+alias -rl "-attack; impulse 2"
+alias +lg "impulse 8; +attack"
+alias -lg "-attack; impulse 2"
+alias +i42 "impulse 42; +attack"
+alias -i42 "-attack; impulse 2"
+
+alias +zoom "fov 45; sensitivity 5" 
+alias -zoom "fov 115; sensitivity 8"
+
+alias rj2 "impulse 7;-forward;+back;+left;+jump;+attack;wait;-attack;-jump;-left;-back;+forward;+right;wait;-right;-forward; impulse 2"
+
+alias sjmp "+jump;wait;-jump;impulse 7; +attack;wait;-attack; force_centerview"
+alias dm6j "+lookdown; wait; -lookdown; impulse 8; +back; +attack; wait; -attack; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; wait; sjmp; wait; wait; -back; impulse 2"
+
+alias mips mcsb
+alias mcsa  "alias mips mcsb ;d_mipcap 99; d_mipscale 9"
+alias mcsb  "alias mips mcsa ;d_mipcap 0; d_mipscale 1"
+
+alias kamera "crosshair 0; fov 90; sizeup; sizeup; sizeup; wait; screenshot; wait; fov 115; sizedown; sizedown; sizedown; crosshair 2"
+
+alias "localhost" "say proxy:connect localhost"
+
+
+//clear

@@ -1,0 +1,206 @@
+//-----------------------------------------------------------------------------------------------
+
+unbindall
+
+//-----------------------------------------------------------------------------------------------
+
+//
+// 	MOVEMENT
+//
+
+bind SPACE 			"+jump "
+bind g 				"+moveleft "
+bind h 				"+back "
+bind j 				"+moveright "
+bind y 				"+forward "
+bind MOUSE1 			"+attack "
+bind k 				"rjump"
+bind r 				"dm6i"
+bind SHIFT			"dm2hopp"
+bind f 				"jump2"
+bind i 				"+zoom"
+
+//-----------------------------------------------------------------------------------------------
+
+//
+// 	WEAPONS (2 button mouse) 
+//
+
+alias +axe 			"impulse 1;+attack"
+alias -axe			"impulse 2;-attack"
+
+alias +sg 			"impulse 2;+attack"
+alias -sg 			"impulse 2;-attack"
+
+alias +ssg 			"impulse 3;+attack"
+alias -ssg 			"impulse 2;-attack"
+
+alias +ng 			"impulse 4;+attack"
+alias -ng 			"impulse 2;-attack"
+
+alias +sng 			"impulse 5;+attack"
+alias -sng 			"impulse 2;-attack"
+
+alias +gl 			"impulse 6;+attack"
+alias -gl 			"impulse 2;-attack"
+
+alias +rl 			"impulse 7;+attack"
+alias -rl 			"impulse 2;-attack"
+
+alias +lg 			"impulse 8;+attack"
+alias -lg 			"impulse 2;-attack"
+
+bind b 				"bind mouse1 +axe;echo AXE"
+bind m 				"bind mouse1 +sg;echo Shotgun"
+bind n 				"bind mouse1 +ssg;echo Super Shotgun"
+bind v 				"bind mouse1 +ng;echo Nailgun"
+bind c 				"bind mouse1 +sng;echo Super Nailgun"
+bind t 				"bind mouse1 +gl;echo Grenade Launcher"
+bind mouse2 			"+rl"
+bind u 				"bind mouse1 +lg;echo Shaft"
+
+
+//-----------------------------------------------------------------------------------------------
+
+//
+// 	SPEECH SHIT
+//
+
+bind 6				"say :)"
+bind 5				"say thx"
+bind e 				"say gl"
+bind d 				"say gg"
+bind F1				"say With violence the christian lives shall be taken"
+	
+//-----------------------------------------------------------------------------------------------
+
+//
+// 	INPUT  
+//
+	
+m_pitch				"0.022" 
+m_yaw				"0.022"			
+m_filter 			"1"				
+m_side 				"0"				
+m_forward 			"0"
+cl_backspeed 			"500"
+cl_forwardspeed 		"500"
+cl_sidespeed			"500"
+cl_rollangle 			"0"
+cl_bob 				"0"
+cl_bobup 			"0"
+cl_pitchspeed 			"20000"
+r_ambient			"0"
+r_waterwarp 			"0"
+r_drawviewmodel 		"0"
+v_kicktime 			"0" 
+v_kickroll 			"0"
+v_kickpitch 			"0"
+vid_mode			"3"
+vid_nopageflip 			"1"
+ambient_level 			"0"
+bgmvolume			"0"
+sensitivity 			"10"
+color 				"12" "13"
+gamma 				"0.35"
+scr_conspeed 			"10000"
+con_notifytime                  "7" 
+crosshair 			"2"
+fov 				"110"
++mlook
++speed
+name 				"*…Äepreúive"
+
+//-----------------------------------------------------------------------------------------------
+
+//
+// 	QuakeWorld Settings
+//
+
+noaim				"1" 
+rate 				"10000"
+pushlatency 			"-20"
+msg 				"1"
+setinfo w_switch 		"2"
+setinfo b_switch 		"2"
+cl_sbar				"0"
+cl_maxfps 			"0"
+cl_hudswap 			"0"
+cl_crossy 			"1"
+cl_crossx 			"-1"
+v_contentblend 			"0"
+skin				""
+noskins 			"2"
+crosshaircolor 			"15"
+				
+
+//-----------------------------------------------------------------------------------------------
+
+// 
+// 	MISC 
+//
+
+bind ` 				"toggleconsole "
+bind CTRL			"+showscores "
+bind ESCAPE 			"togglemenu "
+bind PAUSE                      "pause"
+bind a                          "pause_off"
+bind q                          "messagemode"
+bind w                          "gr_on"
+bind 1				"team_on"
+
+
+//-----------------------------------------------------------------------------------------------
+
+//
+// 	SCRIPTS
+//
+
+// Misc
+alias qdl "cl_pitchspeed 20000;+lookdown;wait;-lookdown"
+alias sjmp "+jump;wait;-jump;impulse 7; +attack;wait;-attack;force_centerview"
+alias turn_left "force_centerview;cl_yawspeed 2350;+left;wait;-left"
+alias turn_down "cl_pitchspeed 10650;+lookdown;wait;-lookdown"
+alias hoppa "+back;wait;wait;wait;wait;wait;wait;wait;wait;wait;+jump;+attack;;wait;-back;-attack;-jump"
+alias turn_left2 "cl_yawspeed 1000;+left;impulse 2;wait;-left"
+alias turn_up "cl_pitchspeed 3275;+lookup;wait;-lookup"
+alias clshit "cl_yawspeed 17280;cl_pitchspeed 20000"	
+
+// Rocket Jump
+alias rjump "impulse 7;qdl;+lookdown;+jump;+attack;wait;-lookdown;-jump;-attack;force_centerview;impulse 2"
+
+//DM2 Jump
+alias dm2hopp "impulse 7;turn_left;turn_down;hoppa;turn_left2;turn_up"
+
+// DM6 Jump
+alias dm6i "qdl;impulse 8;+back;+attack;wait;-attack;wait;wait;wait;wait;wait;wait;wait;wait;wait;wait;wait;wait;wait;wait;wait;wait;sjmp;wait;wait;-back;impulse 2" 
+
+// Super Jump	
+alias jump2 "clshit;impulse 7;-forward;+back;+left;+jump;+attack;wait;-attack;-jump;-left;-back;+forward;+right;wait;-right;-forward;impulse 2"
+
+// Pauseable ON/OFF
+alias pause_on "pausable 1;bind a pause_off;echo Pausable is ON"
+alias pause_off "pausable 0;bind a pause_on;echo Pausable is OFF"
+ 
+// Zoom
+alias +zoom "fov 40;echo fov 40"
+alias -zoom "fov 110;echo fov 110"
+
+// D_miscale shit
+alias gr_on "d_mipscale 3;wait;d_mipcap 3;bind w gr_off;echo shitty graphics ON"
+alias gr_off "d_mipscale 1;wait;d_mipcap 0;bind w gr_on;echo shitty graphics OFF"
+
+// Teambinds ON/OFF
+alias team_on "exec team.cfg;bind 1 team_off;echo teambinds ON"
+alias team_off "exec dep.q1;bind 1 team_on;echo teambinds OFF"
+
+//-----------------------------------------------------------------------------------------------
+
+//
+// END
+//
+
+//-----------------------------------------------------------------------------------------------
+
+
+

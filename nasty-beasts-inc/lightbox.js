@@ -15,7 +15,7 @@ document.body.append(lightbox);
 document.addEventListener("click", (event) => {
   const link = event.target.closest("a[href]");
   const thumbnail = link?.querySelector("img");
-  const isImage = link && (link.href === thumbnail?.src || link.host === "media.quake.world" || /\.(jpe?g|gif|png)$/i.test(link.pathname));
+  const isImage = link && (link.dataset.shots || link.href === thumbnail?.src || link.host === "media.quake.world" || /\.(jpe?g|gif|png)$/i.test(link.pathname));
   const wantsNewTab = event.ctrlKey || event.metaKey || event.shiftKey;
   if (!isImage || wantsNewTab) return;
   event.preventDefault();
