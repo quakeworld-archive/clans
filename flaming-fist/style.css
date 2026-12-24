@@ -1,0 +1,7 @@
+html body { height: 480px; min-height: 0; margin-top: max(0px, (100vh - 480px) / 2); padding: 0; background: #000000 }
+#panel1 { position: absolute; box-sizing: border-box; overflow: hidden auto; scrollbar-width: none; padding: 0px; background: transparent; right: -235px; top: 0px; bottom: 0; width: 235px }
+#panel1, #panel1 table { color: #000000 }
+#panel1 a { color: #0000EE }
+body { position: relative; margin: 0px 235px 0 0px; padding: 8px }
+body { box-sizing: border-box; width: 405px; min-height: calc(100vh - 0px); margin-left: calc(max(0px, (100% - 640px) / 2) + 0px) }
+html { cursor: default; }
