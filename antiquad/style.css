@@ -2,5 +2,5 @@
 #panel1, #panel1 table { color: #A0A0A0 }
 #panel1 a { color: #F0F0F0 }
 body { position: relative; margin: 70px 0px 0 0px; padding: 8px }
-body { box-sizing: border-box; width: 1024px; min-height: calc(100vh - 70px); margin-left: calc(max(0px, (100% - 1024px) / 2) + 0px) }
+body { box-sizing: border-box; width: 960px; min-height: calc(100vh - 70px); margin-left: calc(max(0px, (100% - 960px) / 2) + 0px) }
 html { cursor: default; }

@@ -8,4 +8,5 @@
 #panel3, #panel3 table { color: #FFFFFF }
 #panel3 a { color: #ab8869 }
 body { position: relative; margin: 160px 0px 0 150px; padding: 8px }
+body { box-sizing: border-box; width: 810px; min-height: calc(100vh - 160px); margin-left: 150px }
 html { cursor: default; }

@@ -5,4 +5,5 @@
 #panel2, #panel2 table { color: #000000 }
 #panel2 a { color: #648BD8 }
 body { position: relative; margin: 80px 0px 0 150px; padding: 8px }
+body { box-sizing: border-box; width: 810px; min-height: calc(100vh - 80px); margin-left: 150px }
 html { cursor: default; }

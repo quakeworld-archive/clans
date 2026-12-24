@@ -6,4 +6,5 @@ body { background: #000; color: #C0C0C0 } table { color: #C0C0C0 } a { color: #E
 #panel2, #panel2 table { color: #C0C0C0 }
 #panel2 a { color: #E0C060 }
 body { position: relative; margin: 100px 0px 0 100px; padding: 8px }
+body { box-sizing: border-box; width: 860px; min-height: calc(100vh - 100px); margin-left: 100px }
 html { cursor: default; }

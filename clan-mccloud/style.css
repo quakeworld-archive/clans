@@ -1,4 +1,4 @@
-body { max-width: 1024px; background-repeat: repeat-y }
+body { max-width: 960px; background-repeat: repeat-y }
 #panel1 { position: absolute; box-sizing: border-box; overflow: hidden auto; scrollbar-width: none; padding: 8px; background: transparent; left: 0px; top: -62px; right: 0; height: 62px }
 #panel1, #panel1 table { color: #FF0000 }
 #panel1 a { color: #FFFFFF }
