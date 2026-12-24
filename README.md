@@ -30,7 +30,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Fury](https://archive.quake.world/clans/fury/) (1997-1999)
 * [Galaxy (GLX)](https://archive.quake.world/clans/galaxy/) (1998-1999)
 * [Griffins Tappra Gossar (GTG)](https://archive.quake.world/clans/griffins-tappra-gossar/) (2004)
-* HellFire (HF) ([2000-2003](https://archive.quake.world/clans/hellfire/), [1998](https://archive.quake.world/clans/hellfire-old/))
+* [HellFire (HF)](https://archive.quake.world/clans/hellfire/) ([2000-2003](https://archive.quake.world/clans/hellfire/), [1998](https://archive.quake.world/clans/hellfire-old/))
 * [Holy Devils (HD)](https://archive.quake.world/clans/holy-devils/) (1997)
 * [Hyvät, Pahat ja Rumat (HPR)](https://archive.quake.world/clans/hpr/) (1997-2001)
 * [Icon of Pain (IoP)](https://archive.quake.world/clans/icon-of-pain/) (1997-1998)
