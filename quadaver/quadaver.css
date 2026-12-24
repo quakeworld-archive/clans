@@ -1,0 +1,21 @@
+body { margin: 8px 0; background: #7F7F7F; color: #000000; font: 12px/1.45 Verdana, Helvetica, sans-serif; }
+table { font-size: inherit; }
+a { color: #000000; }
+a:hover { color: #FFFFFF; }
+.frame { width: 880px; margin: 0 auto; }
+.top { display: flex; }
+.top img { display: block; }
+.menu { box-sizing: border-box; width: 594px; height: 48px; background: url(images/menu.png); padding-top: 10px; font: bold 12px Tahoma, Verdana, sans-serif; word-spacing: 0; }
+.menu a { color: #2C2210; display: inline-block; width: 71px; margin-left: -8px; margin-right: 8px; text-align: center; text-decoration: none; }
+.bottom { display: block; margin: 0 auto; }
+.menu a:hover { color: #FFFFFF; }
+.middle { display: flex; }
+.left, .right { width: 40px; flex: none; background: url(images/loop-left.gif) repeat-y; }
+.right { background-image: url(images/loop-right.gif); }
+.content { flex: 1; min-width: 0; box-sizing: border-box; min-height: 455px; padding: 10px; background: #606060 url(images/text-bgn.gif) no-repeat; }
+.box { background: rgb(190 190 190 / 72%); border: 1px solid #000000; padding: 8px 12px; margin-bottom: 8px; overflow-wrap: anywhere; }
+.box h2 { font-size: 13px; margin: 0 0 6px; }
+.by { text-align: right; font-style: italic; }
+.wars { border-collapse: collapse; width: 100%; }
+.wars td, .wars th { text-align: left; padding: 3px 8px 3px 0; white-space: nowrap; }
+.wars tr + tr td { border-top: 1px solid rgb(0 0 0 / 25%); }
