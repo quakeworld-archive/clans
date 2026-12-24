@@ -1,0 +1,55 @@
+html { overflow-y: scroll; }
+body { margin: 20px 0; background: #BEBEBE url(gfx/back.gif); }
+body, td, th { font: 11px/1.35 Arial, Helvetica, sans-serif; color: #FFFFFF; }
+a { color: #EEEEEE; }
+a:hover { color: #FFFFFF; }
+.desk { display: flex; gap: 40px; justify-content: center; align-items: flex-start; }
+.home, .member { width: 360px; }
+.window { width: 425px; }
+.members { width: 296px; margin-left: 129px; }
+.window + .window, .members + .window { margin-top: 20px; }
+.top, .bottom { display: flex; }
+.top img, .bottom img { display: block; flex: none; }
+.top .stretch { flex: 1; background: url(gfx/top_mid.gif); }
+.bottom .stretch { flex: 1; background: url(gfx/bottom_mid.gif); }
+.inside { box-sizing: border-box; padding: 14px 18px; overflow-wrap: anywhere; }
+.news { min-height: 327px; background: url(gfx/back_news.jpg) left bottom no-repeat, url(gfx/tile_news.jpg) left bottom 327px repeat-y; padding-bottom: 100px; }
+.about { min-height: 327px; background: url(gfx/back_about.jpg) left bottom no-repeat, url(gfx/tile_about.jpg) left bottom 327px repeat-y; padding-bottom: 100px; text-align: justify; }
+.wars { min-height: 327px; background: url(gfx/back_wars.jpg) left bottom no-repeat, url(gfx/tile_blue.jpg) left bottom 110px repeat-y; }
+.demos { background: url(gfx/tile_blue.jpg) left top repeat-y; }
+.shots { background: url(gfx/tile_about.jpg) left top repeat-y; }
+.memberlist { min-height: 126px; background: url(gfx/back_members.jpg) left bottom no-repeat, url(gfx/tile_members.jpg) left bottom 126px repeat-y; }
+.memberlist table { width: 100%; }
+.memberlist td { line-height: 160%; }
+.profile { position: relative; height: 252px; background: url(gfx/back_member.jpg); }
+.profile td { vertical-align: top; padding: 2px; }
+.profile h1 { font-size: 18px; margin: 0 0 6px; padding-bottom: 3px; border-bottom: 1px solid #DEDEDE; }
+.steps { position: absolute; top: 9px; right: 10px; }
+.member { display: none; margin-top: 20px; scroll-margin-top: 300px; }
+.member:target, body:not(:has(:target)) .member.first { display: block; }
+.yellow { position: relative; height: 172px; background: url(gfx/back_home.gif); }
+.menu { position: absolute; left: 5px; top: 8px; width: 72px; height: 64px; background: url(gfx/menu_idle.gif); }
+.menu a { position: absolute; width: 14px; height: 14px; border-radius: 7px; }
+.menu a::after { position: absolute; width: 72px; height: 64px; pointer-events: none; }
+.menu a:hover::after { content: ""; }
+.m-about { left: 26px; top: 1px; }
+.m-about::after { left: -26px; top: -1px; background: url(gfx/menu_about.gif); }
+.m-news { left: 33px; top: 15px; }
+.m-news::after { left: -33px; top: -15px; background: url(gfx/menu_news.gif); }
+.m-members { left: 26px; top: 29px; }
+.m-members::after { left: -26px; top: -29px; background: url(gfx/menu_members.gif); }
+.m-wars { left: 5px; top: 15px; }
+.m-wars::after { left: -5px; top: -15px; background: url(gfx/menu_wars.gif); }
+.links { margin: 10px 4px 0; color: #000000; }
+.links a { color: #000000; margin-right: 10px; }
+h2 { font-size: 11px; margin: 0 0 4px; border-bottom: 1px solid #FEFEFE; display: flex; justify-content: space-between; }
+.post { margin-bottom: 14px; }
+.list { width: 100%; border-collapse: collapse; }
+.list th { text-align: left; border-bottom: 1px solid #FEFEFE; }
+.list td, .list th { padding: 2px 6px 2px 0; }
+.list td + td { white-space: nowrap; }
+.list .gap { height: 8px; }
+.folders { margin: 0 0 12px; }
+.folders a { margin-right: 8px; }
+.center { text-align: center; margin: 0 0 12px; }
+@media (max-width: 860px) { .desk { flex-direction: column-reverse; align-items: center; gap: 20px; } }
