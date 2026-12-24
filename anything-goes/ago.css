@@ -1,0 +1,30 @@
+BODY {
+ background: white;
+ background-image: none;
+ color: #000000;
+}
+
+TD {
+ color: #000000;
+}
+
+A:link {
+ font-weight: bold;
+ color: #000000;
+}
+
+A:visited {
+ font-weight: normal;
+}
+
+H1 {
+ font-size: 150%;
+}
+
+H2 {
+ font-size: 130%;
+}
+
+H3 {
+ font-size: 100%;
+}

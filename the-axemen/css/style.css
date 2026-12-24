@@ -1,0 +1,45 @@
+BODY { font-family: Trebuchet MS, Verdana, Helvetica, sans-serif; font-size: 7.5pt;
+ font-weight: none; color: #666666; line-height: 16px; text-indent: 0px; }
+
+TD { font-family: Trebuchet MS, Verdana, Helvetica, sans-serif; font-size: 7.5pt;
+ font-weight: none; color: #666666; line-height: 16px; text-indent: 0px; }
+
+DIV { font-family: Trebuchet MS, Verdana, Helvetica, sans-serif; font-size: 7.5pt;
+ font-weight: none; color: #666666; }
+
+.rubrik { font-family: Trebuchet MS, Verdana, Helvetica, sans-serif; font-size: 7.5pt;
+ font-weight: none; color: #BB7A30; text-indent: 0px; }
+
+.vinst { font-family: Trebuchet MS, Verdana, Helvetica, sans-serif; font-size: 7.5pt;
+ font-weight: none; color: #005826; text-indent: 0px; }
+
+.förlust { font-family: Trebuchet MS, Verdana, Helvetica, sans-serif; font-size: 7.5pt;
+ font-weight: none; color: #9E0B0E; text-indent: 0px; }
+
+.input { font-family: Trebuchet MS,sans-serif; font-size: 8pt; font-weight: none; border-style: solid; border-width: 1px; border-color: #C6DC84; color: #000000; background-color: #FAFAFA; }
+
+.button { font-family: Trebuchet MS,sans-serif; font-size: 10px; border-style: solid; border-width: 1px; border-color: #D7D7D7; color: #000000; background-color: #D7D7D7; font-weight: none; }
+
+td.text { text-align: justify; }
+
+hr {color:#E8E6E6}
+
+A:link { text-decoration: none; color: #BB7A30; font-weight: none; }
+
+A:visited { text-decoration: none; color: #BB7A30; font-weight: none; }
+
+A:hover { text-decoration: underline; color: #BB7A30; font-weight: none; }
+
+A:active { text-decoration: underline; color: #BB7A30; font-weight: none; } 
+
+body 
+{ 
+scrollbar-face-color: #ffffff; 
+scrollbar-shadow-color: #ffffff;
+scrollbar-highlight-color: #ffffff;
+scrollbar-3dlight-color: #ffffff;
+scrollbar-darkshadow-color: #ffffff;
+scrollbar-track-color: #ffffff;
+scrollbar-arrow-color: #000000; 
+}
+

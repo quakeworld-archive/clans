@@ -1,0 +1,5 @@
+#panel1 { position: absolute; box-sizing: border-box; overflow: hidden auto; scrollbar-width: none; padding: 8px; background: #172128; left: 0px; top: 0; bottom: 0; position: fixed; width: 140px }
+#panel1, #panel1 table { color: #A0AEC2 }
+#panel1 a { color: #FFFFFF }
+body { position: relative; margin: 0px 0px 0 140px; padding: 8px }
+html { cursor: default; }

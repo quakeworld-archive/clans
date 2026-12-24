@@ -1,0 +1,10 @@
+body { margin: 8px; background: #EEEEEE }
+#page, #page td { font: 12px/15.5px Arial, Helvetica, sans-serif; color: #660000 }
+#page { position: relative; width: 660px }
+#content { width: 490px; min-height: 290px; padding: 20px 0 30px 22px; position: relative; z-index: 1 }
+#menu { position: relative; height: 15px }
+#menu a { position: absolute; top: 0 }
+#wheel { position: absolute; right: 0; bottom: 0 }
+#content a { color: #660000 }
+#content td { vertical-align: top; padding: 0 12px 0 0 }
+p { margin: 0 0 15px }

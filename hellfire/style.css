@@ -1,0 +1,15 @@
+STYLE .INPUT {
+	BACKGROUND-COLOR: #CCCCCC; BORDER-BOTTOM: #000000 1px solid; BORDER-LEFT: #000000 1px solid; BORDER-RIGHT: #000000 1px solid; BORDER-TOP: #000000 1px solid; COLOR: #000000; FONT-FAMILY: verdana, Arial, geneva; FONT-SIZE: 7pt; FONT-WEIGHT: normal
+}
+INPUT {
+	BACKGROUND-COLOR: #ffffff; COLOR: #000000; FONT-FAMILY: verdana,arial, helvetica; FONT-SIZE: 10px
+}
+SELECT {
+	BACKGROUND-COLOR: ##cccccc; COLOR: #000000; FONT-FAMILY: verdana,arial, helvetica; FONT-SIZE: 10px
+}
+OPTION {
+	BACKGROUND-COLOR: #cccccc; COLOR: #000000; FONT-FAMILY: verdana,arial, helvetica; FONT-SIZE: 10px
+}
+TEXTAREA {
+	BACKGROUND-COLOR: #ffffff; COLOR: #000000; FONT-FAMILY: verdana,arial, helvetica; FONT-SIZE: 10px
+}

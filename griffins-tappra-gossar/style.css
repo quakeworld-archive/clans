@@ -1,0 +1,6 @@
+#panel1 { position: absolute; box-sizing: border-box; overflow: hidden auto; scrollbar-width: none; padding: 8px; background: #FFFFFF; left: 0px; top: -61px; right: 0; height: 61px }
+#panel1, #panel1 table { color: #000000 }
+#panel1 a { color: #000000 }
+body { position: relative; margin: 61px 0px 0 0px; padding: 8px }
+body { box-sizing: border-box; width: 960px; min-height: calc(100vh - 61px); margin-left: calc(max(0px, (100% - 960px) / 2) + 0px) }
+html { cursor: default; }

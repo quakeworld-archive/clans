@@ -1,0 +1,16 @@
+td { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8.6pt; line-height: 160%}
+A:link {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8.6pt; text-decoration: underline; color: #526483}
+A:visited {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8.6pt; text-decoration: underline; color: #526483}
+A:hover {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8.6pt; color: #526483; text-decoration: none}
+A:active {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8.6pt; text-decoration: underline; color: #526483}
+datetext { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8.6pt; line-height: 160%; color: #999999}
+newstopic { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 8.6pt; line-height: 160%; color: #666666; font-weight: bold}
+.input { font-family: verdana,sans-serif; font-size: 9px; border-style: solid; border-width: 1px; border-color: #D9D9D9; color: #606760; background-color: #FBFBFB; }
+.button { font-family: verdana,sans-serif; font-size: 10px; border-style: solid; border-width: 1px; border-color: #D9D9D9; color: #606760; background-color: #EBEAEA; font-weight: bold; }
+body { scrollbar-face-color: #DADDE3; 
+scrollbar-shadow-color: #DADDE3;
+scrollbar-highlight-color: #DADDE3;
+scrollbar-3dlight-color: #DADDE3;
+scrollbar-darkshadow-color: #DADDE3;
+scrollbar-track-color: #E6E8EE;
+scrollbar-arrow-color: #000000; }
