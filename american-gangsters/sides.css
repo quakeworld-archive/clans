@@ -1,0 +1,4 @@
+html { background: #FFFFFF url(sides.png) 0 110px repeat-y; }
+body { width: 486px; background: none; }
+#panel1 { right: auto; width: 739px; padding: 0; }
+#panel2, #panel2 table { background: none; }
