@@ -35,6 +35,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Euthanasia (E)](https://archive.quake.world/clans/euthanasia/) (1998-2003)
 * [FAK'in Idiots (FAK)](https://archive.quake.world/clans/fakin-idiots/) (1998-1999)
 * [Fallen Archangels (FA)](https://archive.quake.world/clans/fallen-archangels/) (1999)
+* [Finnish Allied Quakers (FAQ)](https://archive.quake.world/clans/finnish-allied-quakers/) (1996-1998)
 * [Firing Squad (FS)](https://archive.quake.world/clans/firing-squad/) (1998-2001)
 * [Flaming Fist (FF)](https://archive.quake.world/clans/flaming-fist/) (1999-2001)
 * [Followers of the Bananameister (FoB)](https://archive.quake.world/clans/followers-of-the-bananameister/) (1997-1999)
