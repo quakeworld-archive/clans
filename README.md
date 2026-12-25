@@ -15,6 +15,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Brothers of Metal (BoM)](https://archive.quake.world/clans/brothers-of-metal/) (1997-1998)
 * [Brutal Deluxe (BD)](https://archive.quake.world/clans/brutal-deluxe/) (1998)
 * [CAPSLOCK (CAPS)](https://archive.quake.world/clans/capslock/)
+* [Chopstick Ninjas (CN)](https://archive.quake.world/clans/chopstick-ninjas/) (2000-2007)
 * [Clan Malfunction (cMF)](https://archive.quake.world/clans/clan-malfunction/) ([2001-2006](https://archive.quake.world/clans/clan-malfunction/), [1999-2001](https://archive.quake.world/clans/clan-malfunction-old/))
 * [Clan McCloud (CMC)](https://archive.quake.world/clans/clan-mccloud/) (1996-1997)
 * [Clan Nine (9)](https://archive.quake.world/clans/clan-nine/) (1999)
