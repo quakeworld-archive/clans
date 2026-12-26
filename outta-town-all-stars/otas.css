@@ -1,0 +1,48 @@
+BODY {
+  scrollbar-3dlight-color:#80B3E8;
+  scrollbar-arrow-color: #FF9831;
+  scrollbar-darkshadow-color :	#003466;
+  scrollbar-face-color : #0067CE;
+  scrollbar-highlight-color : #80B3E8;
+  scrollbar-shadow-color : #003466;
+  scrollbar-track-color : #0067CE;
+}
+
+BLOCKQUOTE {
+  font-style : italic;
+  font-family : verdana, tahoma, arial, helvetica, sans-serif;
+  color : #aaaaaa;
+  text-decoration : none;
+}
+
+A:visited {
+  font-weight : bold;
+  font-size : 8pt;
+  font-family : verdana, tahoma, arial, helvetica, sans-serif;
+  color : #FF9831;
+  text-decoration : none;
+}
+
+A:link {
+  font-weight : bold;
+  font-size : 8pt;
+  font-family : verdana, tahoma, arial, helvetica, sans-serif;
+  color : #FF9831;
+  text-decoration : none;
+}
+
+A:hover {
+  font-weight : bold;
+  font-size : 8pt;
+  font-family : verdana, tahoma, arial, helvetica, sans-serif;
+  color : #FDFD71;
+  text-decoration : none;
+}
+
+A:active {
+  font-weight : bold;
+  font-size : 8pt;
+  font-family : verdana, tahoma, arial, helvetica, sans-serif;
+  color : #FF9831;
+  text-decoration : none;
+}
