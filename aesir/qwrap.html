@@ -1,0 +1,129 @@
+<HTML>
+
+<!--UPD 18.04.1997 Poltsi-->
+<HEAD>
+<meta charset="utf-8">
+<TITLE>Clan &AElig;sir (AE) - Qwrap</TITLE>
+<link rel="stylesheet" href="style.css">
+
+</HEAD>
+
+<BODY BGCOLOR="#000000"
+		TEXT="#D00000"
+		LINK="#FFFF00"
+		ALINK="#FFFFFF"
+		VLINK="#FF7000">
+
+<P ALIGN=center>
+<H1 ALIGN="CENTER">
+<a class="banner" href="./"><IMG src="images/logoqwrap.jpg"
+ALIGN="MIDDLE"
+WIDTH="640"
+HEIGHT="110"
+ALT="QWrap"></a>
+</H1>
+</P>
+
+v 0.41
+
+<P ALIGN="CENTER">
+<TABLE WIDTH="600" ALIGN="CENTER">
+<TR>
+<TD ALIGN="LEFT" VALIGN="TOP">
+
+  <H3>What is it</H3>
+
+  <FONT SIZE="+1">
+  <P>
+  Qwrap is a frontend to dedicated Linux server v1.06 (the output is
+  different on older quakeversions). It can take input
+  from both stdin and from a user defined file (fifo). It also
+  parses the output and appends it to the defined files, supporting
+  <a href="qranking.html">qranking</a>.
+  </P>
+
+  <P>
+  <UL>
+    <LI>Resolves ip-address appending the hostnames in the modified
+	status output. 
+    <LI>The names of the players are differentially colored on the
+	console.
+    <LI>Writes out the death events of every player and their cause.
+    <LI>Supports a banlist containing playernames or hostnames.
+    <LI>Supports registered playernames by qnick, validating
+	the name with the ip-address/hostname.
+    <LI>Disallows changing of names, if the new name is registered.
+    <LI>Autokicks 'unconnected' and players with ascii characters <= 32
+	and >127.
+    <LI>Autokicks mass-suiciders.	
+  </UL>
+  </P>
+
+  <H3>How does it work</H3>
+
+  <P>
+  Qwrap starts xquake with the options defined in the ini-file.
+  It parses commands given either through the console, or those
+  written to the fifo-file. Thus the serveradmin does not have to be
+  at the console to give xquake commands. To start Qwrap we use
+  doprog (here is a <a href="Download/public/doprog.gz">copy</a> of
+  our binary) in order to start it on a specific tty. The only
+  argument is the [path]ini-file.
+  </P>
+  
+  <H3>New features added in version 0.41</H3>
+
+  <P>
+  Finally uses the "kicking by number" introduced by Quake 1.06 .
+  Sometimes it pays off to read the
+  manual.
+  </P>
+
+  <H3>Where can I get it?</H3>
+
+  <P>
+  Attention! Use at your own risk.
+  </P>
+
+  <P>
+  Check our <a href="Download/">download-page</a> to get the latest
+  version. To download, press [shift]-key while klicking on the link.
+  </P>
+
+  <P>
+  Note! You need to edit the ini-file to fit your settings.
+  </P>
+
+  <H3>Future changes / wishlist</H3>
+
+  <P>
+  <UL>
+    <LI>Support of finger-service
+  </UL>
+  </P>
+  </FONT>
+
+  <P>
+  Back to <a href="./">&AElig;sir HomePage</a>
+  </P>
+
+  <P>
+  <HR SIZE=10>
+  </P>
+
+  <P>
+<!-- HHMTS START -->
+Last modified: Sun Apr 20 03:39:52 EET DST 1997
+<!-- HHMTS END -->
+  </P>
+</TD>
+</TR>
+</TABLE>
+
+</P>
+
+</CENTER>
+
+</BODY>
+
+</HTML>

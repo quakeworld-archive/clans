@@ -1,0 +1,132 @@
+<HTML>
+
+<!--UPD 18.04.1996 Poltsi-->
+
+<HEAD>
+<meta charset="utf-8">
+<TITLE>Clan &AElig;sir (AE) - Qranking</TITLE>
+<link rel="stylesheet" href="style.css">
+
+</HEAD>
+
+<BODY BGCOLOR="#000000"
+		TEXT="#D00000"
+		LINK="#FFFF00"
+		ALINK="#FFFFFF"
+		VLINK="#FF7000">
+
+<P ALIGN=center>
+<H1 ALIGN="CENTER">
+<a class="banner" href="./"><IMG src="images/logoqranking.jpg"
+WIDTH="640"
+HEIGHT="110"
+ALIGN="MIDDLE"
+ALT="QRanking"></a>
+</H1>
+</P>
+
+v0.42
+<P ALIGN="CENTER">
+<TABLE WIDTH="600" ALIGN="CENTER">
+<TR>
+<TD ALIGN="LEFT" VALIGN="TOP">
+
+  <H3>What is it</H3>
+  <P>
+  <FONT SIZE="+1">
+  Qranking is a combination of a Quake-C hack and a perl-script.
+  Using these programs the admin of the server can extract data
+  and generate statistics in html-format. Much like the
+  QLogger made by
+  <a href="../finnish-allied-quakers/">Finnish Addicted Quakers</a>.
+  Indeed the QLogger inspired us to use Quake-C as an extractor of
+  data. The early versions parsed <a href="bot.html">Playmate's</a>
+  output.
+  </P>
+
+  <H3>How does it work</H3>
+
+  <P>
+  With the Quake-C hack we extract data of various events from the
+  game, such as who fragged who etc, to the console of the dedicated
+  server. The server can either run with the -condebug, which pipes
+  the console text to a file, or with the
+  <a href="qwrap.html">Qwrap</a>, as we use on our
+  <a href="server.html">server</a>, which also adds the timestamp
+  for every join and part event. The script then, depending of the
+  flags given to it, will either update the
+  'this month sofar' pages,
+  or create a new <a href="Serverlog/">statistics homepage</a> and
+  archive the precvious top40-page. The script also creates a sorted
+  list of players according to their ranking. This file is used by
+  <a href="qwrap.html">Qwrap</a>.
+  </P>
+
+  <P>
+  The current script accept only one flag, -m(onth). When used with
+  this flag, the script assumes.
+  </P>
+
+  <P>
+  This all requires that the dedicated server is runned on a Linux.
+  </P>
+
+  <H3>Where can I get it</H3>
+
+  <P>
+  Check our <a href="Download/">download-page</a> to get the latest
+  version. To download, press [shift]-key while klicking on the link.
+  </P>
+
+  <P>
+  If you want to find the changes in client.qc, search for the
+  'qranking'  string. Also it is required that you know at least
+  some perl, since you <B>must</B> tweak it to fit your system.
+  And of course the standard disclaimer of using these programs
+  is applied. 
+  </P>
+
+  <H3>future changes</H3>
+
+<P>
+  <UL>
+    <LI>Making the perl-script more versatile, by adding flags for
+	various functions. This includes giving it multiple header &
+	footer files for different statistics-pages.
+    <LI>Making the script more modular
+  </UL>
+  </P>
+
+  <P>
+  Changes:<BR>
+  <B>v0.42a</B>: Now the unregged player, whoever he may be, will be
+  treated as a regged, by the name 'player'. The name is a variable in
+  the script tho so you can change it without too much prob.<BR>
+  </P>
+
+  </FONT>
+
+  <P>
+  Back to <a href="./">&AElig;sir HomePage</a>
+  </P>
+
+  <P>
+  <HR SIZE=10>
+  </P>
+
+  <P>
+<!-- HHMTS START -->
+Last modified: Fri Apr 18 16:32:01 EET DST 1997
+<!-- HHMTS END -->
+  </P>
+</TD>
+</TR>
+</TABLE>
+
+</P>
+
+</CENTER>
+
+</BODY>
+
+</HTML>

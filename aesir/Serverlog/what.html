@@ -1,0 +1,100 @@
+<HTML>
+
+<!--UPD 01.04.1997 Poltsi-->
+
+<HEAD>
+<meta charset="utf-8">
+<TITLE>Clan &AElig;sir (AE) - Server statistics explained</TITLE>
+<link rel="stylesheet" href="../style.css">
+
+</HEAD>
+
+<BODY BGCOLOR="#000000"
+		TEXT="#D00000"
+		LINK="#FFFF00"
+		ALINK="#FFFFFF"
+		VLINK="#FF7000">
+
+<P ALIGN="CENTER">
+<TABLE WIDTH="600" ALIGN="CENTER">
+<TR>
+  <TD ALIGN="LEFT" VALIGN="TOP">
+  <H1 ALIGN="CENTER"><a class="banner" href="../">ABBREVIATIONS AND FORMULAS</a></H1>
+
+  <FONT SIZE="+1">
+
+  Abbreviations and weaponvalues:
+
+  <P>
+  <UL>
+    Axe - axe 4.0<BR>
+    SG - shotgun 2.0<BR>
+    SSG -  supershotgun 1.4<BR>
+    NG -  nailgun 1.5<BR>
+    SNG - supernailgun 1.3 <BR>
+    GL -  grenadelauncher 1.2<BR>
+    RL -  rocketlauncher 1.0<BR>
+    LG -  lightninggun 1.1<BR>
+    TF -  telefrag 0.4<BR>
+    SC - suicide 0.0<BR>
+  </UL>
+  </P>
+
+  <P>
+  The value of a modified frag is a function of the weaponvalue,
+  the victim's rank and the number of ranked players:
+  </P>
+
+  points = e^-(victim_rank / ranked_players) * weaponvalue
+
+  <P>
+  The final position formula is based on
+  Axu-ranking,
+  where the modified frag is applied followingly:
+  </P>
+
+  <P>
+  <PRE>
+       100 * Points
+       ------------
+       100 + Deaths
+  </PRE>
+  </P>
+
+  <P>
+  There is a small glitch in all this. As the ranking is emptied every
+  month, there will be a short time at the start of the month, when
+  people with more deaths than frags will be up on the top together
+  with the more skillful players.
+  </P>
+
+  </FONT>
+  
+  <P>
+  Back to <a href="./">&AElig;sir ranking-page</a>
+  </P>
+  
+  <P>
+  Back to <a href="../">&AElig;sir HomePage</a>
+  </P>
+  
+  <P>
+  <HR SIZE=10>
+  </P>
+
+  <P>
+<!-- HHMTS START -->
+Last modified: Tue Apr  1 03:10:42 EET DST 1997
+<!-- HHMTS END -->
+  </P>
+  </TD>
+</TR>
+</TABLE>
+
+</P>
+
+</CENTER>
+
+</BODY>
+
+</HTML>
