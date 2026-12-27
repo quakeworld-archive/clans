@@ -10,6 +10,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [American Gangsters (AG)](https://archive.quake.world/clans/american-gangsters/) (2000-2002)
 * [AntiQuad (AQ)](https://archive.quake.world/clans/antiquad/) (1999-2001)
 * [Anything Goes (aGo)](https://archive.quake.world/clans/anything-goes/) (2001)
+* [Apocalypse 2000 (a2k)](https://archive.quake.world/clans/apocalypse-2000/) (2000-2004)
 * [Asterisk (*)](https://archive.quake.world/clans/asterisk/) (2000-2001)
 * [BOPbI Quake Clan (BOP)](https://archive.quake.world/clans/bopbi/) (1999-2002)
 * [Brothers of Metal (BoM)](https://archive.quake.world/clans/brothers-of-metal/) (1997-1998)
