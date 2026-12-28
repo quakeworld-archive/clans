@@ -1,0 +1,38 @@
+22:24:17,14.01.1998:RESULT%
+Lilleri[fs]%t%fs%fr%35%
+remedy[fs]%t%fs%fr%28%
+Bullet-FS%t%fs%fr%28%
+M.A.D^ZetoR^%t%zetor%fr%25%
+Shadow^ZetoR^%t%zetor%fr%25%
+Wolff^ZetoR^%t%zetor%fr%24%
+[0f]MiKsA[0f] [10]FS[11]%t%fs%fr%13%
+LUUMU^ZetoR^%t%zetor%fr%12%
+JAWS^ZetoR^%t%zetor%fr%12%
+destiny[fs]%t%fs%fr%6%
+fl%0%tl%10%map%dm4%lights%0%game%0
+
+22:43:04,14.01.1998:RESULT%
+M.A.D^ZetoR^%t%zetor%fr%35%
+remedy[fs]%t%fs%fr%33%
+Bullet-FS%t%fs%fr%30%
+[05]Fr[15][15]z[15]R[05][10]fs[11]%t%fs%fr%29%
+Wolff^ZetoR^%t%zetor%fr%28%
+[0f]MiKsA[0f] [10]FS[11]%t%fs%fr%27%
+Shadow^ZetoR^%t%zetor%fr%27%
+Lilleri[fs]%t%fs%fr%26%
+JAWS^ZetoR^%t%zetor%fr%17%
+LUUMU^ZetoR^%t%zetor%fr%11%
+fl%0%tl%10%map%dm4%lights%0%game%0
+
+23:09:29,14.01.1998:RESULT%
+Wolff^ZetoR^%t%zetor%fr%68%
+M.A.D^ZetoR^%t%zetor%fr%39%
+Shadow^ZetoR^%t%zetor%fr%39%
+Lilleri[fs]%t%fs%fr%33%
+remedy[fs]%t%fs%fr%32%
+Bullet-FS%t%fs%fr%31%
+LUUMU^ZetoR^%t%zetor%fr%23%
+[05]Fr[15][15]z[15]R[05][10]fs[11]%t%fs%fr%21%
+[0f]MiKsA[0f] [10]FS[11]%t%fs%fr%16%
+JAWS^ZetoR^%t%zetor%fr%14%
+fl%0%tl%20%map%dm3%lights%0%game%0

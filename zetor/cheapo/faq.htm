@@ -8,33 +8,29 @@
    <meta name="Author" content="Sami Tammilehto">
    <meta name="GENERATOR" content="Mozilla/4.6 [en] (WinNT; I) [Netscape]">
    <link rel="stylesheet" href="../style2.css">
+<script>
+function TurnOn(name) { document.images[name].src = "../gfx/" + document.images[name].dataset.button + "1.jpg"; }
+function TurnOff(name) { document.images[name].src = "../gfx/" + document.images[name].dataset.button + "0.jpg"; }
+</script>
 </head>
 <body text="#CCCCCC" bgcolor="#660000" link="#FF6666" vlink="#CC66CC" alink="#FF6666">
 <div id="panel1">
-
 <img src="../gfx/leftupper.jpg" border=0 vspace=0 hspace=0><br>
-<a href="../"><img src="../gfx/logo0.jpg" border="0" vspace=0 hspace=0 name="logo"></a><br>
+<a href="../zr.htm"><img src="../gfx/logo0.jpg" border="0" vspace=0 hspace=0 name="logo"></a><br>
 <img src="../gfx/leftmiddle.jpg" border=0 vspace=0 hspace=0><br>
-<a href="../" onmouseover="return(TurnOn('news'))" onmouseout="return(TurnOff('news'))" onclick="return(Select('news'))"><img src="../gfx/news0.jpg" border="0" width="154" height="13" vspace=0 hspace=0 name="news"></a><br>
-<a href="../members.htm" onmouseover="return(TurnOn('clan'))" onmouseout="return(TurnOff('clan'))" onclick="return(Select('clan'))"><img src="../gfx/clan0.jpg" border="0" width="154" height="17" vspace=0 hspace=0 name="clan"></a><br>
-<a href="../b1/b1.html" onmouseover="return(TurnOn('mesz'))" onmouseout="return(TurnOff('mesz'))" onclick="return(Select('mesz'))"><img src="../gfx/mess0.jpg" border="0" width="154" height="16" vspace=0 hspace=0 name="mesz"></a><br>
-<a href="../clanwar.htm" onmouseover="return(TurnOn('wars'))" onmouseout="return(TurnOff('wars'))" onclick="return(Select('wars'))"><img src="../gfx/wars0.jpg" border="0" width="154" height="16" vspace=0 hspace=0 name="wars"></a><br>
-<a href="../links.htm" onmouseover="return(TurnOn('linz'))" onmouseout="return(TurnOff('linz'))" onclick="return(Select('linz'))"><img src="../gfx/link0.jpg" border="0" width="154" height="16" vspace=0 hspace=0 name="linz"></a><br>
+<a href="../"><img src="../gfx/news1.jpg" data-button="news" border="0" width="154" height="13" vspace=0 hspace=0 name="news"></a><br>
+<a href="../members.htm" onmouseover="TurnOn('clan')" onmouseout="TurnOff('clan')"><img src="../gfx/clan0.jpg" data-button="clan" border="0" width="154" height="17" vspace=0 hspace=0 name="clan"></a><br>
+<a href="../b1/b1.html" onmouseover="TurnOn('mesz')" onmouseout="TurnOff('mesz')"><img src="../gfx/mess0.jpg" data-button="mess" border="0" width="154" height="16" vspace=0 hspace=0 name="mesz"></a><br>
+<a href="../clanwars.htm" onmouseover="TurnOn('wars')" onmouseout="TurnOff('wars')"><img src="../gfx/wars0.jpg" data-button="wars" border="0" width="154" height="16" vspace=0 hspace=0 name="wars"></a><br>
+<a href="../challenge.htm" onmouseover="TurnOn('chal')" onmouseout="TurnOff('chal')"><img src="../gfx/chal0.jpg" data-button="chal" border="0" width="154" height="16" vspace=0 hspace=0 name="chal"></a><br>
+<a href="../links.htm" onmouseover="TurnOn('linz')" onmouseout="TurnOff('linz')"><img src="../gfx/link0.jpg" data-button="link" border="0" width="154" height="16" vspace=0 hspace=0 name="linz"></a><br>
 <img src="../gfx/leftbottom.jpg" border=0 vspace=0 hspace=0><br>
 <img src="../gfx/leftrest.jpg" border=0 vspace=0 hspace=0><br>
 <img src="../gfx/leftrest.jpg" border=0 vspace=0 hspace=0><br>
 <img src="../gfx/leftrest.jpg" border=0 vspace=0 hspace=0><br>
-<center>
-
-</center>
-
-
 </div>
 <div id="panel2">
-
-<a href="../"><img src="../gfx/nzupper1.jpg" alt="Clan Zetor" border=0></a>
-
-
+<a href="../"><img src="../gfx/zrupper.jpg" alt="Clan Zetor" border=0></a>
 </div>
 
 
@@ -72,9 +68,9 @@ when starting!</a></font></b>
 <hr WIDTH="100%">
 <p><a NAME="1"></a><b><font color="#FFFF00">Is this the proxy first used
 by Sir?</font></b>
-<br>Yes, Cheapo was tested for quite some time by members of clan <a href="http://www.vip.fi/~sir">Sir</a>.
+<br>Yes, Cheapo was tested for quite some time by members of clan Sir.
 This has to do with the fact that I was a member of Sir. Nowadays I am
-in clan <a href="http://zeus.nic.fi/~zetor">Zetor</a>, playing as <tt>Spin.</tt>
+in clan <a href="../">Zetor</a>, playing as <tt>Spin.</tt>
 <p><a NAME="4"></a><b><font color="#FFFF00">When does the proxy add [ ]
 around things in f_report?</font></b>
 <br>The glowing braces are added only to %[]-style commands (which are
@@ -212,9 +208,9 @@ After this it's just work :)
 Cheapo and connect directly from GameSpy. Here is a list of sites that
 have been reported to me. Don't ask me any questions; I haven't tried them
 myself.
-<br>&nbsp;&nbsp;&nbsp; <a href="http://stud-www.uni-marburg.de/~Grassl">http://stud-www.uni-marburg.de/~Grassl</a>
-<br>&nbsp;&nbsp;&nbsp; <a href="http://www.vob.de/hades/qwwiz/">http://www.vob.de/hades/qwwiz/</a>
-<br>&nbsp;&nbsp;&nbsp; <a href="http://www.users.globalnet.co.uk/~andrewd/">http://www.users.globalnet.co.uk/~andrewd/</a>
+<br>&nbsp;&nbsp;&nbsp; http://stud-www.uni-marburg.de/~Grassl
+<br>&nbsp;&nbsp;&nbsp; http://www.vob.de/hades/qwwiz/
+<br>&nbsp;&nbsp;&nbsp; http://www.users.globalnet.co.uk/~andrewd/
 <p><a NAME="13"></a><b><font color="#FFFF00">How to start Cheapo minimized
 on Windows?</font></b>
 <br>Create a shortcut that executes '<tt>start /m cheapo.exe</tt>' instead

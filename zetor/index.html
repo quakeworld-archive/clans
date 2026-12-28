@@ -2,40 +2,32 @@
 <head>
 <meta charset="utf-8">
 <title>Zetor (ZR) - QuakeWorld clan</title>
-
-<meta name="GENERATOR" content="Microsoft FrontPage 3.0">
-
-<meta name="Microsoft Border" content="none"><link rel="stylesheet" href="style2.css">
+<link rel="stylesheet" href="style2.css">
+<script>
+function TurnOn(name) { document.images[name].src = "gfx/" + document.images[name].dataset.button + "1.jpg"; }
+function TurnOff(name) { document.images[name].src = "gfx/" + document.images[name].dataset.button + "0.jpg"; }
+</script>
 </head>
 
 <body bgcolor="#4C4D4C" text="#DDDDDD" link="white" vlink="white" alink="white">
 <div id="panel1">
-
 <img src="gfx/leftupper.jpg" border=0 vspace=0 hspace=0><br>
-<a href="./"><img src="gfx/logo0.jpg" border="0" vspace=0 hspace=0 name="logo"></a><br>
+<a href="zr.htm"><img src="gfx/logo0.jpg" border="0" vspace=0 hspace=0 name="logo"></a><br>
 <img src="gfx/leftmiddle.jpg" border=0 vspace=0 hspace=0><br>
-<a href="./" onmouseover="return(TurnOn('news'))" onmouseout="return(TurnOff('news'))" onclick="return(Select('news'))"><img src="gfx/news0.jpg" border="0" width="154" height="13" vspace=0 hspace=0 name="news"></a><br>
-<a href="members.htm" onmouseover="return(TurnOn('clan'))" onmouseout="return(TurnOff('clan'))" onclick="return(Select('clan'))"><img src="gfx/clan0.jpg" border="0" width="154" height="17" vspace=0 hspace=0 name="clan"></a><br>
-<a href="b1/b1.html" onmouseover="return(TurnOn('mesz'))" onmouseout="return(TurnOff('mesz'))" onclick="return(Select('mesz'))"><img src="gfx/mess0.jpg" border="0" width="154" height="16" vspace=0 hspace=0 name="mesz"></a><br>
-<a href="clanwar.htm" onmouseover="return(TurnOn('wars'))" onmouseout="return(TurnOff('wars'))" onclick="return(Select('wars'))"><img src="gfx/wars0.jpg" border="0" width="154" height="16" vspace=0 hspace=0 name="wars"></a><br>
-<a href="links.htm" onmouseover="return(TurnOn('linz'))" onmouseout="return(TurnOff('linz'))" onclick="return(Select('linz'))"><img src="gfx/link0.jpg" border="0" width="154" height="16" vspace=0 hspace=0 name="linz"></a><br>
+<a href="./"><img src="gfx/news1.jpg" data-button="news" border="0" width="154" height="13" vspace=0 hspace=0 name="news"></a><br>
+<a href="members.htm" onmouseover="TurnOn('clan')" onmouseout="TurnOff('clan')"><img src="gfx/clan0.jpg" data-button="clan" border="0" width="154" height="17" vspace=0 hspace=0 name="clan"></a><br>
+<a href="b1/b1.html" onmouseover="TurnOn('mesz')" onmouseout="TurnOff('mesz')"><img src="gfx/mess0.jpg" data-button="mess" border="0" width="154" height="16" vspace=0 hspace=0 name="mesz"></a><br>
+<a href="clanwars.htm" onmouseover="TurnOn('wars')" onmouseout="TurnOff('wars')"><img src="gfx/wars0.jpg" data-button="wars" border="0" width="154" height="16" vspace=0 hspace=0 name="wars"></a><br>
+<a href="challenge.htm" onmouseover="TurnOn('chal')" onmouseout="TurnOff('chal')"><img src="gfx/chal0.jpg" data-button="chal" border="0" width="154" height="16" vspace=0 hspace=0 name="chal"></a><br>
+<a href="links.htm" onmouseover="TurnOn('linz')" onmouseout="TurnOff('linz')"><img src="gfx/link0.jpg" data-button="link" border="0" width="154" height="16" vspace=0 hspace=0 name="linz"></a><br>
 <img src="gfx/leftbottom.jpg" border=0 vspace=0 hspace=0><br>
 <img src="gfx/leftrest.jpg" border=0 vspace=0 hspace=0><br>
 <img src="gfx/leftrest.jpg" border=0 vspace=0 hspace=0><br>
 <img src="gfx/leftrest.jpg" border=0 vspace=0 hspace=0><br>
-<center>
-
-</center>
-
-
 </div>
 <div id="panel2">
-
-<a href="./"><img src="gfx/nzupper1.jpg" alt="Clan Zetor" border=0></a>
-
-
+<a href="./"><img src="gfx/zrupper.jpg" alt="Clan Zetor" border=0></a>
 </div>
-
 
 <table border=0 cellspacing=0 cellpadding=0 height=10>
 <tr><td><img src="gfx/zq3.jpg"></td>
@@ -46,171 +38,411 @@
  Extra: <a href="records.htm">Events/Leagues/Interviews/Others...</a></font>
 </td></tr></table>
 
-<!--beginnews-->
+
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
-<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Wednesday, January 05, 2000</font></td></tr>
-<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Mad</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Cheapo Open Sourced</b></font><br><font color=white face=verdana size=2><i>Cheapo version 2.61 open sourced. Now that QuakeWorld Source has been released making all kinds of cheats easy, keeping the proxy source closed is not that important. So I'm releasing Cheapo source under GPL. You can find it from the <a href="cheapo/download.htm">download</a> page. Note that there are no new binary versions, only the source release.</i><p>Yesterday this famous qw-proxy was open sourced. Spin decided that this is the time and place. Now that qw is opened theres no reason to hide his work. So...go grap it and learn some nifty programming!!<br></font><br>
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Monday, January 15, 2001</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Time goes by...</b></font><br><font color=white face=verdana size=2>I guess I should post something. Ok, we played one QW prac! It was... it was fun, but it wasn't fun. Try to clear that out, eh? :) It's possible that we are going to play more practises, time will show. I have also heard something of a new finnish qw-league, and I have to confess that it sounded quite interesting! But no, I still don't know what we are going to play. Or to do... Bur right now I feel that we don't even have to know. This break makes me feel quite relaxed.<br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Thursday, December 28, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Seeing some light...</b></font><br><font color=white face=verdana size=2>Wellwell, christmas went and new year is coming. And it's also getting a bit clearer what we are going to do. But I don't want to promise anything yet...so it's still better to be quiet. Come back after new year eve if we have some info to share!<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Thursday, December 07, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>No more q3 for us!</b></font><br><font color=white face=verdana size=2>Aaah. I know people can have quite wrong picture of what happened. I can prove you, when sceneleague started, we decided that we are propably going to stop playing q3 when the leagues is over. We had troubles to keep up motivation during the whole league. And sadly we had to end before our bronze-match versus Eel. But, we are not sorry, I'm sure that the medal went to right clan. But no, don't think you guys can get rid of us! :) We are just having a small break! I can prove you that you are going to hear us soon next year! I don't know if we start q3 again... Vandal and Jaguar are going to be back from army soon...and... well. We have discussed about starting playing qw again. We have also discussed about the possibility of Counterstrike. But, time will show! Now its time for christmas holiday!<p>Thank you all who have supported for us. And I wish to thank everyone of our q3 players who sacrificed and played for us in EC2 and Q3SL2 during the hard time this autum. Keep the flag high, we are easily going to be active for other 3 more years :)<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Wednesday, November 29, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Dlx rulez</b></font><br><font color=white face=verdana size=2>Yoooummmömmm... our playoff match just ended. We lost it 1-2. What can I say, QUITE exciting match. DLX won first map with 3 frags! We won second map with 3 frags!! And DLX won the last map with 10 frags!!! Amazing..... but, life goes on...propably. GG's!<p>One match left now, a fight for third place. Yes, this is a bit disappointment for us, but what can we do. Result of the clan that doesnt practise :)<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Monday, November 27, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Wunder</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Q3SL2 playoffs</b></font><br><font color=white face=verdana size=2>This week on wednesday we have a semifinal game in the SL2 vs Deluxe, and the winner will get into the finals with the winner of the  2.0 - Eel match..So wish us luck!! <br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Friday, November 24, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Morph banned in q3sl2</b></font><br><font color=white face=verdana size=2>Oh well... bad news right when I got to irc. Morph's games in q3sl2 are over. He had faked on N-lightment's side vs Eel. We (rest of zetor) had no clue about this. So I have to say I'm really sorry this happened. And I'm sure that the punishment he got isn't too hard. Morph deserved to be banned. Bad thing is that this can affect our playing in playoffs (next week). Not very happy friday for me...<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Wednesday, November 22, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Next victim</b></font><br><font color=white face=verdana size=2>We played the league match versus Broken and we won it 2-0. The match was quite hard. Broken gave a good fight in both maps. Aaah... gg's! If I'm right, the playoffs will start next week.<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Monday, November 20, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Happy Birthday Us!</b></font><br><font color=white face=verdana size=2>I guess I can put it here too. We actually forgot the real date (1.11.), but it doesn't matter.<p>ZETOR IS NOW 3 YEARS OLD!<p>I wish to thank everyone who made this possible! Lets see if we can manage other three more years...<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Sunday, November 19, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Hurricane Walkers</b></font><br><font color=white face=verdana size=2>...was our next opponent in sceneliiga. And we got the necessary victory straight in two maps. Now we have only one match left against clan Broken, and after that we'll see what happens in playoffs. Wellwell, next week is going to be decicated to practising... because we still want to win this league. Time will show, time will show...<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Tuesday, November 14, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Whoa, A loss!</b></font><br><font color=white face=verdana size=2>Wow, hmm. This wasn't supposed to be that "big news", but. This is also quite big one ;) I had no clue we were going to lose today, but we did. To dlx. Like I said, I was a bit surprised... but things go like this sometimes. And dlx was better this time. Anyway, this match didn't have so much meaning anymore, we are safely going to playoffs.<p>And the only goal we have is the 1st place in q3sl2 :). But this is dlx's great day, congratulations! GG!<br><br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Tuesday, November 14, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>! ! !</b></font><br><font color=white face=verdana size=2>Something REALLY big is coming, hold on guys! :)&nbsp &nbsp &nbsp &nbsp&nbsp &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Tuesday, November 14, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Match vs EEL</b></font><br><font color=white face=verdana size=2>We had a q3sl2 clanwar against EEL. We managed to win it 2-0. It seems that we are going good way straight to the playoffs, despite that one damn walkover we had to give few weeks ago. Today we also have quite exciting and important fight vs DLX. Hopefully I have soon more good news to bring!<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Friday, November 10, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Mad</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Some connection problem...</b></font><br><font color=white face=verdana size=2>to our www-server might appear at beginning of next week. We have to move our server to other building and i'm not sure when we are again online. My best guess is that in monday we move and in tuesday we get everything ok again. But if everything goes aswell as normally...then we are down like 6 months! Noooo...not at this time. I'm confident that everything goes well this time. Hmm, atleast i'm sure that it goes almost well...or something. But we will see it in next week...<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Saturday, November 04, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Welcome Worow!</b></font><br><font color=white face=verdana size=2>We have a new member, Worow, from former(?) Ars Moriendi. This was exactly what we needed, maybe the person who closes the ring now?<p>Soon we will see how this is going to improve our playing!<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Tuesday, October 31, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Going on in Q3SL2</b></font><br><font color=white face=verdana size=2>We have played 3 more games in Q3SL2. The matches were against DDR, N-lightment and CTC. We won them all straight in two rounds (2-0).<br><br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Thursday, October 26, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Two more EC2 matches and one disappointment</b></font><br><font color=white face=verdana size=2>We played two EC2 matches on sunday. First we met Captains and we won 2-1. Our first victory in EC2, yippee!!! =)<br>Right after Captains we played vs After Dark, leader of our poule. We lost the match 0-2. GG's anyway!<p>One mistake also happened. Our players played SL2 match vs 2.0 (I didn't know they were playing). We had won the first round, but then one of our players had to leave and we played the second round 3vs4. I wasn't able to come to play so we had to give WO for the last round. I'm PRETTY angry...<p>Oh btw, I have added few matches to the clanwars section. Only reports are missing now :)<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Tuesday, October 17, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Wunder</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>First SL2 match</b></font><br><font color=white face=verdana size=2>Whoa, so we played our first game in the Skeneliiga 2. It was against clan Kidney Thieves, a clan which we have never played before, but we knew that this match should be pretty easy for us.<br>Well, we won the game 2-0 in maps , frags were 389-85 for us. Played maps were dm6tmp and cpm4.<br>Tho it was a pretty easy game for us, KT played well and never started whining about the scores or something..so GG Kidney Thieves!<br>Our next SL2 match will be against Clan 2.0, and we really look forward to it.<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Wednesday, October 11, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>EC2 vs e9</b></font><br><font color=white face=verdana size=2>We played our second match vs e9 on sunday. It was actually very fun to face a top3 clan in the world. Another round was played in Sweden, another in Finland. Our map (cpm4) was in swedish server... Once again, our trademark: we had little problems before match :) But this time we started in time. E9 got a nice lead, but we started to catch up. And when the round ended, the marginal was ONLY 6 frags! Why can't the rounds be like... 21 minutes or something ;)<br>Second map was dm6tmp. I must admit that they were _really_ good in it, and they won the round quite nicely.<br>We are very happy about the score. We got very close, and things are looking even better to us! Lets see what is going to happen next sunday vs swedish Captains!<p>Ps. I have tried to add matchreports and pics, but we are having problems with our pages, and our inner html-editor. I Hope Mad fixes it soon...<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Saturday, September 30, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>First Eurocup2 match</b></font><br><font color=white face=verdana size=2>Ahhh, now its finally done... we lost it by the way :) And we lost it a big time. Evolution showed us some real teamplaying which we couldn't answer. Anyway, it was our first game for a long time, so I'm not so unhappy about the score. Next week we are going to face e9. If I understood right, they are currently playing in frag4. Good luck for you guys there, even you propably aren't going to read this!<p>Oh, I'm going to add the war to the clanwars section right away when I get the screenshots.<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Saturday, September 23, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Eurocup starts, place your bets!</b></font><br><font color=white face=verdana size=2>Our first round match is against Evolution, swedish superclan. The game is going to be played 29.9, next friday. I checked the cBooky (online gambling) and noticed that most of the gamblers had voted for Evolution. Thanks to the few ones who trusts us by the way :)<p>And now comes the funny part, if you bet for us in every ec2 match, you get this nice postcard of...wunder, and other fan-stuff. Check the postcard: www.zetor.org/pics/postcard.jpg<br>Only kidding.... ;)))<br><br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Thursday, September 07, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Zetor in Eurocup2</b></font><br><font color=white face=verdana size=2>We were invited to Eurocup2. I must say that we are quite excited! I have good memories of the qw-league Villains last year. It has surely been a long time since we last time played an international clanwar. And maybe we are going to face the famous and scared AM in the same poule!<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Friday, September 01, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Zetor crew</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Zetor is Back!</b></font><br><font color=white face=verdana size=2>Hi folks! It has been a long time... But now we have our own domain, www.zetor.org! I want to thank Marko Laiho/[zr]Mad a big time for it.<p>Many things have happened. Here are some news:<p>1. Morph joined us<br>2. Zetor in assembly'2k, Finnish q3 championships<br>3. We joined q3 gentlemen league<br>4. Finteam in London<br>5. Problems with Zr party IV material<p>And here we go...<p>1. Since [zr]Vandal went to army, we had only 3 q3 players. After long search we decided to recruit Morph. And now I have to say that our choise was correct, Morph presented his skills right away. I'm very pleased!<p>2. All our quake3 players and large amount of our old qw team were seen at asm2k. Noble, Wunder and Geuzer were invited with five other Finnish players to Finnish q3 championships. Morph made his way through the qualifies held at thursday. So we had all our players in competition.<br>I guess I'll make a bit better explanation how things went later, but here are some details. Morph, Geuzer and wunder were in positions 5-8(?) and Noble was 3rd. I must say that I'm VERY statisfied. Congratulations to Noble for his achievement! I also want to congratulate Fifi for his victory! The best thing was that I had a chance to see many many great and tight games. I saw joy and sadness. But all the games were fair and full of motion.<br>I took few photos too. I guess I will publish them when I get my scanner back. Borrowed it to my sister.... :)<p>3. We joined the gentlemen league. Because of some problems (wunders broken monitor etc) we got a permission to play all our matches at the end of the league. It's going to be a mystery how we are going to manage, but only thing that matters is that we want to have fun. And fun we are going to have!<p>4. Finnish national team were in London lan-finals. We were a bit surprised and sad because for some reason, our star player Noble were dropped out of the final-team only few days before the happening. Well, we still wanted Finteam to success. And after all, Fifi proved he is a real gentleman. He promised that if Finteam gets money, he will share it equally to everyone who were part of Finteam (eight persons if I remember right). Way to go! Sadly the team didn't succeed as well as was thought. But we all have bad days, and I'm pretty sure that Finland is soon getting another chance to prove to be one of the best quake3 countries there are. Russia beated Sweden in tight final, and I have to admit that I was a bit surprised. Anyway, Russia earned the victory.<p>5. We promised to publish some material of our latest meeting. But we have encountered few problems. I promise to publish the material when it's possible. We are really sorry!<br><br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Friday, June 30, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Zetor Party IV (28.6-30.6)</b></font><br><font color=white face=verdana size=2>We arranged our fourth "Zetor Party" at Noormarkku, near Pori. This time Trug and Mad from Bitboys OY sponsored a huge place just for us. I'm quite tired now after few days, so I won't write anything special. Pics/videomaterial etc coming...soon.<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Monday, June 19, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Jaguar</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Sad news</b></font><br><font color=white face=verdana size=2>It has turned out that our newest reinforcement, <b>Preda</b>, was a fake. He told us fake name and other fake information. He's not anymore our player and if you happen to see him somewhere please inform us. To my knowledge there has been QW-CTF player called Preda but this is not the same guy so don't kill every Preda you encounter.<br>More information coming soon...<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Monday, May 29, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Noble and Wunder in finnish national team</b></font><br><font color=white face=verdana size=2>Noble and Wunder selected to Finland's team, congratulations! We are very excited to see how things will go. Anyway, Zetor wishes good luck to the whole Fin-team!<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Wednesday, May 24, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Neverdies matchreport on eDome...</b></font><br><font color=white face=verdana size=2>...is just bullshit. We have never played official match versus Neverdies. Maybe we now have to... to show them what is real winning. I can't understand why they are doing this to us??<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Saturday, May 13, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Jaguar</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Does Zetor play QW?</b></font><br><font color=white face=verdana size=2>During the last few days I have heard the question: "Does Zetor play QW?" about twenty times. No we don't play QW for the time being as a clan but as individuals some of us play QW. We inform you all if we begin to play QW someday.<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Thursday, May 11, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Welcome Preda!</b></font><br><font color=white face=verdana size=2>Ok, I said we are not going to take anymore members. But we made an exception...<br>Four q3 players weren't enough: we had often some troubles to get everyone online and so on. So, we took the fifth member, Preda. No, he is not the same Preda you might know from qw dm (he is nowadays known as am-Fifi).<br>Preda haven't played q3 many times, but I guess we manage to make him a good and skilled teamplayer. All he need is prac...<p>So, once again...Welcome!<br><br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Thursday, April 20, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Match reports</b></font><br><font color=white face=verdana size=2>Hold on your backs, soon you can find also q3 scores from our clanwars page...naturally with a bigger reports than here in news-section.<p>Oh I almost forgot! Thank you for your interest!<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Wednesday, April 19, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Our first official Q3 clanwar!</b></font><br><font color=white face=verdana size=2>We just finished our first official Q3 match against DDR. Everything went quite good, except couple of DDR's players timed few times. Luckily Q3 have that pause-thing...<p>We played two rounds, first was Q3DM7 and the second was Q3DM6. We won both rounds, and the final score was 408-124 to us.<p>A Big Thanks to DDR!<br><br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Tuesday, April 04, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Welcome Noble and Vandal</b></font><br><font color=white face=verdana size=2>Finally our member-needness is solved! After long discussing we took two new reinforcement, Noble & Vandal from HoonK. It seems that we are getting a stable and strong team again. Now we just have to practise hard and long... and finally we are going to show our strenght(?). Well, I guess we have to see first how we can make it :)<br>Blah Blah Blah...<p>Anyway, Welcome Fellas!<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Sunday, April 02, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>April joke</b></font><br><font color=white face=verdana size=2>And of course, IF someone didn't understand... that Zetor joins Euthanasia crap was only an april joke. Hixen's great idea, heh!<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Saturday, April 01, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Lame clans still exist... Congratulations Neverdies!</b></font><br><font color=white face=verdana size=2>Oh god... I guess everyone remembers this nice "thing" Z had to solve. One well known clan collected quite much fame by making a practise fight official. I couldn't imagine this kind of lameness could still happen. Well... I was wrong!<p>Few days ago we had our first q3 Practise (4vs4) vs NEVERDIES. I dont remember the actual scores how rounds ended, or how many rounds we even played. But this "clan", neverdies made something ultimate LAME and made this practise an official match. You can find the scores from their pages!? I guess there are still so childish players who gets some kind of satisfaction when they win a first timer clan in a PRAC and even makes that match OFFICIAL. I talked with one NVRD member and only things he said was "heh:)" and "any clans does this".<p>Only thing I can say is: Grow up...<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Saturday, April 01, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer and the rest of Zetor</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Zetor spawns together with Euthanasia!</b></font><br><font color=white face=verdana size=2>We have had some troubles to get enough members to our pracs lately. Now finally we got what we want: a whole clan full of good and active members! We have been talking for a while with Euthanasia for this kind of solution, and now it came true. We are joining together with [E]'s crew. The new name is still a mystery though.<p>But, this is a new start to us and future seems very bright. Let the fragging beging!!!<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Saturday, March 25, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Jaguar</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Welcome Wunder!</b></font><br><font color=white face=verdana size=2>We have a new member for our Q3 section, Wunder. Wunder has a history as a Q2 player so he's the first Zetor who has ever played Q2 for real. Welcome Wunder!<p>And some other info:<br>I and perza have been busy with matriculation examinations past few weeks/months so I guess we start to play more activitely soon. I just played QW-quad for the first time in the net this year and it felt great. After all I don't think that Q3A is my game, so probably I don't get into it.<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Tuesday, March 14, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Hude</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Back in business</b></font><br><font color=white face=verdana size=2>I'm sick tired of telling the same story over and over again. People keep asking me: "oh, hude you are back?" and "is the army over?" So, let's make it (hopefully) clear. Yes, I have finished my duties in the Finnish army. Yes, I'm back (since 1.1.2000). Yes, I still want to play qw. No, I'm not playing q3a/cs/whatever (yet).<p>Thank you for your time :)<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Friday, February 25, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Q3A players needed!</b></font><br><font color=white face=verdana size=2>Many of our old players are now playing counterstrike or some other games, so we are going to recruit players who are interested and able to play and train q3 more than 1-2 times a week. You should also behave well, and have at least basic skills of q3. If you think you would fit our team perfectly, please contact Mad or Geuzer by irc(#zetor) or e-mail(check claninfo page).<br>We are waiting to hear from you.<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Tuesday, February 22, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Mad</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>QuakeWorld?!?</b></font><br><font color=white face=verdana size=2>If u havent figured it out yet...then this is news to you. Zetor no longer plays qw. About month ago we gave it a last chance. Without noticeably success. Nowadays there are three groups in zr. Ones which plays only q3. Others which play only cs and lasts which play both of them. Future shows what's the main ground to us.<br>Meantime, dont hold your breath when waiting news from us. Now its time to 'säätää'.<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Tuesday, February 01, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Rock</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>My QW activity.</b></font><br><font color=white face=verdana size=2>Well, I have quitted playing QW a month ago. I placed this message here to news, because I'm bored of those questions what everyone asks from me: "1on1?" :)<p>Now I'm playing Counter-strike in Clan Vector, and I'll hope a long life to QW.<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Friday, January 28, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Hib left, one match and villains?</b></font><br><font color=white face=verdana size=2>Well well, we haven´t been playing qw anymore after new year. Some of us are looking towards for q3, some of us have no idea what they want to play. Hib still wants to play qw so Zetor was not the right place for him. We wish him good luck for his future in cff!<p>Like I said, we haven´t pracced qw anymore. But yesterday one very brave clan, "stu", challenged us. We had some troubles to get enough players, but luckily our leader Mad agreeded to play, although he haven´t been playing qw for ages. Also Rock who is playing counterstrike came to help us.<br>You can read more about that match from our clanwars page.<p>What about Villains then? We just don´t know. We have been discussing if we drop out from it, but I can´t tell it for sure yet. If we stay in league, we propably need more players who play qw. And of course we would have to start practising again. Anyway, the future seems to be q3.<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
+<table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
+<tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Wednesday, January 05, 2000</font></td></tr>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Mad</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Cheapo Open Sourced</b></font><br><font color=white face=verdana size=2><i>Cheapo version 2.61 open sourced. Now that QuakeWorld Source has been released making all kinds of cheats easy, keeping the proxy source closed is not that important. So I'm releasing Cheapo source under GPL. You can find it from the <a href="cheapo/download.htm">download</a> page. Note that there are no new binary versions, only the source release.</i><p>Yesterday this famous qw-proxy was open sourced. Spin decided that this is the time and place. Now that qw is opened theres no reason to hide his work. So...go <a href="cheapo/info.htm">grap it</a> and learn some nifty programming!!<br></font><br>
+</td></tr></table></td></tr></table>
+<table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Sunday, January 02, 2000</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Mad</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>QW Boards</b></font><br><font color=white face=verdana size=2>is temporarily down. Theres some weird Y2K probs and we better check those out.... Be patient like day or something...<br><br><b>Update:</b> After catching few minor bugs..it seems to work properly now...<br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Thursday, December 23, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Our Christmas Present: Fluid !</b></font><br><font color=white face=verdana size=2>Well, It seems that we have a good chance to keep going with qw. Today we got a new member: Fluid! Of course it has nothing to do with his parents, who owns very good bakery here in Pori: Porin Leipä! Hehe, just kidding ;)<p>WELCOME FLUID!<br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Thursday, December 23, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Merry Christmas and Happy Millennium!</b></font><br><font color=white face=verdana size=2>Tomorrow...again this one interesting day of year. What could I say? This "season" was soooo exiting, but now it´s time to drop all the weapons and spend some time in peace! But after a week, it´s time to celebrate... it´s time to have a party of your lifetime! Just be careful not to hurt yourself, please.<br>So, what about the future? Honestly, we have no idea. Some of us wants to continue playing qw, some of us wants to play q3. Trug is still working with Glaze3D and few of us have to graduate high school next spring. Of course Zetor is not dying, this clan lasts forever... I can promise that. We´ll see what we are going to play in few weeks :)<p>But like I said, now it´s the time for peace! Zetor wishes Merry Christmas to you!!!<br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Friday, December 17, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Mad</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Villains Final: 424 - 562</b></font><br><font color=white face=verdana size=2>Yeah...now when smoke has fallen and mind is rest its time to do some analyzing. We lost that match...but still many of us thinks that we didnt!?! I gotta agree that Villains got the end what it earns. The Final was a game in a best competitive meaning. Yesterday Euthanasia was better, today it could be our turn. Thats cause of nowadays win-margins of matches are sooo narrow at top-level.<br><br>Its always nice to see that clans are willing to make sacrifices to achieve something. Euthanasia did it all to the end. They gathered to small apartment with a neato 10Mbit cables and voice-over-voice -communicating. Why i point this out? Not cause of bitter...just cause this kind of procedure is very general nowadays. So its well worth to expect in future that every clan who has this possibility are going to do like this. To every major happenings they are gathered to somewhere to play with voice and cables. Me thinks that this is the first step to pro-gaming. Today this feels so bad...me with my poor isdn. But we will get over it...but we never get over of disses...in matches like this.<p>Euthanasia was better. GG E. <br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Thursday, December 09, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Jaguar</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Villains Semi-Finals</b></font><br><font color=white face=verdana size=2>We just finished playing our Villains semi-final game against Schroet Kommando. Scores and screenshots can be found on clanwars page. GG SK!<p>We also played a war against DiE a week ago, check scores on clanwars page. Some demos will be up soon for this one also. <br><br><b>Update:</b> Demos from SK-match:<br> Jaguar's pov: <a href="https://demos.quake.world/aaa/aaaadeb2a7c05b69488eb70c28a9f11de89121eff473f7641b04b7c56fc9c5f7">DM3</a> and <a href="https://demos.quake.world/fe9/fe9f761cb5e02cf268c5c534c5fd2c9aeb54251fa0b6c3b6da32862ef198e99e">E1M2</a>. And From Rock's pov: <a href="https://demos.quake.world/a5e/a5ea4a6ba9cb34394008a93afee8514d5cf0dc3c4e83ff81171cb97a65054d86">DM3</a> and <a href="https://demos.quake.world/396/396c74d82082e47ef2eea27a2b495aa64ce9a84b0d0fab4b83f3ab9a354311e8">E1M2</a>. And even more... Hib's pov: <a href="https://demos.quake.world/1bc/1bc2c7115efacd86777358a43b2fdea6092d0f45f5152c2ce620e6658b1fc016">DM3</a>.<br><br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Sunday, November 28, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Jaguar</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Villains quarter-finals</b></font><br><font color=white face=verdana size=2>We just finished playing Villains quarter-final game against 4Kings(UK). After seeking a long time for a neutral server, 4k had found a great neutral server from Denmark. Both teams had about the same average ping there (~75). Next Villains game is against SK or ZION, I don't know yet for sure coz' in my knowledge they haven't played their game yet. Anyway GG 4K. Pics/scores can be found on clanwars page.<br><br><b>Update:</b> Demos are available from both rounds. I can recommend to look the demo from <a href="https://demos.quake.world/4f1/4f156f7b98ed618abae7ba5646b0a9cb9f0d9576ca3b5659bb8172efbf149e57">first</a> round as it includes many tricks and turnouts. Be sure to watch also the <a href="https://demos.quake.world/e0b/e0b7e32072d88c8809aa76315f45ab58833ec314bd1888b9953e176652cb2fdc">second</a> round.<br><br><b>Update2:</b> Wohoo...Now theres also an other demo from second round. And its from <a href="https://demos.quake.world/4c5/4c5562090b18d85ff67e04d43bddf877c46fb07127e1d5bd2e93394a55a879c3">hib's pov</a>.<br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Thursday, November 25, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Mad</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Our second and surely the last one also</b></font><br><font color=white face=verdana size=2>As our first HPW-match was like a nightmare we thought that it cant go worse. Yep, u knew it...it can. There was only a one bright side with this happening: it was our last HPW-match! After a massive probs we managed to win it and so...i think we are like <b>HPW-Champions in Finland</b>. Theres just few buts...im not sure is there any longer any league or anything? Anyway theres a report online. Only one pic and just a brief story what happened. And its written in Finnish. Theres no English words to express those kind of feelings. <br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Wednesday, November 17, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Mad</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Our first HPW-match!</b></font><br><font color=white face=verdana size=2>Few months ago we participated to Finnish HPWLiiga. Yesterday it was time to check how our modems are working... not fine. 2 of us had huge problems. Luckily 2 ppl were able to play both rounds with full efforts. Report is online...especially DM3 was weird. Whole round was played as 3on4!<br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Wednesday, November 10, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Mad</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>0 Bytes free...</b></font><br><font color=white face=verdana size=2>Yesterday there were 300 megs free space in quake.nic.fi. Not today...and now theres bunch of pages which are in like 'confused -state'. Our own member-board, qw-boards and every other dynamically allocated page has been corrupted. Seems that some ppl upped some nifty music...<br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Friday, November 05, 1999</font></td></tr>
-<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Mad</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Kalevala</b></font><br><font color=white face=verdana size=2>Yesterday we fought against old and famous Clan Kalevala. This was our second match against them. Year between those mathches has done something... Report is online as also <a href="#MISSING-DEMO-http://Quake.nic.fi/~zetor/demos/zr-kalevala-dm2.zip">demo from DM2(Rock's POV)</a>. Theres also a <a href="https://demos.quake.world/c2c/c2cac03004b3e0a52e2e4d3856c6eaebf88b99ea7a78200238787b8b656fc7ea">demo</a> from match against Denial from UK. And guess from who's POV? Others are too afraid of showing their playing style(read: screw-ups)...<br></font><br>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Mad</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Kalevala</b></font><br><font color=white face=verdana size=2>Yesterday we fought against old and famous Clan Kalevala. This was our second match against them. Year between those mathches has done something... Report is online as also <a href="#MISSING-DEMO-demos/zr-kalevala-dm2.zip">demo from DM2(Rock's POV)</a>. Theres also a <a href="https://demos.quake.world/c2c/c2cac03004b3e0a52e2e4d3856c6eaebf88b99ea7a78200238787b8b656fc7ea">demo</a> from match against Denial from UK. And guess from who's POV? Others are too afraid of showing their playing style(read: screw-ups)...<br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Monday, November 01, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Mad</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Fragging since november 1st, 1997    </b></font><br><font color=white face=verdana size=2><b>Zetor is now exactly 2 years old.</b> It was saturday morning at first of november 1997 when i decided to create a clan. A clan...that was only thing that i knew about quake. I only knew the phrase "clan". So everyone can imagine that the start was very very painful... But we managed to avoid bigger conflicts and even smoothly maintain our position in scene. Nowadays those first days are just a nice memory... And that's something that i want to share with everyone. And what could be more figurable than our very first homepages. They are very ugly...but if u happen to understand Finnish language u can read some of our very first conversations and messages.... There are hundreds of funny and very shameful details on those pages. Just go ahead and read. There is a bunch of text from almost every clan. The pages are the very same pages which I made in nov-dec 1997. I only added few clanwars, more news and huge amount of messages!! But they all are from our first year. If u are lucky and found certain messages...<br>Be ready to laugh something like rest of your life... Just click here.<br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Monday, October 25, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Jaguar</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>WARNING: Fake Zetor!!!</b></font><br><font color=white face=verdana size=2>Again one fake fool has turned up. There's a guy using our clan prefix in front of his name. He calls himself [zr].IceMan and says that he's a Zetor player. I've also heard that he has asked people to join Zetor. Don't believe this guy and please, do not even play with him.<br>On past few days this "[zr].IceMan" has been seen on iNET (eDome) servers (at least on iNET QUAD- and TEAM-servers). We try to find out who this guy/gal is, any help is welcome. If you can get any info on him (ip, realname, etc.) please inform ASAP  or to someone on #zetor (quakenet).<br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Wednesday, October 20, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Jaguar</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Two Villians games played</b></font><br><font color=white face=verdana size=2>We have played agains clan Spartacus(SWE) and clan Denial(UK). We won both matches, screenshots and some comments can be found on clanwars-page.<br>Now when we have played all of our matches in our group, it seems that we will go to quarter-finals.<br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Friday, October 15, 1999</font></td></tr>
-<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Zetor makes history: Some demos published!</b></font><br><font color=white face=verdana size=2>Again one Villains match. This time we played against very skilled finnish clan, cMF! Hmm, I must say that the score was a bit surprising for me. The exact score and reports(soon) can be found, once more again, from our clanwars page. I really hope that all the finnish clans survives to the second rounds of Villains... I really hope!<p>BUT! This is not all...first time in Zetor´s history we are going to publish some demos from our pov. Usually we are not so interested of recording and so on, but this time Rock decided to change history. I´m not sure are these demos as good as Rock hoped, but we really hope you enjoy watching them. So, here we go: <a href="#MISSING-DEMO-http://quake.nic.fi/~zetor/demos/zrcmf-dm3.zip">zr vs cMF dm3</a> and <a href="https://demos.quake.world/df4/df4f6b259ccae7565bf5e3fda1ca93b8276faf4e565e5d00ab8ca6b63f2a6e2c">zr vs cMF dm2</a>.
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Geuzer</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Zetor makes history: Some demos published!</b></font><br><font color=white face=verdana size=2>Again one Villains match. This time we played against very skilled finnish clan, cMF! Hmm, I must say that the score was a bit surprising for me. The exact score and reports(soon) can be found, once more again, from our clanwars page. I really hope that all the finnish clans survives to the second rounds of Villains... I really hope!<p>BUT! This is not all...first time in Zetor´s history we are going to publish some demos from our pov. Usually we are not so interested of recording and so on, but this time Rock decided to change history. I´m not sure are these demos as good as Rock hoped, but we really hope you enjoy watching them. So, here we go: <a href="#MISSING-DEMO-demos/zrcmf-dm3.zip">zr vs cMF dm3</a> and <a href="https://demos.quake.world/df4/df4f6b259ccae7565bf5e3fda1ca93b8276faf4e565e5d00ab8ca6b63f2a6e2c">zr vs cMF dm2</a>.
 <br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Tuesday, October 12, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Jaguar</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>NQL season 2 victory</b></font><br><font color=white face=verdana size=2>We won NQL season 2 Elite LPB division. I also like to congratulate HPR for winning First LPB Division. Now when 3rd NQL season began they are also in LPB Elite Division.<br>3rd NQL season started 11.10. and Deadline is 18.11.. This time we are supposed to fight with only three other clans which are: CMF(Clan Malfunction), tVS(The Viper Squad) and HPR(Hyvät, Pahat ja Rumat). Hope that in 4th NQL season there will be more clans in our division.<br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Monday, October 11, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Mad</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Villains match against IC</b></font><br><font color=white face=verdana size=2>Inservio Cognatus was the name of the clan. Thats the only fact that we knew before match. Just day before we wondered that is this again some cable-lame-ass-fake -clan or something?? After the match we knew. IC is just a very new and fresh clan. They are not fakes. They are just new players with a big and brave heart. Hope that they will last to end of Villains. Report is already online.<br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Wednesday, October 06, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Jaguar</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>WO over DIE and first Villians game played</b></font><br><font color=white face=verdana size=2>We just finished our very first Villians game against IA. Scores can be found on clanwars-page. We also took WO over DIE in NQL. We tried to arrange that match three times, but DIE had never 4ppl available so we now decided with DIE that it's WO. I guess we don't add that DIE WO anywhere in our site, it's only for NQL.<br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Wednesday, October 06, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Mad</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>The truth</b></font><br><font color=white face=verdana size=2>This text just popped to my eyes:<br><i>"You shoot rockets. You shoot bullets. You blast a shotgun. If you do them well, you win. If you don't, you type BOT! BS! WTF! OMG! LAAAAAG!"</i><br>Its that simple...i admit that im as guilty as anybody else. Especially the last one makes me laugh...much...<br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Wednesday, September 15, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Jaguar</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>NQL matches</b></font><br><font color=white face=verdana size=2>First NQL matches for us were played on this Wednesday night. First we played against WR and then later against -N-. We won both matches. More precise scores can be found on clanwars page on Thursday.<br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Tuesday, September 14, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Jaguar</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Server problems</b></font><br><font color=white face=verdana size=2>Our pages were down last 6 days due to broken motherboard in NIC's server, and so was QWBoards because it is running on this very same server. For now on pages should work again very well.<br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Thursday, September 02, 1999</font></td></tr>
-<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Mad</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Leagues</b></font><br><font color=white face=verdana size=2>Ugh. We have joined to <a href="/villains/" target="_blank">Villains</a>, <a href="http://move.to/nql" target="_blank">Nordic Quake League</a> and <a href="http://hpwliiga.klaanit.net/" target="_blank">HPWliiga</a>. In qw we trust... And yes, that HPWliiga means that few of us already owned an analog modem. And few ppl decided to bought one. Lag rulez...<br></font><br>
+<tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Mad</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Leagues</b></font><br><font color=white face=verdana size=2>Ugh. We have joined to <a href="/villains/">Villains</a>, Nordic Quake League and HPWliiga. In qw we trust... And yes, that HPWliiga means that few of us already owned an analog modem. And few ppl decided to bought one. Lag rulez...<br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Wednesday, September 01, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Mad</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Zetor plays Q3?</b></font><br><font color=white face=verdana size=2>Nope. Not even close. Many of us has tried it but very few liked it. And im not willing to start all over again. So the conclusion is: If that forthcoming full game includes decent levels to teamplay and FULL tp-support then we might start to play it. And after we have played it for awhile we might decide to start playing it for real.<p>In mean time 100% of our efforts are in QW!!!<br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Friday, August 27, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>Mad</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Party III</b></font><br><font color=white face=verdana size=2>Loooong awaited and desired Zetor Party III -report is now online. And soon(in few months?) u can also read and watch how Zetor get owned by Helsinki. It covers our Partial Party in Assembly -99, trip to Zetor bar, sniffing some fresh air at Monttu and how to use the force?<br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Friday, August 20, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>mad</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>QW Boards...</b></font><br><font color=white face=verdana size=2>Some news in Finnish...sorry...<br>Kun kaikki itkee kuorossa mutta eri kanavilla, niin sointu on karmee... Nyt kun mä dellasin pari paljon luettua boardia ja tein YHDEN(1!!) jossa on kaikki, niin katsotaas mitä tapahtuu...<br>Eli mielellään kaikki qw-höpinät tästälähin <a href="b1/b1.html">QW Boards</a>eille!!!<br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Wednesday, August 18, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>mad</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Do u feel the same?</b></font><br><font color=white face=verdana size=2>Some "top hardcore ex-qw player" said it: <i>"Have been playing ALOT of q3 today. I LOVE THAT GAME. I have no clue why. It just fits me perfectly I guess."</i><br></font><br>
 </td></tr></table></td></tr></table>
 <table WIDTH="97%" border=0 cellspacing=0 cellpadding=0>
-<tr><td valign=top></td><td halign=left>
+<tr><td valign=top><img src="gfx/zq.jpg"></td><td halign=left>
 <table WIDTH="99%" border="0" cellspacing="0" cellpadding="0">
 <tr><td BGCOLOR="#666666"><font FACE="Arial" COLOR="#dddddd" SIZE="+1">Saturday, August 14, 1999</font></td></tr>
 <tr><td><font SIZE="-1" COLOR=white face=verdana size=2>Posted by: </font><strong><small>mad</small></strong><br><font COLOR="#dddddd" FACE="Arial"><b>Slow motion...</b></font><br><font color=white face=verdana size=2>Just need to do some news to let u know that everything is OK. We have had Zetor Party III and some summer vacation. We also have somekind of small party at 'Assembly 99'. Someday theres going to be a report from both of them. Nowadays it seems that qw-scene is in 'waiting for something??' state. I think that within few months our future is much more clearer. Its not nice to see when one and other old-skool-qw -clans decide to r.i.p. Luckily some of them are starting to struggle with q3! <br></font><br>
 </td></tr></table></td></tr></table>
-<!---end--->
+
 
 <br>
 <blockquote>
@@ -222,7 +454,7 @@ can and will be used against you in court of Bad Place<br>
 <br>
 </font>
 <font color="white" face="Bookman Old Style">
-QUAKE is a registered trademark of <a href="http://www.idsoftware.com">Id Software</a>, Inc. All rights reserved.</font>
+QUAKE is a registered trademark of Id Software, Inc. All rights reserved.</font>
 <br>
 </blockquote>
 </body>

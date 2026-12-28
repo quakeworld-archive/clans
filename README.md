@@ -108,4 +108,4 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Tribe of Tjernobyl (ToT)](https://archive.quake.world/clans/tribe-of-tjernobyl/) (2001-2004)
 * [Up Your Backpack (UYB)](https://archive.quake.world/clans/up-your-backpack/) (1996-1997)
 * [Warriors of the Realm (WR)](https://archive.quake.world/clans/warriors-of-the-realm/) (1997-2001)
-* [Zetor (ZR)](https://archive.quake.world/clans/zetor/) (1998-2000)
+* [Zetor (ZR)](https://archive.quake.world/clans/zetor/) (1998-2004)
