@@ -1,0 +1,9 @@
+td { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #CCCCCC }
+.textarea { background-color: #333333; color: #FFC600; border: 1px #FFC700 dashed; text-align: justify; padding-top: 6px; padding-right: 6px; padding-bottom: 6px; padding-left: 6px }
+.news {  background-color: #333333; color: #FFC600; border: #FFC700; border-style: dashed; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px ; text-align: justify; padding-top: 6px; padding-right: 6px; padding-bottom: 6px; padding-left: 6px }
+.fadearea { filter: Alpha(Opacity=65, FinishOpacity=0, Style=0) }
+a:active { font-weight: bold; background:none; text-decoration: none; color: #CCCCCC }
+a:link { font-weight: bold; background:none; text-decoration: none; color: #CCCCCC }
+a:visited { font-weight: bold; background:none; text-decoration: none; color: #999999 }
+a:hover { font-weight: bold; background:none; text-decoration: underline; color: white }
+.titlearea { background-color: #D19507; color: #000000 ; font-weight: bold}

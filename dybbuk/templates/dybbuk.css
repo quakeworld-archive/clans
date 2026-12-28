@@ -1,0 +1,121 @@
+BODY {
+	background-color:black;
+}
+
+TD {
+	color:#9E9E9E;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size:11px;
+	letter-spacing : 1px;
+}
+
+TD.news {
+	color:#9E9E9E;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size:11px;
+	text-align:justify;
+}
+
+TD.guestbook {
+	color:#9E9E9E;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size:11px;
+}
+
+TD.wars {
+	color: #ACACAC;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:11px;
+	text-align: center;
+}
+
+TD.members {
+	color:#9E9E9E;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:11px;
+	text-align: left;
+}
+
+A:LINK {
+	color:#E4E4E4;
+	font-family:Arial, Helvetica, sans-serif;
+	text-decoration:none;
+}
+
+A:VISITED {
+	color:#E4E4E4;
+	font-family:Arial, Helvetica, sans-serif;
+	text-decoration:none;
+}
+
+A:HOVER {
+	color:#E4E4E4;
+	font-family:Arial, Helvetica, sans-serif;
+	text-decoration:underline;
+}
+
+.topic {
+	color:#E4E4E4;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:11px;
+	text-decoration:none;
+}
+
+.date {
+	color : #676767;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:11px;
+	text-decoration:none;
+}
+
+.datesmall {
+	color : #676767;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:9px;
+	text-decoration:none;
+}
+
+.about {
+	color:#9E9E9E;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size:11px;
+	text-align: right;
+}
+
+.big {
+	font-size:16px;
+	font-weight: bold;
+}
+
+.inputfield {
+	border-color:#E4E4E4;
+	border-style:solid;
+	border-width:1px;
+	color:#9E9E9E;
+	font-family:Arial,Helvetica,sans-serif;
+	font-size:11px;
+	background-color:black;
+	letter-spacing:1px;
+}
+
+#divCont {
+	position: relative;
+	clip:rect(0,440,350,0);
+	width:440px;
+	height:350px;
+	overflow: hidden;
+	visibility: hidden;
+	text-align:justify;
+	color:#9E9E9E;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size:11px;
+}
+
+#divText {
+	position:absolute;
+}
+
+/* the later pages' own additions to this file are lost */
+P { margin: 1em 8px; }
+.light { color: #E4E4E4; }
+.huge { color: #E4E4E4; font-size: 16px; font-weight: bold; }

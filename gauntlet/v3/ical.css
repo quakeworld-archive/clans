@@ -1,0 +1,10 @@
+body { background-color: #001020; color: #000000; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px }
+td { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px }
+td.leftside, td.rightside { background-color: #202020 }
+td.links { background-color: lightblue; text-align: right }
+td.main { background-color: gray }
+td.head { background-color: #202020; color: lightblue; font-size: 28px; font-weight: bold; padding: 12px }
+div.head { color: lightblue; font-weight: bold; margin: 8px }
+div.date { color: #FFFFFF; font-weight: bold; margin: 12px 8px 0 }
+p { margin: 4px 8px 8px }
+a { color: #001040 }

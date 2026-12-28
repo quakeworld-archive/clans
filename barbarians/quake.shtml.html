@@ -1,0 +1,212 @@
+<HTML>
+<head>
+<meta charset="utf-8">
+<title>Barbarians (BAR) - Quake scripts</title>
+
+<META Made by [apt. [onan & The Noid>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<BODY BGCOLOR="#FFFFFF" background="images/paper.gif" TEXT="#000000" LINK="#112211" VLINK="#112211" ALINK="#FFFFFF">
+<div id="panel1">
+
+
+<TABLE BORDER=0 BORDER=NO CELLSPACING=0 CELLPADDING=0 WIDTH=127>
+<TR><TD ALIGN=RIGHT VALIGN=BOTTOM HEIGHT=230><IMG src="images/menu.gif" alt=menubalk USEMAP="#panel1-buttons" BORDER=0></TD></TR>
+</TABLE>
+
+<MAP NAME="panel1-buttons">
+<AREA SHAPE=RECT COORDS="1,1,99,20" href="./"  OnMouseOver="window.status='Back to the main map';return true">
+<AREA SHAPE=RECT COORDS="1,21,99,40" href="main.html"   OnMouseOver="window.status='News: General Clan news and announcements';return true">
+<AREA SHAPE=RECT COORDS="1,41,99,60" href="members.shtml.html" OnMouseOver="window.status='Clan Info: Clan member information';return true">
+<AREA SHAPE=RECT COORDS="1,61,99,82" href="clanwars.shtml.html" OnMouseOver="window.status='Clan wars: Information about already played wars';return true">
+<AREA SHAPE=RECT COORDS="1,83,99,105" href="quake.shtml.html" OnMouseOver="window.status='Quake: Quake related pages';return true">
+<AREA SHAPE=RECT COORDS="1,106,99,126" href="schedule.shtml.html" OnMouseOver="window.status='Schedule: The hidden agenda of the Barbarians';return true">
+
+<AREA SHAPE=RECT COORDS="1,153,99,169" href="links.shtml.html"   OnMouseOver="window.status='Links: Other interesting sites';return true">
+</MAP>
+
+
+
+</div>
+
+<FONT FACE=Arial SIZE=-1>
+
+<CENTER>
+<IMG src="images/logo.gif" BORDER=0 HEIGHT=136 WIDTH=141 ALT="logo" ALIGN=RIGHT>
+<IMG src="images/headquake.gif" BORDER=0 HEIGHT=50 WIDTH=400 ALT="Quake stuff">
+
+<P>
+
+<HR NOSHADE WIDTH="80%">
+<A href="http://www.stomped.com"><IMG src="images/stomped_off.gif" BORDER=0 HEIGHT=31 WIDTH=88 ALT="Stomped"></A>
+<A href="http://www.bluesnews.com/"><IMG src="images/m_blu_butt.gif" BORDER=0 HEIGHT=31 WIDTH=88 ALT="BluesNews"></A>
+<A href="http://www.planetquake.com"><IMG src="images/planetquake.gif" BORDER=0 HEIGHT=31 WIDTH=88 ALT="PlanetQuake"></A>
+<A href="http://www.captured.com"><IMG src="images/captured.gif" BORDER=0 HEIGHT=31 WIDTH=88 ALT="captured.com"></A>
+<HR NOSHADE WIDTH="80%">
+
+<P CLEAR=ALL>
+
+</Center>
+
+<A NAME="top"></A>
+<H3><B>Quake Scripts</B></H3>
+
+<P><PRE>
+<FONT FACE=Arial SIZE=+0.5>
+These are a couple of usefull scripts to have during a CTF or DM match.<BR>
+The scripts are:<BR>
+	1) <A href="quake.shtml.html#qh" ><B>Quick hook script</B></A> (credit: <B>The Noid</B>)
+	This is a usefull script to quickly switch to the hook and back to your old weapon when
+	you release the key.
+
+	2) <A href="quake.shtml.html#tt" ><B>Team talk script</B></A> (credit:  <B>The Noid</B>)
+	This allows you to quickly brief your teammates on a new situation, without typing a 
+	long sentence.
+
+	3) <A href="quake.shtml.html#rj" ><B>Rocket jump script</B></A> 
+	A handy script in Deathmatch. In CTF you beter use your hook to get somewhere high.
+
+	4) <A href="quake.shtml.html#wv" ><B>Wide vision script</b></A>
+	A script that will allow you to see more by widening your field of vision. Very efficient
+	for base defenders and guard duty.
+
+	5) <A href="quake.shtml.html#attctf"><B>Advanced CTF team talk script</B></A>
+	This also is a team talk script which uses the F1-F12 keys. But this script will enables 
+	you to use the original functions of these keys. You can change the messages by
+	changing the text of msg1-msg11. F12 is still used for taking screenshots. I like it this
+	way, so	you can immediately a screenshot without having to press another button. In
+	this case HOME and PGUP toggles between the two setups.
+
+	6) <A href="quake.shtml.html#attdm"><B>Advanced DM team talk script</B></A>
+	This the same script adapted to DM conditions. Use this to coordinate your attacks and
+	give quick status reports and commands.
+
+
+Copy&Paste these scripts to your config file you usually start quake with.
+</FONT>
+
+<A NAME="qh"></A>
+<BR><B> </B>
+	//--------------------begin hook script---------------//
+	alias wep wep2
+	alias +hook "impulse 22"
+	alias -hook wep
+	alias wep1 "impulse 1"
+	alias wep2 "impulse 2"
+	alias wep3 "impulse 3"
+	alias wep4 "impulse 4"
+	alias wep5 "impulse 5"
+	alias wep6 "impulse 6"
+	alias wep7 "impulse 7"
+	alias wep8 "impulse 8"
+ 
+	bind 1 "impulse 1; alias wep wep1"
+	bind 2 "impulse 2; alias wep wep2"
+	bind 3 "impulse 3; alias wep wep3"
+	bind 4 "impulse 4; alias wep wep4"
+	bind 5 "impulse 5; alias wep wep5"
+	bind 6 "impulse 6; alias wep wep6"
+	bind 7 "impulse 7; alias wep wep7"
+	bind 8 "impulse 8; alias wep wep8" 
+
+	bind g +hook        //The key to be bound//
+	bind mouse2 +hook   //or a mousekey     //
+	//---------------------end hook script-------------//
+
+<A NAME="tt"></A><FONT SIZE=-1>
+<A href="quake.shtml.html#top"><B>back to top</B></A></FONT>
+
+	//--------------------begin team talk-----------//
+	bind F1 "say_team Incoming Enemy !!"
+	bind F2 "say_team Homebase taken !!"
+	bind F3 "say_team What's base status?"
+	bind F4 "say_team Homebase Safe"
+	bind F5 "say_team Need rockets for defence !"
+	bind F6 "say_team Need Rocket-Launcher for defence!"
+	bind F7 "say_team I'm defending"
+	bind F8 "say_team More base defence needed !!!"
+	//------------------end team talk------------------//
+
+<A NAME="rj"></A><FONT SIZE=-1>
+<A href="quake.shtml.html#top"><B>back to top</B></A></FONT>
+<BR><b> </b>
+
+	//----------------begin rocketjump--------------//
+	alias quicklookdown "cl_pitchspeed 20000;+lookdown;wait;-lookdown;cl_pitchspeed 150"
+	alias quicklookcenter "cl_pitchspeed 2800;+lookup;wait;-lookup;cl_pitchspeed 150"
+	alias superjump "quicklookdown;+jump;wait;-jump;impulse 7;+attack;wait;-attack;quicklookcenter" 
+	bind c "superjump"
+	//-----------------end rocketjump--------------//
+
+<FONT SIZE=-1>
+<A href="quake.shtml.html#top" ><B>back to top</b></A></FONT>
+<A NAME="wv"></A><BR><B> </B>
+
+	//------------------begin wide vision----------------//
+	bind x +wa
+	alias +wa "fov 140"
+	alias -wa "fov 90"
+	//------------------end wide vision-----------------//
+
+<FONT SIZE=-1>
+<A href="quake.shtml.html#top" ><B>back to top</B></A></FONT>
+<A NAME="attctf"></A><BR><B> </B>
+
+	//-----------------advanced CTF team talk-----------//
+	bind HOME msg_1
+	bind PGUP msg_0
+	alias msg_1 "bind PGUP msg_0;msg_new;play misc/runekey.wav;echo Message Keys On;msg_help"
+	alias msg_0 "bind HOME msg_1;msg_old;play misc/menu2.wav;echo Message Keys Off"
+	alias msg_old "bind f1 help;bind f2 menu_save;bind f3 menu_load;bind f4 menu_options;bind f5 menu_multiplayer;bind f6 msg_qs;bind f7 menu_keys;bind f8 menu_video;bind f9 msg_ql;bind f10 quit;bind f11 zoom_in;bind f12 screenshot"
+	alias msg_new "bind f1 msg1;bind f2 msg2;bind f3 msg3;bind f4 msg4;bind f5 msg5;bind f6 msg6;bind f7 msg7;bind f8 msg8;bind f9 msg9;bind f10 msg10;bind f11 msg11;bind f12 screenshot"
+	alias msg_help "echo F1=Incom F2=In666 F3=InQud F4=InEye;echo F5=Secur F6=Overr F7=Defen F8=Offen;echo F9=NHelp F10=Ammo F11=BaseSaf F12=Scre"
+	alias msg_qs "echo Quicksaving...;save quick"
+	alias msg_ql "echo Quickloading...;load quick"
+	alias msg1 "say_team Incoming!"
+	alias msg2 "say_team Incoming 666!"
+	alias msg3 "say_team Incoming Quad!"
+	alias msg4 "say_team Incoming Eyes!"
+	alias msg5 "say_team Base Secure."
+	alias msg6 "say_team Base Overrun!"
+	alias msg7 "say_team I'm on defense."
+	alias msg8 "say_team I'm on offense."
+	alias msg9 "say_team Need help on defense."
+	alias msg10 "say_team I'm going to bring back weapons and ammo."
+	alias msg11 "say_team Is our base safe?"
+	//----------------------end team talk--------------//
+
+<FONT SIZE=-1>
+<A href="quake.shtml.html#top" ><B>back to top</B></A></FONT>
+<A NAME="attdm"></A><BR><B> </B>
+
+	//----------------advanced DM team talk-----------//
+	bind HOME msg_1
+	bind PGUP msg_0
+	alias msg_1 "bind PGUP msg_0;msg_new;play misc/runekey.wav;echo Message Keys On;msg_help"
+	alias msg_0 "bind HOME msg_1;msg_old;play misc/menu2.wav;echo Message Keys Off"
+	alias msg_old "bind f1 help;bind f2 menu_save;bind f3 menu_load;bind f4 menu_options;bind f5 menu_multiplayer;bind f6 msg_qs;bind f7 menu_keys;bind f8 menu_video;bind f9 msg_ql;bind f10 quit;bind f11 zoom_in;bind f12 screenshot"
+	alias msg_new "bind f1 msg1;bind f2 msg2;bind f3 msg3;bind f4 msg4;bind f5 msg5;bind f6 msg6;bind f7 msg7;bind f8 msg8;bind f9 msg9;bind f10 msg10;bind f11 msg11;bind f12 screenshot"
+	alias msg_help "echo F1=Incom F2=In666 F3=InQud F4=InEye;echo F5=Secur F6=Overr F7=Defen F8=Offen;echo F9=NHelp F10=Ammo F11=Attk F12=Scre"
+	alias msg_qs "echo Quicksaving...;save quick"
+	alias msg_ql "echo Quickloading...;load quick"
+	alias msg1 "say_team Take over Rl-area"
+	alias msg2 "say_team Take over R. (Y) Armor-area"
+	alias msg3 "say_team RL-area Secure!"
+	alias msg4 "say_team Armor-area Secure!"
+	alias msg5 "say_team RL-R.Armor Secure!"
+	alias msg6 "say_team RL-Health Secure!"
+	alias msg7 "say_team GL-Y.Armor Secure!"
+	alias msg8 "say_team Position taken"
+	alias msg9 "say_team Lost Position!"
+	alias msg10 "say_team Comming to Rl-area, DONT SHOOT!!"
+	alias msg11 "say_team Let's team up.. Position?"
+	//----------------------end team talk-----------------//
+
+<A href="quake.shtml.html#top" c><B>back to top</B></A></FONT>
+<BR><B> </B>
+</P></PRE>
+
+</FONT>
+</BODY>
+</HTML>

@@ -1,0 +1,73 @@
+set  lastloc                 "$[{%L}$]"
+set  loc                     "$[{%l}$]"
+set  loc_name_ga             "ga"
+set  loc_name_mh             "mega"
+set  loc_name_ra             "ra"
+set  loc_name_separator      "-"
+set  loc_name_ya             "ya"
+set  mystatus                "(%a%A{/}%h %b) {%p}"
+set  shortname               "gaz" //set this
+
+
+
+alias _lost 		"say_team $\$R {$shortname} $lastloc lost E:%E"
+alias _fullstatus       "say_team $\$ledstatus {$shortname} $loc $mystatus $ledstatus"
+alias _ownpup           "if .$powerups != .$tp_name_none say_team $\$ledstatus {$shortname} has {$powerups}"
+alias _powerup          "if .$powerups != .$tp_name_none say_team $\{$shortname} $ledstatus {TEAM $powerups} $:{$shortname} $ledstatus {TEAM $powerups}"
+alias _statusADV        "_ownpup; _fullstatus"
+alias _status           "if $health < 1 then _lost else _statusADV"
+
+alias _tookreport       "say_team $\$ledstatus {$shortname} took %i"
+alias _took             "if .$took == .$tp_name_quad then _powerup else if .$took == .$tp_name_pent then _powerup else if .$took == .$tp_name_ring then _powerup else _tookreport"
+
+alias _point            "say_team $\$ledpoint {$shortname} : {%x} $c {%y}"
+alias _enemypoint       "say_team $\$ledpoint {$shortname} : %E {%x} near {%y}"
+alias _puppoint         "say_team $\$ledpoint {$shortname} : {%x} $c {%y} $. %a{/}%h"
+
+alias  _target          "if $qt$point$qt = $qt$tp_name_nothing$qt then else if $ledpoint = $tp_name_status_red then _enemypoint else if $ledpoint = $tp_name_status_yellow then _puppoint else if $ledpoint = $tp_name_status_green then shownick else _point"
+
+alias _in30             "say_team $\$ledstatus {$shortname} quad in 30"
+alias _qdead             "say_team $\$ledstatus {$shortname} quad player dead"
+alias _quadover         "if .$tp_name_quad isin $powerups then _in30 else _qdead"
+
+
+
+bind  1             "_took" //if you've taken armour/weapon/ammo, says "took x from y", if you took a powerup it says TEAM QUAD or whatever
+
+bind  3             "_status" //if you have a powerup it will do TEAM QUAD etc twice then your status, if not then just a status. 
+			      //if you're dead it will say that loc is lost
+bind  4             "say_team $\$ledstatus {$shortname} replace me $loc ?"
+bind  5             "say_team $\$ledstatus {$shortname} $loc waiting item $ledstatus"
+
+bind  7             "say_team $\$ledstatus {$shortname} trick/button $loc"
+bind  8             "say_team $\$R {$shortname} ENEMY {%q} - $loc $:$R {$shortname} ENEMY {%q} - $loc"
+bind  9             "say_team $\$ledstatus {$shortname} going to quad from $loc"
+
+bind  [             "say_team $\$B {$shortname} get {QUAD}"
+bind  e             "say_team $\$ledstatus {$shortname} reinforce {%L} E:%E {now!} {(lost)}"
+bind  ]             "say_team $\$B {$shortname} get {PENT/RING}"
+
+
+
+bind  c             "say_team $\$ledstatus {$shortname} $loc negative"
+
+
+bind  g             "_quadover" //if you press this while you have quad, it will say quad in 30, else it will say quad dead
+
+bind  i             "_powerup" //team powerup report
+bind  j             "say_team $\$ledstatus {$shortname} packs left @ %d"
+bind  m             "say_team $\$B quad status ?"
+
+bind  o             "say_team $\$ledstatus {$shortname} report your status"
+
+bind  q             "say_team $\$ledstatus {$shortname} $loc secure - %a%A %b"
+bind  r             "_target" //if pointing at team mate will show status, if pointing at item will show it, if pointing at enemy will report number of enemies in that area
+
+
+bind  u             "say_team $\$B {$shortname} $loc you take"
+
+bind  x             "say_team $\$ledstatus {$shortname} on way from $loc"
+
+bind  z             "say_team $\$ledstatus {$shortname} need {%u} @ $loc"
+
+bind  ALT           "say_team $\$ledstatus {$shortname} reinforce $loc"

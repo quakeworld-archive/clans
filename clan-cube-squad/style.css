@@ -1,0 +1,7 @@
+body { margin: 0 auto; max-width: 960px; background: #000000; color: #cccccc; font: 14px Arial, Helvetica, sans-serif }
+a { color: #20A41D } h1 { color: #20A41D; text-align: center; letter-spacing: 3px } h1 a { text-decoration: none }
+.layout { display: flex; gap: 24px; padding: 0 12px } .menu { width: 130px; flex: none; line-height: 2 } .menu b { color: #ffffff } .main { flex: 1; text-align: center }
+.newsitem, .matchitem { width: 100%; margin: 14px 0; border: 1px solid #2c5c2a; border-spacing: 0; text-align: left } .newsitem td, .matchitem td { padding: 5px 9px; vertical-align: top }
+.newsitem_time, .newsitem_name, .newsitem_mail, .matchitem_title { background: #10300f; color: #ffffff; font-weight: bold }
+.matchitem_left { width: 60px; color: #20A41D } .memberlistitem_leader, .memberlistitem_founder, .memberlistitem_warrior { line-height: 1.8 }
+html { cursor: default; }

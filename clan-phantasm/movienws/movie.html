@@ -1,0 +1,313 @@
+<HTML>
+<head>
+<meta charset="utf-8">
+<title>Clan Phantasm - Movie news, August 1997 - March 1998</title>
+<link rel="stylesheet" href="../style.css">
+<script defer src="../lightbox.js"></script>
+</head>
+<BODY BGCOLOR="000000" text="FFFFFF" Link="FFFF00"
+        VLINK="FF8000">
+<div id="panel1">
+<center>
+<br>
+<p><a href="../"><img src="../b_main.gif" border="0" alt="Main"></a></p>
+<p><a href="../news.html"><img src="../b_news.gif" border="0" alt="News"></a></p>
+<p><a href="../film.html"><img src="../b_film.gif" border="0" alt="Films"></a></p>
+<p><a href="../crew.html"><img src="../b_crew.gif" border="0" alt="Film Crew"></a></p>
+<p><a href="../members.html"><img src="../b_memb.gif" border="0" alt="Membership"></a></p>
+<p><a href="../warfare.html"><img src="../b_war.gif" border="0" alt="Warfare"></a></p>
+<p><a href="../culture.html"><img src="../b_cult.gif" border="0" alt="Culture"></a></p>
+<p><a href="../links.html"><img src="../b_link.gif" border="0" alt="Links"></a></p>
+<p><a href="../files.html"><img src="../b_file.gif" border="0" alt="Files"></a></p>
+<p><img src="../p_but2.jpg" alt=""></p>
+</center>
+
+</div>
+
+
+<CENTER>
+<IMG src="sfplogo.jpg"><br>
+<FONT color="FFC000">
+<H1>Movie News</H1>
+</CENTER>
+</FONT>
+<P><TABLE width="100%">
+<TR><TD bgcolor="FF0000">
+  <font color="FFFFFF" face="Arial"><B>Mr. Fixit</B></FONT>
+</TD></TR></TABLE><sDL></P>
+<P><DT><FONT color="FFC000" face="Arial">
+        March 9 1998 1230 CST: <B>
+        GL Plasma Fix and More</FONT></B><BR><DD></P>
+
+<P>There is now a fix available for the plasma sprite originally enclosed in the <A href="http://www.planetquake.com/cdrom/phantasm/dcpromo.zip"><i>DC</i> Promo</A>
+that allows it to work in GLQuake.  Thanks to Iiaka Keranen for providing the new plasma sprite to us and Louis 'SaiKotic' W for informing me
+that Iiaka's <A href="http://www.planetquake.com/ikq/airquake.htm">AirQuake TC</A> also uses a plasma ball and has some early problems with GL, but found a way around them.
+This is what prompted me to mail Iiaka with a question about the problem in the first place.
+<P>For those curious, this is the reason that the original plasma sprite didn't work in GL, according to Iiaka.
+<FONT COLOR="FF8000">
+<br>
+<pre>
+    The sprite extraced from Doom has wrong dimensions (not powers-of-2)
+    so it doesn't work in GL.  I made a new sprite for AQ to get it to
+    work...
+</pre></FONT>
+<br>
+<P>A copy of the new sprite is available <A href="http://www.planetquake.com/cdrom/phantasm/s_plasma.spr">here</A>.  For those of you who are
+capable of doctoring .paks, replace the s_plasma.spr already in the progs directory with this new version, and then run precach1.dem in GL.  The
+new sprite should work for you.  For those of you who don't know how to doctor paks, don't worry about it.  Just be content with the sprite that you see
+in normal Quake for now.  Please don't mail me for additional information on how to perform this fix--it's nonessential, and if you don't know how to do it
+from the information I've just put up, then it's not worth the trouble. :)
+<P>Here's a pair of pictures of the new sprite in action.
+<br>
+<CENTER><H2><FONT COLOR="FF8000">Quake</H2>
+<IMG src="plasfix2.jpg"></CENTER>
+<br>
+<br>
+<CENTER><H2>GLQuake</H2>
+<IMG src="plasfix1.jpg"></CENTER></FONT>
+<br>
+<br>
+<P>Also, it has come to my attention that the .bsp necessary for the visual portion of the <A href="http://www.planetquake.com/cdrom/phantasm/dcpromo.zip"><i>DC</i> Promo</A>
+ precache was not included in the first release.  (I have the .bsps in my default ID1 directory, so I did not catch the missing map error when I tested the
+pak.)  If you want the fix, get <A href="http://www.planetquake.com/cdrom/phantasm/precache.bsp">PRECACHE.BSP</A> and put it in your QUAKE/ID1/MAPS directory.  Now
+you should see the visual component of the precache when you start up the promo.
+<P><A href="../starfury.html">StarFury</A> of Clan Phantasm, out.
+
+<P><TABLE width="100%">
+<TR><TD bgcolor="FF0000">
+  <font color="FFFFFF" face="Arial"><B>wOOt!</B></FONT>
+</TD></TR></TABLE><sDL></P>
+<P><DT><FONT color="FFC000" face="Arial">
+        March 8 1998 1745 CST: <B>
+        <i>DC</i> Troubleshooting Guide Added</FONT></B><BR><DD></P>
+
+<P>Okay, with any release come problems, so I'm going to make an attempt to put a page up dealing
+with common problems found with running the <A href="http://www.planetquake.com/cdrom/phantasm/dcpromo.zip"><i>DC</i> Movie Trailer</A>.
+If you have a problem, look at this page first, and then mail me and tell me what happened.  I test everything extensively
+before I u/l, but mistakes do happen.  If you have a specific error mail me about it and I'll try to help.
+<P>The new troubleshooting page is <A href="trouble.html">here</A>.
+<P><A href="../starfury.html">StarFury</A> of Clan Phantasm, out.
+
+<P><TABLE width="100%">
+<TR><TD bgcolor="FF0000">
+  <font color="FFFFFF" face="Arial"><B>wOOt!</B></FONT>
+</TD></TR></TABLE><sDL></P>
+<P><DT><FONT color="FFC000" face="Arial">
+        March 8 1998 0600 CST: <B>
+        GL Compatibility Issues and Other Miscellaneous</FONT></B><BR><DD></P>
+
+<P>In case you've been paying attention to the previous updates, you'll note that <i>DC</i> was originally
+not going to be compatible with GLQuake, due to reasons involving a custom QC innovation in the patch we're using to film.
+Well, I have really taken steps to convert a small amount of the finished <i>DC</i> footage so that it is GL Compatible... basically
+here's a rundown of the problem and the solution.
+<P>I had long ago isolated what kept the <i>DC</i> progs.dat and footage from running in GL... it is an error known as a GL_Texture mismatch.  This error is
+caused by the induction of a new .spr file into Quake by my QC set, namely, plasma.spr for use with the Doom Marine Plasma Rifle (which is a new weapon in <i>DC</i>).  Originally, I had
+let this error slide because I loved the look and feel of the Plasma Rifle, but recently, I've found myself longing to have a GL compatible <i>DC</i>, because goshdarnit, GLQuake just looks so damn GOOD.
+We ended up not using the Plasma Rifle nearly as extensively as I'd planned, so I finally decided that if I could find a way to change the currently done footage to work with GL and replace the plasma.spr with
+a more conventional .mdl, I would make <i>DC</i> work in GL.  Well, I did that today.
+<P>The original plasma.spr has been replaced with an .mdl that seems to work fine (although it doesn't look nearly as nice).  I converted Scene 1 of DC to work with this new modification, due to some particularly arduous
+moving and typing in the Model Window of Film at 11, and Scene 1 does now work in GL (which leads me to believe that I can get the rest of the movie to work in GL).  Now, GL compatibilty is still in the iffy stages, and there
+were occasional errors in the redone footage (i.e. skin mismatches, etc) but if you guys don't mind a few tiny text errors in the top left hand corner of the movie, then I may end up releasing
+DC as GL compatible.  I have a p133 w/ 32 megs of ram, and a Diamond Stealth 2000/Monster 3D combo.  The GL version of Scene 1 ran, for the most part, fine on my machine, however, certain lines did
+get mangled.  It is highly likely that if you want to watch <i>DC</i> in GL mode (assuming I convert it) that you will need a faster system than mine to do so well.
+<P>Anyways, if anyone has any comments about whether they'd like a GL version of <i>DC</i> or wants to say "Screw the GL compatibility and release the damn movie!" then drop me a mail.  As for the planned release
+date for Devil's Covenant, it is now positively set for Summer (i.e., Quakecon '98, if I can talk them into it ;).
+<P>Be on the lookout for two possible releases from StarFury Productions and Clan Phantasm soon.  I am currently contemplating releasing Scene 1 of <i>DC</i> as a promo trailer, so that may be up
+within the next week.  Also, look for "The Artifact - Gold Edition" to come out soon.  This is a newer version of "The Artifact" that will feature a bunch of new footage, a completely revamped script, and
+many new and funny as hell features.  Look for it!  And beware... :)
+<P>StarFury of Clan Phantasm, out.
+
+<P><TABLE width="100%">
+<TR><TD bgcolor="FF0000">
+  <font color="FFFFFF" face="Arial"><B>wOOt!</B></FONT>
+</TD></TR></TABLE><sDL></P>
+<P><DT><FONT color="FFC000" face="Arial">
+        January 21 1998 1205 CST: <B>
+        Progress Update and New Set Shots</FONT></B><BR><DD></P>
+
+<P>It's been awhile since I've updated.  I'll make it quick.  Suffice to say that Christmas Break is now
+over and production of <i>DC</i> is going back into full-swing.  Next week marks the resumption of regular filming,
+and we are looking at a projected release date of late February/early March.  Contributions by the voice cast have been
+stellar, and I currently half well at least half of the dialogue for the movie either on my comp or edited into the footage.
+More is on it's way.  I know I've said this before, but I'll say it again.  We have a SPECTACULAR voice cast working on this thing.
+Everyone's doing a great job, and I can't wait for the release date because then you'll all get to hear what a great job they did too. ;)
+<p>I figured I'd give you some screenshot candy since it's been awhile on the update... click <A href="peg.html">here</A> to look at some
+shots of the set for Scene 6 of the movie, which I just finished.  This set includes the new version of Drifter's ship, the Pegasus, parked inside
+a large crater on the dark side of Tyre, as well as the mining tunnels leading out of the crater.  The set turned out nicely, so
+take a look.
+<P>Filming continues.  StarFury of Clan Phantasm, out.  
+
+<P><TABLE width="100%">
+<TR><TD bgcolor="FF0000">
+  <font color="FFFFFF" face="Arial"><B>wOOt!</B></FONT>
+</TD></TR></TABLE><sDL></P>
+<P><DT><FONT color="FFC000" face="Arial">
+        November 14 1997 2200 CST: <B>
+        Devil's Covenant Promotional Pics Released</FONT></B><BR><DD></P>
+
+<P>Some promotional pics for Devil's Covenant have been released, and you can check them out <A href="../film2.html">here</A>.  Also, one more scene has been completed, and I'm currently working on some things that could lead to some very BIG multimedia developments.  Stay tuned...
+
+<P>Filming continues.  StarFury of Clan Phantasm, out.  
+
+<P><TABLE width="100%">
+<TR><TD bgcolor="FF0000">
+  <font color="FFFFFF" face="Arial"><B>One Big Stick of wOOd can do gOOd</B></FONT>
+</TD></TR></TABLE><sDL></P>
+<P><DT><FONT color="FFC000" face="Arial">
+        October 30 1997 1730 CST: <B>
+        "Iron Maiden?  Excellent! (guitars)"</FONT></B><BR><DD></P>
+<P>Yup, that's a quote from Bill and Ted's Excellent Adventure.  Don't even know what inspired the replacement of the Week Ending thing.  Heh, anyways, quick update--new audition from Mother of Clan CJ.  Evidentally he wants to have my children.  Thankfully, he's simply doing a voice and I plan to NEVER meet him in person.  Heh.  Also, Pistol (Greb's bro) sent in an audition as well.  Both are going to put to use, just don't know where yet.
+
+<P>Also, one of my good buds, Brian Carter, did the lines for Professor Ceylon, an archeologist in the opening scene of the movie.  Thought he deserved a mention cause he did a very nice job.
+
+<P>Now, I've got some screenshot candy for you.  I recently finished work on Sassy's spaceship, the <i>Iron Maiden</i>. (Fits, don't it?).  It's a one-time freight shuttle that's been seriously modified, and Sassy claims it can outfly and outshoot just about anything in the known universe.  Here's some thumbnails of beauty shots for your viewing pleasure.
+
+<CENTER><A href="ironm01.jpg"><IMG src="ironm01t.jpg"></A></CENTER><br>
+
+<CENTER><A href="ironm02.jpg"><IMG src="ironm02t.jpg"></A></CENTER><br>
+
+<CENTER><A href="ironm03.jpg"><IMG src="ironm03t.jpg"></A></CENTER><br>
+
+<CENTER><A href="ironm04.jpg"><IMG src="ironm04t.jpg"></A></CENTER><br>
+
+<CENTER><A href="ironm05.jpg"><IMG src="ironm05t.jpg"></A></CENTER><br>
+
+<CENTER><A href="ironm06.jpg"><IMG src="ironm06t.jpg"></A></CENTER><br>
+
+<P>She's a beaut, ain't she?  The outrigger engines are only engaged when entering and leaving hyperspace, and when trying to outrun or chase down something--most of the time the impulse engines serve the ship nicely.  It has more firepower than Drifter's ship, <A href="peg01.jpg"><i>The Pegasus</i></A>, but is not quite as heavily armored (it used to be a transport freighter, after all.)  
+
+<P>Note, <A href="peg01.jpg"><i>The Pegasus</i></A> was designed by Chris Jennings.
+
+<P>Filming continues.  StarFury of Clan Phantasm, out.  
+
+<P><TABLE width="100%">
+<TR><TD bgcolor="FF0000">
+  <font color="FFFFFF" face="Arial"><B>Week Ending: INSERT DAY HERE, 1997</B></FONT>
+</TD></TR></TABLE><sDL></P>
+<P><DT><FONT color="FFC000" face="Arial">
+        October 21 1997 1800 CST: <B>
+        New Voice Actors</FONT></B><BR><DD></P>
+<P>Not much to add here, suffice to say that I've finally once and for all dispensed with that week ending thing--I don't update often enough to need it.  Filming was off last Sunday due to poor attendance among Phantasm members.  I may start bringing in more people from outside of Phantasm to act in our movie, so if you're interested (and actually follow the news so you'll see this) drop me a line and we'll
+see what happens. ;)
+
+<P>On a different note, several more voice actors have been cast that I haven't given proper credit in the news yet, so here they
+are in order of casting.
+
+<P>PMS_Jack has been cast in the role of Sassy, a no-nonsense female mercenary.  She has done an absolutely rockin' job with the part thus far.
+
+<P>Jerry the Cow was the
+next person to audition and so far has done the lines for Sgt. Colt, a Doom Marine who stars in the movie's opening scene.  He did a great job with the part and another bit part I gave him, so I plan on having him do one more character at least.
+
+<P>CountFragula is a fellow P member who's first speaking part in our movie has been as the infamous and treacherous 'Goon Leader' ;).  CountFrag will also have at least one more part in the movie.
+
+<P>Quasar is a fellow P member who has thus far only done one small part for the movie, which is on hold until he can get some better quality on his lines (the originals were too scratchy).  He's got a great voice so I hope he resolves his mic troubles before the release. ;)
+
+<P>Curve has been cast in the role of Captain Kell, the leader of the UAC Space Marine contingent stationed on Planet Tyre, where a large portion of the movie takes place.  I'm sure he'll do a great job in the role.
+
+<P>Logic (email forthcoming) did the voice of Corporal Hawker, the other Doom Marine who plays in our opening scene.  He recorded his lines yesterday in a period of minutes and did a very nice job.
+
+<P>C. S. Pariah has not been cast in a specific part yet but has offered to do one for us.  Some of you who've been following the (stalled? ;) development of RGB3 will know that he did the voice of Steel in that feature, so I'm sure he'll be a great addition to our already talented cast.
+
+<P>StarFury of Clan Phantasm, out.
+
+</TD></TR></TABLE><sDL></P>
+
+
+<P><TABLE width="100%">
+<TR><TD bgcolor="FF0000">
+  <font color="FFFFFF" face="Arial"><B>Week Ending: OCTOBER 12 1997</B></FONT>
+</TD></TR></TABLE><sDL></P>
+<P><DT><FONT color="FFC000" face="Arial">
+        October 8 1997 2135 CST: <B>
+        Addendum</FONT></B><BR><DD></P>
+<P>Just thought I'd point out that Greb did indeed get off his butt and send me his part of the .map. ;)
+</TD></TR></TABLE><sDL></P>
+<P><DT><FONT color="FFC000" face="Arial">
+        October 8 1997 1630 CST: <B>
+        Set Construction and New Models</FONT></B><BR><DD></P>
+<P>I apologize for the lack of recent updates.  Filming has been
+going forward, with one entire new scene filmed and editing (just waiting on our guys to get me the voices).  However, it's been slowed down in recent weeks due to the fact that set construction
+is falling behind the filming schedule.  Thankfully, we will have the set for our opening scene complete as soon as Greb gets off his butt and sends me the .map file of his half of it.  In addition, I've been working on another big set and it's about %60 percent done.  Work has also been slowed by the demands of college (I've been hit with all sorts of homework and projects, ugh).  We're going to start doubletiming soon, and I plan to get two more scenes filmed within the next week.  With a total of 12 scenes left to film, one a week is not going to cut it.
+<P>In other news, casting is now open to all who are interested.  All the P's who wanted to snag parts have done so, so auditions are now open to those of you who want to do a voice for our movie.  We have a lot of parts, so chances are if you write me quickly you can get one.  Prospective voice actors should send me  a single .wav of their voice to give me an idea of what they sound like.  Do a line from your favorite movie, or bitch about the government, whatever you think will give me a good idea of your vocal range.  No monotones, please.
+<P>Finally, I've recently recieved the go ahead to incorporate two new way cool models into our movie.  The original model we were going to use for the Marine choppers has been scratched in favor of the much superior chopper model packaged in the AirQuake TC which is being designed by Iikka Keranen, which contains numerous high quality models and is an absolutely rocking conversion (it rivals qRally as far as innovation).  Here's a screenshot of the chopper to make up for the long delay in updates.
+
+<CENTER><IMG src="chopper.JPG"></CENTER>
+
+<P>Nice, huh?  We're also using another model from the AirQuake TC that looks absolutely awesome--but I'll leave that one to your imagination. :)
+<P>Look for possible screenshots of some of the new sets to be published on this page as things develop.  And get me your .wav audition (zipped, please ;) if you want to be a voice actor in our movie.
+<P>StarFury of Clan Phantasm, out.
+
+<P><TABLE width="100%">
+<TR><TD bgcolor="FF0000">
+  <font color="FFFFFF" face="Arial"><B>Week Ending: SEPTEMBER 13 1997</B></FONT>
+</TD></TR></TABLE><sDL></P>
+<P><DT><FONT color="FFC000" face="Arial">
+        September 8 1997 0150 CST: <B>
+        Sweet Success</FONT></B><BR><DD></P>
+<P>Well, filming was attempted again today, and went off without a hitch!  Everything worked perfectly, and we got an entire scene done in an hour or so.  I've already spliced and edited the visual part of the footage and man, does it look great.  I'm really psyched about this movie (even more than I was before) now that I feel that we can actually get it all filmed.  Tonight's actors included my Phantasm buds Jinx and Greblaja, and Ludlow of NTGamer.  They screwed around a bit as usual (Ludlow had me cracking up several times, he's funny!) but proceeded to act in an orderly fashion and follow my orders like good little sold--er, actors ;).  All in all, tonight's filming session was extremely fruitful.
+<P>On a second note, dialogue recording is going well.  I'm using iParty to work with our voice actors on their lines, and it's working out well.  I'd like to start by unveiling the identity of our first cast voice actor--everybody give a strong round of applause to PMS-Ivy_Girl!  She's giving up her time to do voice work for us and doing a stellar job, so I figured she deserved a mention.  I've cast myself as Drifter, as he has ALOT of lines, and I don't want to put to much burden on anybody.  Besides, I like doing voice work.  ;)
+<P>One final note--here's a little screenshot for you guys.
+<CENTER><IMG src="sink.jpg"></CENTER>
+<P>Yep, that's right.  It's a sink.  Why, you ask, did I put a picture of a sink up on the page?  Well, this sink is in one of the sets that I created for the movie, and although I'm new to level work, I think I'm catching on pretty quick.  I'm rather proud of my sink, so thought I'd share it with you guys.
+<P>Gee, why do I all the sudden have this sinking feeling...
+<P>On one other note, Greb is still progressing on our main set--it looks incredible!  Last I heard he started his computer vising yesterday night, so it should be done by next week ;).
+<P>StarFury of Clan Phantasm, out.
+
+<P><DT><FONT color="FFC000" face="Arial">
+        September 5 1997 0030 CST: <B>
+        Yet another update</FONT></B><BR><DD></P>
+<P>Well, filming last weekend went to pot--numerous problems, including server crisises, 
+problems with .exes, and MIRC crashing repeatedly reduced our filming session to nothing more
+than loose rehearsal.  Well, no more!  Me and Jinx believe we have fixed the problems that 
+plauged filming last weekend, and will know for sure later today, after we test everything out.
+So, filming should proceed Sunday without any further hitches.
+<P>In other news, I've made considerable progress (with DrySocket's help) on one of the custom
+models for the movie.  Animations are still up in the air, as the model doesn't really required
+detailed animation--you'll see in the movie, I guess.
+<P>Lastly, I got a look at the latest version of our main set map being worked on by the multi-talented
+Greblaja--that boy is gonna break the Quake engine with this thing, I swear.  Every time I see it it
+gets cooler and more detailed.  Problems with vising are currently holding the map back--we've come up
+with several possible solutions, but nothing is concrete yet.  
+<P>And finally, a shout out to Phantasm's three newest members, the rockin' HPBs Quasar, Fragzilla and
+Blunt.  All are strong additions to the Phantasm team, and I look forward to kicking ass with them in
+the future.
+<P>And oh yeah, voices--I've got one character cast definately, with two others in the iffy stages.  I'm letting
+all the Phantasm have the first shot at voices, but we have plenty of vocal parts, so keep on the lookout for a notice
+advertising that voice tryouts for our movie are open to the public.  
+<P>StarFury of Clan Phantasm, out.
+
+<P><TABLE width="100%">
+<TR><TD bgcolor="FF0000">
+  <font color="FFFFFF" face="Arial"><B>Week Ending: SEPTEMBER 4 1997</B></FONT>
+</TD></TR></TABLE><sDL></P>
+<P><DT><FONT color="FFC000" face="Arial">
+        August 31 1997 0030 CST: <B>
+        Production begins on Clan Phantasm's Next Movie</FONT></B><BR><DD></P>
+<P>Well, it's that time, finally.  Me and Jinx are back in Austin, and ready to kick
+ass.  If all goes well, the first filming on the movie will take place today.  The
+script is finished, and the .qc is far enough along that we can begin to film different
+parts of the movie.  The script KICKS ASS, btw.  Set production is also well along, and we
+already have the sets done for several scenes, which we will film first.  Our main set, a monster
+of a level being put together by the multi-talented Greblaja, is still in production, but nearing
+completion.  Greb is currently working his ass off to get it ready to go.  I've only got two voice actors
+cast so far, but we're also going to begin working on lines for the movie almost immediately.  So, production
+can be considered to be in full swing.
+
+<P>A couple of tidbits of information--the movie is entitled 'Devil's Covenant'.  Spooky, eh?  Also, since you've all
+been waiting, here's a little eye candy--this is one of the characters in the movie, Drifter, a dat-runner who ends
+up taking on a bit more than he's equipped to handle. ;)
+
+<CENTER><IMG src="pic022.gif"></CENTER>
+
+<P>The movie poster is done, basically, but probably won't be up on the net until about a half a month before the movie
+is released.  We don't to give away to much too soon.  Suffice to say, this will ROCK.  I strongly feel that this 
+Quake movie is going to stomp everything that's come before.  And I hope you guys love every minute of it (considering
+we're working our asses off, here ;)
+
+<P>StarFury of Clan Phantasm, out.
+  
+<CENTER><P><A href="movie2.html">Older News</A></P></CENTER>
+
+</BODY>
+</HTML>
+

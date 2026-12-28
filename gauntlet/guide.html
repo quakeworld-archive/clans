@@ -1,0 +1,154 @@
+<html>
+<head>
+<meta charset="utf-8">
+<title>Gauntlet (GT) - Running MQWCL with Qizmo</title>
+
+<META HTTP-EQUIV="Pragma" CONTENT="no-cache">
+<META HTTP-EQUIV="Author" CONTENT="Copyright 2001-2003, -=Argh=-">
+<LINK REL="stylesheet" href="main.css" TYPE="TEXT/CSS">
+
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body bgcolor="#000000" leftmargin="0" topmargin="0" text="#FFFFFF" link="#9D7A00" vlink="#636563" alink="#9C7900">
+<table width="700" border="0" cellpadding="0" cellspacing="0" height="550">
+<tr>
+<td valign="TOP" height="98" colspan="8"><img src="img/header_gt.gif" width="641" height="98"></td>
+<td width="14"></td>
+</tr>
+<tr>
+<td width="38" height="73"></td>
+<td valign="TOP" colspan="4"><img src="img/model_mid.gif" width="211" height="73"></td>
+<td width="32"></td>
+<td width="362" valign="BOTTOM">
+<font size="5" color="#414141"><B>.:<font size="4">&nbsp;guides</font></B></font></td>
+<td width="43"></td>
+<td></td>
+</tr>
+<tr>
+<td height="49"></td>
+<td width="67"></td>
+<td width="33"></td>
+<td width="65" rowspan="2" valign="TOP"><img src="img/model_btm.gif" width="65" height="117"></td>
+<td width="46"></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td valign="TOP" colspan="2" rowspan="2">
+<img src="img/nav_top.gif" width="105" height="21"><BR>
+<!-- START NAV BAR -->
+
+<a href="./"><img name="news" border="0" src="img/nav_news_off.gif" width="105" height="25" alt="news"></a><br>
+<a href="team.html"><img name="team" border="0" src="img/nav_team_off.gif" width="105" height="26" alt="team"></a><br>
+<a href="war.html"><img name="war" border="0" src="img/nav_war_off.gif" width="105" height="26" alt="war"></a><br>
+<a href="info.html"><img name="info" border="0" src="img/nav_info_off.gif" width="105" height="26" alt="info"></a><br>
+<a href="files.html"><img name="files" border="0" src="img/nav_files_off.gif" width="105" height="26" alt="files"></a><br>
+<a href="links.html"><img name="links" border="0" src="img/nav_links_off.gif" width="105" height="22" alt="links"></a><br>
+<!-- END NAV BAR -->
+<img src="img/nav_btm.gif" width="105" height="22"></td>
+<td height="68"></td>
+<td></td>
+<td></td>
+<td rowspan="3" valign="TOP">
+<!-- MAIN TEXT AREA -->
+
+<table class="fadearea" width="100%" border="0" cellpadding="4" cellspacing="0">
+<tr>
+<td colspan="3" height="19" valign="top" class="titlearea">&raquo; Running MQWCL with Qizmo</td>
+</tr>
+<tr>
+<td>
+<br>The <a href="http://mqwcl.qhlan.org/" target="_BLANK">more Quakeworld project</a> can be considered as one of the most significant developments among the Quakeworld community in recent times and its astounding popularity as the standard custom client among players and leagues is a testment to it.
+<br><br>
+However trying to get mqwcl to work with Quakeworld's other prima donna, Qizmo can be a right b****. The following guide describes how to run mqwcl with qizmo using a windows batch (*.bat) file. 
+A batch file is a simple ascii file with a series of dos commands which are executed whenever the batch file is run. I'm assuming Quake has been installed to c:\quake with an existing copy of qizmo already in place.
+<br><br>
+1) Start up notepad (or whatever you prefer).
+<br><br>
+2) The first line will look like this: <pre>   @echo off</pre>
+This'll turn off all the annoying messages inside the dos window.
+<br><br>
+3) This isn't a required step but it could prove handy for tracking down problems later on. 
+Swap to whichever drive quake is installed <pre>   c:\</pre>
+Change over to the qizmo directory: <pre>   cd c:\quake\qizmo\</pre>
+4) Launch qizmo on port 27501
+<pre>   start c:\quake\qizmo\qizmo.exe -i 31 -p 27501 -q -b c:\Quake\</pre>
+<b>start &lt;filepath&gt;\qizmo.exe</b> : Starts up the qizmo program
+<br><b>-i 31</b> : Runs qizmo as a high priority process
+<br><b>-p 27501</b> : qizmo will use port 27501 for internal communications with mqwcl
+<br><b>-q</b> : run qizmo in quiet mode
+<br><b>-b</b> : c:\quake base quake directory
+<br><br>
+5) select the quake main dir<pre>    cd c:\quake\</pre>
+6) launch mqwcl
+<pre>   start c:\quake\mqwcl.exe -heapsize 64000 -zone 2048 +connect 127.1:27501
+</pre>
+Add whatever command line arguments you normally use however you need to add <i>+connect 127.1:27501</i>. This command will tell mqwcl to establish a proxy connection with qizmo.
+<br><br>
+7) finally, exit the batch file.
+<pre>   exit</pre>
+8) Save the file with a .bat extension and run it. Here's one i made earlier :-)
+<pre>
+@echo off
+c:\
+cd c:\games\Quake\qizmo\
+start c:\games\Quake\qizmo\qizmo.exe -i 31 -p 27501 -q -b c:\games\Quake\
+cd c:\games\Quake\
+start c:\games\Quake\glmqwcl.exe -heapsize 64000 -zone 2048 +connect 127.1:27501
+exit
+</pre>
+<br>Thanks to all of the quake-uber-nerds in my clan (ye know who u are).<br><br>Izer.<br>
+<br>#gt.ie @ ign.ie.QuakeNet.org
+</td></tr>
+</table>
+<p><center>&raquo; <a href="info.html">Return To Info</a></p></center>
+
+<!-- End insert -->
+
+<!-- MAIN TEXT AREA -->
+</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td height="100"></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td height="124"></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td height="65"></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+<div ID="dfLayer" STYLE="position:absolute; width:38px; height:19px; z-index:1; left: -44px; top: 174px; visibility: hidden"><span style="display: inline-block; width: 73px; height: 58px"></span></div>
+<!-- footer -->
+<center>
+<font size="1" face="Verdana, Arial, Helvetica, sans-serif" color="#666666"><b>Property of Clan Gauntlet -:- &copy;2001-2003, design by Argh -:- Admin'd by SolidX</b></font>
+</center>
+<!-- footer -->
+</body>
+</html>

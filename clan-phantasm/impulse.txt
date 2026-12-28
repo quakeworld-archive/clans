@@ -1,0 +1,91 @@
+'
+              Complete List of New Impulse Commands
+
+                 Clan Phantasm PROGS.DAT Ver 1.0
+
+<< Miscellaneous Functions >>
+
+Impulse 5*2 - Select Plasma Rifle
+Impulse 20  - Save Self-Teleporter Location
+Impulse 21  - Activate Self-Teleporter
+Impulse 30  - Toggle ChaseCam
+Impulse 31  - Toggle Guidance Cursor
+Impulse 32  - Toggle Alternate Tracking for ChaseCam
+Impulse 53  - Play Background .wav #1
+Impulse 54  - Play Background .wav #2
+Impulse 55  - Play Background .wav #3
+Impulse 56  - Play Background .wav #4
+Impulse 57  - Play Background .wav #5
+Impulse 58  - Play Background .wav #6
+Impulse 59  - Play Background .wav #7
+Impulse 60  - Play Background .wav #8
+Impulse 89  - Magic Flash (a teleportation flash around the player)
+
+<< Morphs >>
+
+Impulse 90  - Human Morph (required before weapon use enabled)
+Impulse 91  - Zombie Morph
+Impulse 92  - Vore Morph
+Impulse 93  - Scrag Morph
+Impulse 94  - Hell Knight Morph
+Impulse 95  - Shambler Morph
+Impulse 96  - Demon Morph
+Impulse 97  - Ogre "Grimjack" Morph
+Impulse 98  - Enforcer "Mack" Morph (uses all weapons)
+Impulse 99  - Soldier Morph (uses all weapons)
+Impulse 100 - Manga "Sassy" Morph
+Impulse 101 - Battle Nun "Angel" Morph
+Impulse 102 - Chopper Morph (Wyvern Squadron)
+Impulse 103 - Chopper Morph (Dragon Squadron)
+Impulse 104 - Cyberdemon Morph
+Impulse 105 - Tank Morph
+Impulse 106 - Gunless Human Morph
+Impulse 107 - Phantasm Morph
+
+<< Custom Player Animations >>
+
+Impulse 150 - Feign
+Impulse 151 - FIB (Fake gIB)
+Impulse 152 - Player Gun Hold Animation
+Impulse 153 - Player Magic Axe Animation
+Impulse 154 - Player Helpless/Twitch Animation (Sith's Magic)
+Impulse 200 - Cycle skin up
+Impulse 201 - Cycle skin down
+
+<< Custom Monster Animations >>
+
+Impulse 229 - Fiend Die Animation
+
+<< Custom "Grimjack" Animations >>
+
+Impulse 230 - "Grimjack" Chainsaw Animation
+Impulse 231 - "Grimjack" Holdgun Animation
+Impulse 232 - "Grimjack" Dropgun Animation
+
+<< Custom "Angel" Animations >>
+
+Impulse 235 - "Angel" Weak Animation 
+Impulse 236 - "Angel" Challenge Animation
+Impulse 237 - "Angel" Protect Animation
+Impulse 238 - "Angel" Helpless/Twitch Animation (Sith's magic)
+Impulse 239 - "Angel" Magic Power Up Animation
+
+<< Custom "Mack" Animations >>
+
+Impulse 240 - "Mack" Holdgun Animation
+Impulse 241 - "Mack" Dropgun Animation
+Impulse 242 - "Mack" Sacrifice Animation
+Impulse 243 - "Mack" Recovery Phase I 
+Impulse 244 - "Mack" Recovery Phase II
+
+<< Custom "Sassy" Animations >>
+
+Impulse 245 - "Sassy" Holdgun Animation
+Impulse 246 - "Sassy" Lower weapon Animation
+Impulse 247 - "Sassy" Fire at target
+
+<< Custom Chopper Animations >>
+
+Impulse 251 - Chopper Stationary Animation
+Impulse 252 - Chopper Start-Up Sequence
+Impulse 254 - Chopper Explode (removes from level... warning, highly glitchy)

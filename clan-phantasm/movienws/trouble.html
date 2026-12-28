@@ -1,0 +1,118 @@
+<HTML>
+<head>
+<meta charset="utf-8">
+<title>Clan Phantasm - Devil's Covenant troubleshooting guide</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<BODY BGCOLOR="000000" text="FFFFFF" Link="FFFF00"
+        VLINK="FF8000">
+<div id="panel1">
+<center>
+<br>
+<p><a href="../"><img src="../b_main.gif" border="0" alt="Main"></a></p>
+<p><a href="../news.html"><img src="../b_news.gif" border="0" alt="News"></a></p>
+<p><a href="../film.html"><img src="../b_film.gif" border="0" alt="Films"></a></p>
+<p><a href="../crew.html"><img src="../b_crew.gif" border="0" alt="Film Crew"></a></p>
+<p><a href="../members.html"><img src="../b_memb.gif" border="0" alt="Membership"></a></p>
+<p><a href="../warfare.html"><img src="../b_war.gif" border="0" alt="Warfare"></a></p>
+<p><a href="../culture.html"><img src="../b_cult.gif" border="0" alt="Culture"></a></p>
+<p><a href="../links.html"><img src="../b_link.gif" border="0" alt="Links"></a></p>
+<p><a href="../files.html"><img src="../b_file.gif" border="0" alt="Files"></a></p>
+<p><img src="../p_but2.jpg" alt=""></p>
+</center>
+
+</div>
+
+
+<CENTER>
+<IMG src="sfplogo.jpg"><br>
+</CENTER>
+<P><TABLE width="100%">
+<TR><TD bgcolor="FF0000">
+  <font color="FFFFFF" face="Arial"><B>wOOt!</B></FONT>
+</TD></TR></TABLE><sDL></P>
+<P><DT><FONT color="FFC000" face="Arial">
+        Last updated March 8th, 1998 1745 CST<B>
+        <i>DC</i> Troubleshooting Guide</FONT></B><BR><DD></P>
+<FONT COLOR="FF8000">
+<P>Problem: I'm getting a bunch of sound errors when started up the demo,
+i.e. sound/fire.wav not found, etc.  Is this a problem?
+<br>
+<FONT COLOR="FFFFFF">
+<P>Answer: No.  The footage in the promo was shot with a fully working QC package
+that includes sounds precached for use in other parts of the movie--however, those sounds
+were not needed to run Scene 1, so it would have been pointless to put them in (and would have increased
+the download size by a good bit).  Just ignore the errors for now--the end release should not have any like this.
+<br>
+<HR>
+<FONT COLOR="FF8000">
+<P>Problem: The demo won't run.  I'm getting this error.
+<pre>
+   Exiting due to signal_sigsev
+General Protection fault at eip=000463ad
+
+(similiar gibberish)
+
+Call frame traceback eips:
+   0x000463ad
+</pre>
+<br>
+<FONT COLOR="FFFFFF">
+<P>Answer: This is most likely due to a RAM problem.  Check DCPROMO.BAT and change the command
+-winmem 16 to a smaller value, if needbe.  If you have 16 megs of ram on your machine, you are better off
+going with a -winmem 10 or -winmem 11 (this command tells Windows 95 how much memory to load to Quake).  If you
+have 8 megs of ram, it's possible you might still be able to run the demo, but most people have trouble running Quake
+itself with this little RAM.
+<P>
+<br>
+<HR>
+<FONT COLOR="FF8000">
+<P>Problem: I'm getting the above error but I have 32 megs of RAM on my machine and I'm trying to allocate much
+less.  Why is it still crashing?
+<br>
+<FONT COLOR="FFFFFF">
+<P>Answer: The promo footage has only been tested with Quake and GLQuake run on a machine using the Windows '95 Operating System.
+I have already heard from one person who was running Win/NT and using Winquake that the footage would not work for him, even though he
+had plenty of RAM.  I was not previously aware of there being a problem with running the demos under Win/NT, but if you have a different O/S
+then Windows '95 there is a strong chance this is the reason the footage won't run.  I'd like to say that I'll look into the problem (like I did with GLQuake)
+but honestly I don't know enough about the way NT operates and certainly can't conceive of a way to change already filmed footage to work
+with Winquake if it doesn't already.  The only concievable way to do this would be to refilm the entire movie in Winquake, which is simply not
+an option.
+<P>If you are having these problems because of a different O/S try to find a friend who is running Quake and Win 95 and appropriate their machine
+to watch.  :)
+<br>
+<HR>
+<FONT COLOR="FF8000">
+<P>Problem: When I try to run the DC promo in GLQuake, GLQuake crashed with the error "GL_Texture_mismatch".  Why?
+<br>
+<FONT COLOR="FFFFFF">
+<P>Answer: Make sure that your GLQUAKE shortcut is running precach2.dem and not precach1.dem.  The normal Quake version of the promo footage includes the sprite for the Plasma rifle,
+which causes GLQuake to crash.
+<P>(Added March 09) Note--if you've added the GL Plasma Sprite Fix as described on <A href="movie.html">The Movie News</A> then you
+shouldn't have to worry about this problem and GL will run precach1.dem just fine.
+<br>
+<HR>
+<FONT COLOR="FF8000">
+<P>Problem: I'm running Windows '95 and Quake and I have 32 megs of RAM and I still can't get the demo to work!  I'm getting
+(insert error here).  Help!
+<br>
+<FONT COLOR="FFFFFF">
+<P>Answer: If all else fails, try reextracting the entire package from DCPROMO.ZIP, this fixed the problem for some people.  The demo takes
+a while to start (especially in GL) so if your screen goes black and your computer is sitting there doing nothing for a bit, don't get discouraged
+and turn the demo off--first, check your computer's accessing light to see if it's going (it should be).  Give it at least a minute or
+more to start up before exiting.
+<P>Double check to make sure that the -game command in the batch file you are using to run the footage corrosponds to the directory in
+which you have placed the pak0.pak from DCPROMO.ZIP. (i.e. if you put the PAK0.PAK in QUAKE/WOOT/   , make sure to change the -game command in DCPROMO.BAT to -game woot).
+<br>
+<HR>
+<P>More problems and solutions will hopefully be added as they trickle in.  Check back here for updates if you are still having problems.
+<P><A href="../starfury.html">StarFury</A> of Clan Phantasm, out.
+  
+<CENTER><A href="../">Back to the Phantasm page</A></CENTER>
+<br>
+<CENTER><A href="movie.html">Back to the Movie News Page</A></CENTER>
+<br>
+<HR>
+</BODY>
+</HTML>
+

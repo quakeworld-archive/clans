@@ -1,0 +1,22 @@
+body { margin: 0; padding: 0 10px; background: #15120D; color: #CFC8B8; font: 13px/1.5 Verdana, Arial, sans-serif; }
+.container { max-width: 940px; margin: 0 auto; }
+header { padding: 24px 0 14px; border-bottom: 1px solid #5A3A20; }
+header .logo { color: #FFFFFF; font: bold 34px/1 Verdana, Arial, sans-serif; text-decoration: none; }
+.copper { color: #C8743A; }
+nav { float: right; padding-top: 14px; }
+nav a { margin-left: 18px; }
+a { color: #E8B84A; }
+.columns { display: flex; gap: 30px; padding: 18px 0; }
+.side { flex: 0 0 250px; }
+.side ul { margin: 0; padding: 0; list-style: none; }
+.side li { margin-bottom: 6px; }
+main { flex: 1; min-width: 0; max-width: 620px; }
+h1 { margin: 0 0 4px; font-size: 20px; color: #FFFFFF; }
+h2 { margin: 24px 0 8px; font-size: 15px; color: #FFFFFF; }
+h2 a { color: #FFFFFF; }
+main img { max-width: 100%; border: 0; }
+.date, .missing, .note { color: #8C8474; font-size: 11px; }
+.comment { border-top: 1px solid #3A2C1E; padding: 6px 0; }
+.quote { font-style: italic; }
+footer { border-top: 1px solid #5A3A20; padding: 12px 0 30px; color: #8C8474; font-size: 11px; }
+@media (max-width: 700px) { .columns { display: block; } }

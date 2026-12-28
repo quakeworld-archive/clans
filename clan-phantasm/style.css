@@ -1,0 +1,6 @@
+#panel1 { position: absolute; box-sizing: border-box; overflow: hidden auto; scrollbar-width: none; padding: 8px; background: #000000 url('t_brick.gif'); left: -145px; top: 0px; bottom: 0; width: 145px }
+#panel1, #panel1 table { color: #FFFFFF }
+#panel1 a { color: #FFFF00 }
+body { position: relative; margin: 0px 0px 0 145px; padding: 8px }
+body { box-sizing: border-box; width: 815px; min-height: calc(100vh - 0px); margin-left: calc(max(0px, (100% - 960px) / 2) + 145px) }
+html { cursor: default; }
