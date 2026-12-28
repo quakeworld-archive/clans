@@ -66,6 +66,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Loser Squadron (LS)](https://archive.quake.world/clans/loser-squadron/) (1998-2000)
 * [Mikke Mus Klan (MM)](https://archive.quake.world/clans/mikke-mus-klan/) (1997-1998)
 * [Nasty Beasts Inc. (NBI)](https://archive.quake.world/clans/nasty-beasts-inc/) (1996-1997)
+* [Nemesis (nem)](https://archive.quake.world/clans/nemesis/) (2002)
 * [No Problem! (NP)](https://archive.quake.world/clans/no-problem/) (1998-1999)
 * [Not Available (N/A)](https://archive.quake.world/clans/not-available/) (1999)
 * [Ol Team](https://archive.quake.world/clans/ol-team/) (1998-2004)
