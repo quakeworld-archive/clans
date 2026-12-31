@@ -55,6 +55,7 @@ Contact **XantoM** at Quake.World discord if you have content to share.
 * [Force Majeure (FoM)](https://archive.quake.world/clans/force-majeure/) (1998-1999)
 * [Four Kings (4K)](https://archive.quake.world/clans/four-kings/) (1999-2001)
 * [Fraggers United (FU)](https://archive.quake.world/clans/fraggers-united/) (1998-1999)
+* [Frag'o'Maniacs (FoM)](https://archive.quake.world/clans/frag-o-maniacs/) (1996-1997)
 * [Fragomatic](https://archive.quake.world/clans/fragomatic/) (2005)
 * [Frames Per Second (FIPS)](https://archive.quake.world/clans/frames-per-second/) (2002-2004)
 * [Fury](https://archive.quake.world/clans/fury/) (1997-1999)
